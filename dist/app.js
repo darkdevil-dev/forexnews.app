@@ -1,18 +1,3 @@
-const reports = ['NFP', 'CPI', 'FOMC', 'GDP', 'PMI', 'RETAIL SALES', 'RATE DECISIONS'];
-const track = document.querySelector('.ticker-track');
-for (let copy = 0; copy < 2; copy += 1) {
-  const group = document.createElement('div');
-  group.className = 'ticker-group';
-  for (const report of [...reports, ...reports]) {
-    const label = document.createElement('span');
-    const separator = document.createElement('i');
-    label.textContent = report;
-    separator.textContent = '✦';
-    group.append(label, separator);
-  }
-  track.append(group);
-}
-
 const schedule = {
   today: [
     ['09:30', 'Manufacturing PMI', 'GBP', 'medium', '49.8', '49.5', '49.2'],
@@ -96,3 +81,15 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
   }, {rootMargin: '0px 0px -25px'});
   document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
 }
+
+const slides = document.querySelector('.slides');
+document.querySelectorAll('[data-slide]').forEach(button => {
+  button.addEventListener('click', () => {
+    const screenshot = slides.querySelector('img');
+    const gap = parseFloat(getComputedStyle(slides).columnGap) || 0;
+    slides.scrollBy({
+      left: Number(button.dataset.slide) * (screenshot.offsetWidth + gap),
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+    });
+  });
+});
