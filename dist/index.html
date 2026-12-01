@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Follow market-moving economic releases, set price alerts, and understand the numbers with Forex News for Android.">
+<meta name="theme-color" content="#10152e">
+<title>Forex News — Live Economic Calendar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="top" id="top"><div class="shell nav">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true">▂▅▇</span>Forex News</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+<nav id="navigation" aria-label="Main"><a href="#calendar">Calendar</a><a href="#features">Features</a><a href="#faq">FAQ</a></nav>
+<a class="button nav-download" href="https://play.google.com/store/apps/details?id=com.forexnews.app">Get the app</a>
+</div></header>
+<main>
+<section class="hero"><div class="shell hero-grid">
+<div class="hero-copy">
+<p class="eyebrow"><span class="signal"></span> LIVE ECONOMIC CALENDAR FOR ANDROID</p>
+<h1>Know what<br>moves <em>markets.</em></h1>
+<p class="lede">Track economic releases as they happen, get alerted before they land, and understand what the numbers mean for the markets you follow.</p>
+<div class="actions"><a class="button primary" href="https://play.google.com/store/apps/details?id=com.forexnews.app"><span class="play" aria-hidden="true">▶</span> Get it on Google Play</a><a class="button outline" href="#calendar">Explore the calendar</a></div>
+</div>
+<div class="hero-art" aria-label="Illustrative Forex News app preview">
+<div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+<div class="phone-wrap"><div class="phone">
+<div class="status"><span>9:41</span><span>▴▴▴ ▰</span></div>
+<div class="app-brand"><span class="mark mini" aria-hidden="true">▂▅▇</span> Forex News <span class="app-dot" aria-hidden="true">◉</span></div>
+<div class="phone-title">Economic calendar</div>
+<div class="phone-tabs"><b>Today</b><span>Tomorrow</span><span>This week</span></div>
+<div class="phone-label">ECONOMIC RELEASES <span>UTC</span></div>
+<div class="phone-row"><span>🇺🇸</span><div><b>Core CPI (MoM)</b><small>13:30 · USD</small></div><span class="impact high">High</span></div>
+<div class="phone-values"><div><small>Actual</small><b>0.3%</b></div><div><small>Forecast</small><b>0.2%</b></div><div><small>Previous</small><b>0.3%</b></div></div>
+<div class="phone-row"><span>🇪🇺</span><div><b>ECB Rate Decision</b><small>14:15 · EUR</small></div><span class="impact high">High</span></div>
+<div class="phone-row"><span>🇬🇧</span><div><b>Manufacturing PMI</b><small>09:30 · GBP</small></div><span class="impact medium">Med</span></div>
+<div class="phone-row"><span>🇨🇦</span><div><b>Retail Sales</b><small>15:30 · CAD</small></div><span class="impact medium">Med</span></div>
+<div class="phone-bottom"><i></i></div>
+</div></div>
+<div class="float-card alert-float"><span class="tile-icon" aria-hidden="true">◴</span><div><small>RELEASE REMINDER</small><strong>US CPI in 5 minutes</strong></div></div>
+<div class="float-card ai-float"><span class="tile-icon green" aria-hidden="true">✦</span><div><small>AI MARKET SENTIMENT</small><strong>USD · Bullish</strong></div></div>
+<span class="sample">Illustrative app preview</span>
+</div></div></section>
+<div class="ticker" aria-label="Reports covered: NFP, CPI, FOMC, GDP, PMI, Retail Sales and Rate Decisions"><div class="ticker-track" aria-hidden="true"></div></div>
+
+<section class="shell section" id="calendar">
+<div class="section-heading reveal"><p class="eyebrow">ECONOMIC CALENDAR</p><h2>See what’s coming.<br>Compare what came out.</h2><p>Follow NFP, CPI, FOMC, GDP, PMI, retail sales and central bank decisions. Filter by country and impact, and view release times in your local time zone or one you choose.</p></div>
+<div class="calendar reveal">
+<div class="calendar-top"><div><h3>Economic calendar</h3><p>Sample data · All times UTC</p></div><label>Impact <select id="impact"><option value="all">All levels</option><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option></select></label></div>
+<div class="periods" aria-label="Calendar period"><button type="button" aria-pressed="true" data-period="today">Today</button><button type="button" aria-pressed="false" data-period="tomorrow">Tomorrow</button><button type="button" aria-pressed="false" data-period="week">This week</button></div>
+<div class="table-wrap"><table><thead><tr><th scope="col">Time</th><th scope="col">Event</th><th scope="col">Impact</th><th scope="col">Actual</th><th scope="col">Forecast</th><th scope="col">Previous</th></tr></thead><tbody id="events"></tbody></table></div>
+</div></section>
+
+<section class="feature-section" id="features"><div class="shell section">
+<div class="section-heading reveal"><p class="eyebrow">MARKET INSIGHTS &amp; ALERTS</p><h2>From the release<br>to the reaction.</h2></div>
+<div class="feature-grid">
+<article class="feature blue reveal"><span class="tile-icon" aria-hidden="true">✦</span><h3>AI trade verdicts</h3><p>See bullish, bearish or neutral sentiment with confidence scores and a breakdown of what each release could mean for specific currency pairs.</p><div class="visual verdict"><span>USD / JPY</span><b>Bullish bias</b><div class="meter"><i></i></div><small>Illustrative sentiment preview</small></div></article>
+<article class="feature lavender reveal"><span class="tile-icon" aria-hidden="true">◴</span><h3>Alerts before the release</h3><p>Choose countries and impact levels or set an alarm for one event. Get a countdown, a reminder before release and a notification when the actual figure is published.</p><div class="visual release"><span class="tile-icon" aria-hidden="true">◷</span><div><strong>FOMC rate decision</strong><small>Release reminder · In 5 minutes</small></div></div></article>
+<article class="feature mint reveal"><span class="tile-icon green" aria-hidden="true">⌁</span><h3>24/7 custom price alerts</h3><p>Set crossing alerts for gold, silver, EUR/USD, WTI crude, Bitcoin and more. Get a lock-screen notification when price crosses your target.</p><div class="visual price"><b>XAU/USD</b><span>Crosses above target</span><div class="candles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></article>
+<article class="feature cream reveal"><span class="tile-icon" aria-hidden="true">◎</span><h3>Market sessions &amp; overlaps</h3><p>Follow Sydney, Tokyo, London and New York on a 24-hour UTC map. See session opens, closes and liquidity overlaps at a glance.</p><div class="visual sessions"><div><span>Sydney</span><i></i></div><div><span>Tokyo</span><i></i></div><div><span>London</span><i></i></div><div><span>New York</span><i></i></div></div></article>
+</div></div></section>
+
+<section class="shell section tools-section"><div class="section-heading reveal"><p class="eyebrow">TRADER TOOLKIT</p><h2>Plan the trade.<br>Review the result.</h2></div>
+<div class="tool-grid">
+<article class="reveal"><span class="tile-icon" aria-hidden="true">▤</span><h3>Trade journal</h3><p>Log entries, exits, size, leverage, stops and targets. Review win rate, profit factor, best trade and net P&amp;L across forex, crypto, indices and commodities.</p></article>
+<article class="reveal"><span class="tile-icon" aria-hidden="true">±</span><h3>Risk calculators</h3><p>Calculate position size from your account risk percentage and plan trades with stop-loss and risk-to-reward calculators.</p></article>
+<article class="reveal"><span class="tile-icon" aria-hidden="true">Aa</span><h3>Forex dictionary</h3><p>Look up pip value, spreads, liquidity sweeps, hawkish and dovish policy, and other market terms.</p></article>
+<article class="reveal"><span class="tile-icon" aria-hidden="true">✧</span><h3>Plain-language AI summaries</h3><p>Understand surprises in CPI or jobs reports, their potential impact and how markets responded to similar releases.</p></article>
+<article class="reveal"><span class="tile-icon" aria-hidden="true">▦</span><h3>Home screen widget</h3><p>See upcoming releases without opening the app. The widget refreshes automatically and follows your impact filter.</p></article>
+<article class="reveal"><span class="tile-icon" aria-hidden="true">◐</span><h3>Themes and languages</h3><p>Choose a light theme or true AMOLED dark mode. Use the app in English, Spanish, French, German, Japanese, Arabic and more.</p></article>
+</div></section>
+
+<section class="faq-section" id="faq"><div class="shell section faq-grid"><div class="section-heading reveal"><p class="eyebrow">FAQ</p><h2>Good to know.</h2></div><div class="questions reveal">
+<details><summary>Who is Forex News for?</summary><p>Forex, gold, oil, index and crypto traders can follow releases that matter to their markets. Investors and students can use it to understand how economic indicators move markets.</p></details>
+<details><summary>Which countries and central banks are covered?</summary><p>Filter for the US, Euro Area, UK, Japan, China, Canada, Australia, Switzerland and 40+ more markets. Follow decisions from the Fed, ECB, Bank of England, Bank of Japan, RBA and others.</p></details>
+<details><summary>Can I change the calendar time zone?</summary><p>Forex News automatically shows events in your local time zone. You can also select a different time zone in the app.</p></details>
+<details><summary>Can I set an alert for a single release?</summary><p>Yes. Set an alarm on an event such as NFP or a Fed rate decision, or enable automatic alerts for your chosen countries and impact levels.</p></details>
+<details><summary>Where can I download Forex News?</summary><p>Forex News is available for Android on <a href="https://play.google.com/store/apps/details?id=com.forexnews.app">Google Play</a>.</p></details>
+</div></div></section>
+
+<section class="shell final-section"><div class="final-cta reveal"><p class="eyebrow">FOREX NEWS FOR ANDROID</p><h2>Be ready for<br>the next release.</h2><a class="button primary" href="https://play.google.com/store/apps/details?id=com.forexnews.app"><span class="play" aria-hidden="true">▶</span> Get it on Google Play</a></div></section>
+</main>
+<footer><div class="shell footer"><a class="brand" href="#top"><span class="mark" aria-hidden="true">▂▅▇</span>Forex News</a><span>Economic calendar and market alerts</span><a href="#top">Back to top</a></div></footer>
+</body></html>
