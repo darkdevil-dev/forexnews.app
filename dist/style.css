@@ -406,7 +406,7 @@ footer { background: #f7f6fb; border-top: 1px solid var(--line); }
 
 :root { color-scheme: light dark; }
 .brand-icon { display: block; border-radius: 0; object-fit: contain; }
-.final-cta img { display: block; max-height: none; object-fit: contain; width: clamp(100px, 15vw, 174px); }
+.final-cta img { display: block; }
 @media (prefers-color-scheme: dark) {
   :root { --ink: #f4effa; --muted: #c7c0d4; --line: #423b50; --purple-dark: #c9b8ff; }
   body, .feature-section { background: #16131d; }
