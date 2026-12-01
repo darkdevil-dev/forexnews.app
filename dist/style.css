@@ -474,3 +474,16 @@ footer { background: #f7f6fb; border-top: 1px solid var(--line); }
   #live-calendar td[colspan] { grid-column:1/-1; }
   .calendar-actions .button { width:100%; }
 }
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) {
+  .calendar-actions .button, .support-form .button {
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  .calendar-actions .button:hover, .support-form .button:not(:disabled):hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px #483c7e40;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .blog-card, .blog-card:hover, .blog-card:focus-within { transition:none; transform:none; }
+}
