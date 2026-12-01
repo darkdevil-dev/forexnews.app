@@ -73,3 +73,28 @@ document.querySelectorAll('[data-slide]').forEach(button => {
   });
 });
 
+
+const featured = document.querySelector('.featured-strip');
+if (featured) {
+  const row = featured.querySelector('.featured-row');
+  const toggle = featured.querySelector('button');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let paused = false;
+  let lastTouch = 0;
+  featured.querySelectorAll('img').forEach(image => {
+    image.addEventListener('error', () => image.remove());
+    if (image.complete && !image.naturalWidth) image.remove();
+  });
+  toggle.hidden = motion.matches;
+  motion.addEventListener('change', () => { toggle.hidden = motion.matches; });
+  toggle.addEventListener('click', () => {
+    paused = !paused;
+    toggle.textContent = paused ? 'Play' : 'Pause';
+  });
+  row.addEventListener('touchstart', () => { lastTouch = Date.now(); }, {passive:true});
+  setInterval(() => {
+    if (paused || motion.matches || document.hidden || featured.matches(':hover, :focus-within') || Date.now() - lastTouch < 4000) return;
+    if (row.scrollLeft + row.clientWidth >= row.scrollWidth - 1) row.scrollLeft = 0;
+    else row.scrollLeft += 1;
+  }, 35);
+}
