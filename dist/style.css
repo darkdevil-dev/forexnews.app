@@ -436,3 +436,11 @@ footer { background: #f7f6fb; border-top: 1px solid var(--line); }
 #live-calendar { min-height: 480px; width: 100%; }
 #live-calendar iframe { max-width: 100%; }
 @media (max-width:820px) { .top .menu { color: white; border-radius: 999px; background: transparent; border: 1px solid #ffffff80; padding: 7px 15px; } }
+
+.hero .actions img { display:block; box-sizing:border-box; flex:none; width:30px; height:30px; padding:5px; border-radius:50%; background:#6955d5; object-fit:contain; }
+.support-form { display:grid; gap:16px; max-width:650px; margin:24px 0; }
+.support-form label { display:grid; gap:6px; font-weight:600; }
+.support-form input:not([type=checkbox]), .support-form select, .support-form textarea { border:1px solid var(--line); border-radius:10px; background:Canvas; color:CanvasText; padding:12px; font:inherit; width:100%; }
+.support-form input[type=checkbox] { justify-self:start; }
+.support-form .button { justify-self:start; background:#5340b7; color:white; border:0; }
+.support-form .button:disabled { opacity:.65; }
