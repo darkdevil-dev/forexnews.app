@@ -547,3 +547,16 @@ footer { background: #f7f6fb; border-top: 1px solid var(--line); }
 .featured-badge img { max-width:125px; max-height:30px; }
 .featured-badge img + span { display:block; }
 .featured-badge span { line-height:1.25; overflow-wrap:anywhere; }
+
+.featured-strip {
+  display:flex; align-items:center; gap:clamp(8px,2vw,20px);
+  padding:7px 12px; border:0; border-radius:9px;
+  box-shadow:0 2px 12px #30205719;
+}
+.featured-heading { flex:none; margin:0; padding:0; white-space:nowrap; }
+.featured-heading h2 { font-size:.9rem; }
+.featured-row { flex:1; scrollbar-width:none; gap:16px; }
+.featured-row::-webkit-scrollbar { display:none; }
+.featured-badge { border:0; background:transparent; color:inherit; padding:0; min-height:32px; }
+.featured-badge img + span { display:none; }
+.featured-badge span { white-space:nowrap; }
