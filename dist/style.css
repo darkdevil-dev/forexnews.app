@@ -444,3 +444,15 @@ footer { background: #f7f6fb; border-top: 1px solid var(--line); }
 .support-form input[type=checkbox] { justify-self:start; }
 .support-form .button { justify-self:start; background:#5340b7; color:white; border:0; }
 .support-form .button:disabled { opacity:.65; }
+.cal-controls { display:flex; flex-wrap:wrap; align-items:end; gap:12px; margin-block:18px; }
+.cal-controls label { display:grid; gap:4px; }
+.cal-controls input, .cal-controls select, .cal-controls button { font:inherit; color:CanvasText; background:Canvas; border:1px solid var(--line); border-radius:9px; padding:9px; min-height:44px; }
+#live-calendar [role=status] { margin-block:14px; color:var(--muted); }
+#live-calendar .table-wrap { max-width:100%; }
+.blog-card { border-top:4px solid #8272df; transition:transform .2s,box-shadow .2s; }
+.blog-card:hover,.blog-card:focus-within { transform:translateY(-2px);box-shadow:0 9px 22px #483c7e20; }
+.blog-grid .blog-card:first-child { grid-column:1/-1; background:var(--purple);color:white;padding:clamp(20px,4vw,45px); }
+.blog-card:first-child :is(.eyebrow,h2 a,.reading-meta) { color:inherit; }
+.support-form { padding:clamp(14px,3vw,30px); border:1px solid var(--line);border-radius:18px; }
+.support-form label, .support-form select, .nav-panel a span { min-width:0; }
+@media(max-width:600px){.cal-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));}.cal-controls :is(input,select){width:100%;min-width:0;}.blog-grid{grid-template-columns:1fr}.support-form{max-width:100%}.nav-panel small{white-space:normal}}

@@ -73,21 +73,3 @@ document.querySelectorAll('[data-slide]').forEach(button => {
   });
 });
 
-const calendar = document.querySelector('#live-calendar');
-if (calendar) {
-  const theme = matchMedia('(prefers-color-scheme: dark)');
-  function loadCalendar() {
-    const wrapper = document.createElement('div');
-    wrapper.className = 'tradingview-widget-container';
-    const widget = document.createElement('div');
-    widget.className = 'tradingview-widget-container__widget';
-    const script = document.createElement('script');
-    script.src = 'https://s3.tradingview.com/external-embedding/embed-widget-events.js';
-    script.async = true;
-    script.textContent = JSON.stringify({width:'100%',height:480,locale:'en',colorTheme:theme.matches?'dark':'light',isTransparent:false});
-    wrapper.append(widget, script);
-    calendar.replaceChildren(wrapper);
-  }
-  loadCalendar();
-  theme.addEventListener('change', loadCalendar);
-}
