@@ -13,11 +13,15 @@ let loading = false;
 function render() {
   rows.replaceChildren();
   const selected = events.filter(event => event.day === day.value && (!currency.value || currency.value === event.currency) && (!impact.value || impact.value === event.impact));
+  const labels = ['Time', 'Currency', 'Event', 'Impact', 'Actual', 'Forecast', 'Previous'];
   for (const event of selected) {
     const row = rows.insertRow();
-    for (const value of [event.date.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'}), event.currency, event.title, levels[event.impact] || event.impact, event.actual, event.forecast, event.previous]) {
-      row.insertCell().textContent = value === '' || value == null ? '–' : value;
-    }
+    const values = [event.date.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit'}), event.currency, event.title, levels[event.impact] || event.impact, event.actual, event.forecast, event.previous];
+    values.forEach((value, index) => {
+      const cell = row.insertCell();
+      cell.dataset.label = labels[index];
+      cell.textContent = value === '' || value == null ? '–' : value;
+    });
   }
   if (!selected.length) {
     const cell = rows.insertRow().insertCell();
