@@ -403,3 +403,25 @@ footer { background: #f7f6fb; border-top: 1px solid var(--line); }
 @media (max-width: 490px) {
   .blog-grid { grid-template-columns: 1fr; }
 }
+
+:root { color-scheme: light dark; }
+.brand-icon { display: block; border-radius: 0; object-fit: contain; }
+.final-cta img { display: block; max-height: none; object-fit: contain; width: clamp(100px, 15vw, 174px); }
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #f4effa; --muted: #c7c0d4; --line: #423b50; --purple-dark: #c9b8ff; }
+  body, .feature-section { background: #16131d; }
+  footer, .faq-section, .calendar, .review, .blog-card, .questions details, .tool-grid article, .nav-panel { background: #231e2c; }
+  .feature.blue { background: #302a43; }
+  .feature.cream { background: #362d24; }
+  .feature.mint { background: #23382d; }
+  .feature.rose { background: #3b2732; }
+  .feature p { color: var(--muted); }
+  .feature-device, th, .periods button, .calendar-top select { background-color: #302a3a; }
+  .periods button[aria-pressed="true"] { background: #6248c9; }
+  .yellow-banner { color: #251e31; }
+  .stars { color: #ffcf68; }
+  .top .nav-panel a:hover { background: #393045; }
+  .content-header, .hero-action-icon { background: #503caa; }
+  .hero .outline:hover, .nav-download:hover { color: #291c43; }
+  .footer .brand { color: var(--ink); }
+}
