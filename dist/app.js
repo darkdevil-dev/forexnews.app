@@ -57,14 +57,39 @@ renderEvents();
 
 const menu = document.querySelector('.menu');
 const navigation = document.querySelector('#navigation');
+const triggers = [...navigation.querySelectorAll('.nav-trigger')];
+
+function setDropdown(active) {
+  for (const trigger of triggers) {
+    const open = trigger === active;
+    trigger.setAttribute('aria-expanded', String(open));
+    document.getElementById(trigger.getAttribute('aria-controls')).hidden = !open;
+  }
+}
+
 function setMenu(open) {
   menu.setAttribute('aria-expanded', String(open));
   navigation.classList.toggle('open', open);
+  if (!open) setDropdown(null);
 }
+
 menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') === 'false'));
+for (const trigger of triggers) {
+  trigger.addEventListener('click', () => {
+    setDropdown(trigger.getAttribute('aria-expanded') === 'true' ? null : trigger);
+  });
+}
 navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenu(false)));
+document.addEventListener('click', event => {
+  if (!navigation.contains(event.target) && !menu.contains(event.target)) setMenu(false);
+});
 document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+  if (event.key !== 'Escape') return;
+  const active = triggers.find(trigger => trigger.getAttribute('aria-expanded') === 'true');
+  if (active) {
+    setDropdown(null);
+    active.focus();
+  } else if (menu.getAttribute('aria-expanded') === 'true') {
     setMenu(false);
     menu.focus();
   }
