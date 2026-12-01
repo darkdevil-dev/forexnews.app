@@ -1,60 +1,3 @@
-const schedule = {
-  today: [
-    ['09:30', 'Manufacturing PMI', 'GBP', 'medium', '49.8', '49.5', '49.2'],
-    ['13:30', 'Core CPI (MoM)', 'USD', 'high', '0.3%', '0.2%', '0.3%'],
-    ['14:15', 'ECB Rate Decision', 'EUR', 'high', '—', '2.00%', '2.00%'],
-    ['15:30', 'Retail Sales (MoM)', 'CAD', 'medium', '—', '0.2%', '0.1%']
-  ],
-  tomorrow: [
-    ['07:00', 'Industrial Production', 'EUR', 'low', '—', '0.1%', '0.0%'],
-    ['13:30', 'Nonfarm Payrolls', 'USD', 'high', '—', '175K', '150K'],
-    ['15:00', 'Services PMI', 'USD', 'medium', '—', '52.4', '52.1']
-  ],
-  week: [
-    ['Mon 09:30', 'Manufacturing PMI', 'GBP', 'medium', '49.8', '49.5', '49.2'],
-    ['Tue 13:30', 'Core CPI (MoM)', 'USD', 'high', '0.3%', '0.2%', '0.3%'],
-    ['Wed 19:00', 'Fed Rate Decision', 'USD', 'high', '—', '3.75%', '3.75%'],
-    ['Thu 07:00', 'Industrial Production', 'EUR', 'low', '—', '0.1%', '0.0%'],
-    ['Fri 13:30', 'Nonfarm Payrolls', 'USD', 'high', '—', '175K', '150K']
-  ]
-};
-const tbody = document.querySelector('#events');
-const impact = document.querySelector('#impact');
-const periods = [...document.querySelectorAll('[data-period]')];
-let period = 'today';
-
-function renderEvents() {
-  tbody.replaceChildren();
-  const rows = schedule[period].filter(event => impact.value === 'all' || event[3] === impact.value);
-  if (!rows.length) {
-    const cell = tbody.insertRow().insertCell();
-    cell.colSpan = 6;
-    cell.textContent = 'No sample releases match this filter.';
-    return;
-  }
-  for (const [time, name, currency, level, actual, forecast, previous] of rows) {
-    const row = tbody.insertRow();
-    row.insertCell().textContent = time;
-    const event = row.insertCell();
-    const symbol = document.createElement('span');
-    symbol.className = 'event-symbol';
-    symbol.textContent = currency;
-    event.append(name, symbol);
-    const badge = document.createElement('span');
-    badge.className = 'impact ' + level;
-    badge.textContent = level[0].toUpperCase() + level.slice(1);
-    row.insertCell().append(badge);
-    for (const value of [actual, forecast, previous]) row.insertCell().textContent = value;
-  }
-}
-periods.forEach(button => button.addEventListener('click', () => {
-  period = button.dataset.period;
-  periods.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-  renderEvents();
-}));
-impact.addEventListener('change', renderEvents);
-renderEvents();
-
 const menu = document.querySelector('.menu');
 const navigation = document.querySelector('#navigation');
 const triggers = [...navigation.querySelectorAll('.nav-trigger')];
@@ -75,7 +18,18 @@ function setMenu(open) {
 
 menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') === 'false'));
 for (const trigger of triggers) {
-  trigger.addEventListener('click', () => {
+  const group = trigger.closest('.nav-group');
+  group.addEventListener('pointerenter', event => {
+    if (event.pointerType === 'mouse' && matchMedia('(min-width: 821px)').matches) setDropdown(trigger);
+  });
+  group.addEventListener('pointerleave', event => {
+    if (event.pointerType === 'mouse' && !group.contains(document.activeElement)) setDropdown(null);
+  });
+  group.addEventListener('focusout', event => {
+    if (!group.contains(event.relatedTarget) && trigger.getAttribute('aria-expanded') === 'true') setDropdown(null);
+  });
+  trigger.addEventListener('click', event => {
+    if (event.detail && matchMedia('(hover: hover) and (min-width: 821px)').matches) { setDropdown(trigger); return; }
     setDropdown(trigger.getAttribute('aria-expanded') === 'true' ? null : trigger);
   });
 }
@@ -118,3 +72,22 @@ document.querySelectorAll('[data-slide]').forEach(button => {
     });
   });
 });
+
+const calendar = document.querySelector('#live-calendar');
+if (calendar) {
+  const theme = matchMedia('(prefers-color-scheme: dark)');
+  function loadCalendar() {
+    const wrapper = document.createElement('div');
+    wrapper.className = 'tradingview-widget-container';
+    const widget = document.createElement('div');
+    widget.className = 'tradingview-widget-container__widget';
+    const script = document.createElement('script');
+    script.src = 'https://s3.tradingview.com/external-embedding/embed-widget-events.js';
+    script.async = true;
+    script.textContent = JSON.stringify({width:'100%',height:480,locale:'en',colorTheme:theme.matches?'dark':'light',isTransparent:false});
+    wrapper.append(widget, script);
+    calendar.replaceChildren(wrapper);
+  }
+  loadCalendar();
+  theme.addEventListener('change', loadCalendar);
+}
