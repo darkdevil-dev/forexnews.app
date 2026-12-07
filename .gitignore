@@ -22,4 +22,4 @@ cache/
 out/
 
 # Foundry dependencies
-lib/
+/lib/
