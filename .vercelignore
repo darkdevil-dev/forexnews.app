@@ -1,0 +1,7 @@
+contracts
+lib
+foundry.toml
+remappings.txt
+console.jsonl
+traces.jsonl
+.env

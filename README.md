@@ -30,6 +30,13 @@ Content lives in `src/content/`: blog posts in `blog/`, legal pages in `legal/`,
 
 Logos are in `public/images/` (`logo-white.png`, `logo-black.png`). Favicons and app icons (`favicon.ico`, `favicon.svg`, 16 and 32 pixel PNGs, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`), `manifest.webmanifest` and the social preview `og-image.png` are in `public/`. `sitemap.xml`, `robots.txt`, `llms.txt` and `llms-full.txt` are generated from the site content by `bun run seo:pages`.
 
+### Deploy to Vercel
+
+1. Push the repo to GitHub and import it at vercel.com/new.
+2. Leave the detected settings. `vercel.json` sets the install command (`bun install`), build command (`bun run build`), output folder (`dist`), trailing slashes and the single page app rewrite.
+3. Add the environment variable `VITE_WEB3FORMS_ACCESS_KEY` (Settings, Environment Variables) so the contact and delete account forms can send.
+4. Deploy, then add the `forexnews.app` domain in Project Settings, Domains.
+
 ### Download the source code
 
 In Arc Studio, open the **Code** panel and choose **Download Code** to get the whole project as a zip. Unzip it, then run `bun install` and `bun run dev`. Deploy the output of `bun run build` (the `dist/` folder) to any static host.
