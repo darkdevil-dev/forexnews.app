@@ -1,13 +1,9 @@
 /*
- *  ███████╗████████╗██╗   ██╗██████╗ ██╗ ██████╗
- *  ██╔════╝╚══██╔══╝██║   ██║██╔══██╗██║██╔═══██╗
- *  ███████╗   ██║   ██║   ██║██║  ██║██║██║   ██║
- *  ╚════██║   ██║   ██║   ██║██║  ██║██║██║   ██║
- *  ███████║   ██║   ╚██████╔╝██████╔╝██║╚██████╔╝
- *  ╚══════╝   ╚═╝    ╚═════╝ ╚═════╝ ╚═╝ ╚═════╝
+ *  Forex News website
+ *  https://forexnews.app
  *
- *  Built with Arc Studio
- *  https://studio.arc.io
+ *  This is a content site with no wallet features, so it mounts without the wallet and
+ *  query providers. That keeps the first load small and fast.
  */
 
 import './tracing'
@@ -15,29 +11,16 @@ import './console-capture'
 
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import { WagmiProvider } from 'wagmi'
-import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
-import { ConnectKitProvider } from 'connectkit'
 import { Toaster } from 'sonner'
-import { config } from './config'
 import App from './App'
 import { installShareSync } from './lib/share'
 import './index.css'
-
-const queryClient = new QueryClient()
 
 installShareSync()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <WagmiProvider config={config}>
-      <QueryClientProvider client={queryClient}>
-        <ConnectKitProvider>
-          <App />
-          <Toaster position="top-center" />
-        </ConnectKitProvider>
-      </QueryClientProvider>
-    </WagmiProvider>
+    <App />
+    <Toaster position="top-center" />
   </StrictMode>,
 )
-

@@ -173,7 +173,7 @@ function render(template: string, page: Page): string {
   out = swap(out, /<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(page.description)}" />`)
   out = swap(out, /<meta name="twitter:title"[^>]*>/, `<meta name="twitter:title" content="${esc(page.title)}" />`)
   out = swap(out, /<meta name="twitter:description"[^>]*>/, `<meta name="twitter:description" content="${esc(page.description)}" />`)
-  out = swap(out, /<div id="root"><\/div>/, `<div id="root">${page.html}</div>`)
+  out = out.replace('<!--prerender-->', `<div class="prerender">${page.html}</div>`)
   return out
 }
 
