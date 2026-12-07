@@ -1,7 +1,7 @@
-contracts
-lib
-foundry.toml
-remappings.txt
+/contracts
+/lib
+/foundry.toml
+/remappings.txt
 console.jsonl
 traces.jsonl
 .env
