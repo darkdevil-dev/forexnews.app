@@ -1,0 +1,34 @@
+# Forex News
+
+> Live forex economic calendar, release alerts, AI trade verdicts, a trade journal, risk calculators and a market session map for Android.
+
+Forex News (https://forexnews.app/) is an Android app for currency traders who follow scheduled data releases such as NFP, CPI and central bank decisions. This site holds the app overview, educational trading guides, legal pages and contact details. Content is educational and is not financial advice.
+
+## Core pages
+
+- [Forex News home](https://forexnews.app/): App overview, features, position size calculator, live market session map, reviews and FAQ.
+- [Blog](https://forexnews.app/blog/): How-to guides and explainers on the economic calendar, alerts, NFP, CPI and position sizing.
+- [Contact](https://forexnews.app/contact/): Support, feedback and partnerships. Email hello@forexnews.app.
+- [Google Play listing](https://play.google.com/store/apps/details?id=com.forexnews.app): Download the Android app.
+
+## Guides
+
+- [How to Read a Forex Economic Calendar (and Plan Your Week Around It)](https://forexnews.app/blog/how-to-read-forex-economic-calendar/): Learn what every column on a forex economic calendar means, how to judge impact levels and surprises, and how to build a weekly news plan in ten minutes.
+- [How to Set Up NFP, CPI and FOMC Alerts on Android](https://forexnews.app/blog/set-up-nfp-cpi-fomc-alerts-android/): Set up NFP, CPI and FOMC alerts on Android: automatic alarms by country and impact, single event alarms, price alerts and fixes for late notifications.
+- [What Is Nonfarm Payrolls (NFP) and How Does It Move the US Dollar?](https://forexnews.app/blog/what-is-nonfarm-payrolls-forex/): Nonfarm payrolls explained: what the US jobs report measures, which numbers matter beyond the headline, how NFP moves the dollar and how to prepare.
+- [Headline CPI vs Core CPI: Which One Moves Forex More?](https://forexnews.app/blog/headline-cpi-vs-core-cpi-forex/): Headline CPI includes food and energy, core CPI leaves them out. Compare the two, learn m/m versus y/y and see which one forex markets trade.
+- [How to Calculate Forex Position Size (Formula and Worked Examples)](https://forexnews.app/blog/forex-position-size-formula/): Use the forex position size formula step by step: risk amount, stop loss in pips, pip value and lot size, with EUR/USD and USD/JPY worked examples.
+
+## Legal
+
+- [Privacy Policy](https://forexnews.app/privacy/): How Forex News handles data: privacy practices and third-party advertising SDK disclosures (Google AdMob, Unity Ads, Unity LevelPlay, Meta Audience Network) for the Forex News Android app and website.
+- [Terms of Service](https://forexnews.app/terms/): Terms of Service for the Forex News Android app and forexnews.app website.
+- [Risk Disclaimer](https://forexnews.app/risk-disclaimer/): Risk disclaimer: Forex News is an economic calendar and calculation tool, not financial advice.
+- [Refund Policy](https://forexnews.app/refund-policy/): Official Refund Policy for the Forex News Android app and forexnews.app website.
+- [Delete Account and Data](https://forexnews.app/delete-account/): How to request deletion of data associated with the Forex News Android app. Verified requests are completed within 30 calendar days.
+
+## Optional
+
+- [Full text of guides and legal pages](https://forexnews.app/llms-full.txt): All guides and legal pages in one plain text file.
+- [Sitemap](https://forexnews.app/sitemap.xml): XML sitemap of every public page.
+- [Builder on X](https://x.com/BuildByAman/): Updates from the developer.

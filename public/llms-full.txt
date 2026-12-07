@@ -1,0 +1,1105 @@
+# Forex News: full text
+
+> Live economic calendar, market insights and alerts for Android.
+
+# How to Read a Forex Economic Calendar (and Plan Your Week Around It)
+
+URL: https://forexnews.app/blog/how-to-read-forex-economic-calendar/
+Published: 2026-12-05
+Type: How-to, Economic calendar
+
+Short answer: A forex economic calendar lists scheduled data releases by time and currency. For each one, compare the actual number with the forecast and the previous value, check the impact level, and decide ahead of time whether to trade it, avoid it, or reduce risk around it.
+
+Most traders open an economic calendar, see a wall of flags, numbers and colored dots, and close it again. That is a pity, because once you know what each piece means, the calendar becomes the simplest planning tool in forex. It tells you when the market is likely to move, which currencies are involved, and how much volatility to expect.
+
+This guide walks through the calendar column by column, then shows how to turn it into a weekly plan you can follow without watching the screen all day. It is educational, not financial advice. Trading leveraged products carries a high risk of loss.
+
+## What an economic calendar actually is
+
+An economic calendar is a schedule of data releases and policy events that are published on known dates and times. Governments, statistical agencies and central banks announce them in advance. Examples include the US employment report, consumer price inflation, gross domestic product, retail sales, purchasing managers surveys and interest rate decisions.
+
+Forex prices move on expectations about interest rates and economic strength. These releases are the moments when new information about both arrives all at once. The calendar does not predict the direction of the market. It tells you when the information arrives and how seriously the market tends to take it.
+
+Think of it as a weather forecast for volatility. You still decide whether to go out, but you can plan for the storm.
+
+## The columns, one by one
+
+Almost every calendar uses the same layout. In the Forex News app the events are grouped by day, shown in your local time zone and can be filtered by country and impact level.
+
+| Column | What it tells you |
+| --- | --- |
+| Time | When the release is published, in the time zone you selected |
+| Currency or country | Which currency is most affected, such as USD, EUR or GBP |
+| Event | The name of the indicator or meeting, for example Core CPI m/m |
+| Impact | A rating of the expected market importance |
+| Actual | The published result, filled in when it is released |
+| Forecast | The consensus expectation from economists |
+| Previous | The result of the last release, sometimes revised |
+
+### Time and currency
+
+The first two columns answer when and what. If you trade EUR/USD, events labeled USD and EUR matter for you directly. Events for other currencies still matter indirectly, since they can move risk sentiment and the dollar.
+
+Always confirm the time zone. A calendar set to the wrong zone is the most common reason traders are caught off guard. A calendar that follows your device time zone removes the problem, and you can switch to another zone when you want to compare with an exchange or a colleague.
+
+### Event name
+
+Names carry details that change the meaning. "CPI m/m" is the monthly change, "CPI y/y" is the annual change and "Core CPI" excludes food and energy. "Flash" or "preliminary" releases are early estimates that can be revised later. "Press conference" and "meeting minutes" are separate events from the rate decision itself, and each can move the market.
+
+### Impact
+
+Impact is a rating of how much an event has historically moved prices. Most calendars use three levels, often shown as red for high, orange for medium and yellow for low. We cover how to use these levels in the next section.
+
+### Actual, forecast and previous
+
+These three numbers are the heart of the calendar. The forecast is the market consensus. The actual is the real result. The previous is last time's result. The gap between actual and forecast is called the surprise, and it is usually what drives the first reaction.
+
+## How to judge impact levels
+
+Impact ratings are a shortcut for experience. A few rules of thumb help you use them well.
+
+- **High impact** events are the ones that can change expectations for interest rates: employment reports, inflation, central bank decisions and press conferences, and major growth data. Expect wide spreads, fast moves and possible slippage.
+- **Medium impact** events include retail sales, purchasing managers indexes, trade balances and some labor market data. They can matter a lot when markets are already nervous or when several surprises line up in the same direction.
+- **Low impact** events are secondary surveys and minor figures. They rarely cause lasting moves, though thin markets can still react briefly.
+
+> **Tip:** Ratings are a guide, not a promise. A medium event can become a market mover when traders are debating a central bank decision, and a high impact event can pass quietly when the number matches expectations. Keep notes on which releases actually move the pairs you trade.
+
+## How to read a release in three steps
+
+Here is a simple routine for interpreting any release after it is published.
+
+1. **Compare actual with forecast.** A number above or below the forecast is the surprise. A small miss usually matters less than a large one.
+2. **Compare with previous, including revisions.** Check whether the previous value was revised. A strong headline with a downward revision to last month can be less bullish than it looks.
+3. **Ask what it means for interest rates.** Strong growth or higher inflation can raise expectations of tighter policy, which tends to support a currency. Weak data can do the opposite. Always think about what the central bank cares about right now.
+
+Let us walk through an example with made up numbers. Suppose a country's monthly inflation is forecast at 0.3 percent and the actual comes in at 0.5 percent, while the previous was 0.2 percent. The surprise is positive and large, and inflation is accelerating. If the central bank is worried about prices, traders may expect tighter policy, and the currency could strengthen. If the central bank has said it is focused on growth rather than prices, the reaction could be muted.
+
+The same number can lead to different reactions at different times. That is why context matters more than the number itself.
+
+## Why surprises matter more than numbers
+
+Markets are forward looking. By the time a release appears, prices already reflect what most people expect. A result exactly in line with the forecast adds little new information. A result far from the forecast forces traders to adjust their expectations, which moves price.
+
+This explains two things that confuse beginners. First, good news can lead to a falling currency if it was less good than expected. Second, the same figure can cause a big move one month and almost none the next, depending on what the forecast was.
+
+When you look at the calendar, get into the habit of asking not "Is this number good?" but "Is this number better or worse than expected, and does it change what the central bank is likely to do?"
+
+## Filter the noise
+
+A full calendar shows dozens of events a day across more than forty countries. Trying to follow them all is a recipe for overwhelm. Filtering is the single most useful skill.
+
+- **Filter by currency.** Show only the currencies in the pairs you trade, plus the US dollar.
+- **Filter by impact.** Start with high and medium. Add low impact only if you trade very short term.
+- **Filter by day.** Look at today and tomorrow when you are in trading mode, and the full week when you are planning.
+
+The Forex News app lets you filter by country and impact, so the list shows only what matters to you. Fewer events means better preparation for each one.
+
+## Build a weekly news plan in ten minutes
+
+A plan turns the calendar from a curiosity into a tool. Do this once a week, ideally before the market opens on Monday.
+
+1. **Open the full week** and filter to high and medium impact for your currencies.
+2. **Pick the two or three key events.** These are the releases most likely to move your pairs, such as a central bank decision for one of the currencies you trade.
+3. **Write down the forecast and previous values** so you know what the market expects.
+4. **Choose your approach for each event:** trade it, avoid it, or just reduce risk on open positions.
+5. **Set alerts** so you are reminded minutes before each release.
+6. **Review on Friday.** Note how each event played out and whether your plan worked.
+
+If you only do one thing, do step four. Deciding in advance removes the pressure of choosing in the middle of a fast move.
+
+## Plan around clusters and quiet periods
+
+Events do not arrive evenly. Some days are crowded, with several high impact releases in a few hours. Others are quiet. Learn to recognize both.
+
+- **Clusters:** When two or three important releases sit close together, volatility can last longer, and the market may react to the combination rather than each number. Consider smaller positions or staying out.
+- **Quiet days:** Without scheduled catalysts, price often follows technical levels and the trend of the session. These can be good days for strategies that dislike news.
+- **Holidays:** When a major market is closed, liquidity drops and spreads can widen. A calendar that lists bank holidays helps you spot them.
+
+## Common mistakes when reading a calendar
+
+- **Trading the number instead of the surprise.** A good headline is not automatically bullish.
+- **Ignoring the time zone.** Check it before the first release of the week.
+- **Treating impact levels as guarantees.** They are historical averages.
+- **Forgetting revisions.** The previous value can change, and that matters.
+- **Trading every red event.** Skipping a release is a perfectly good decision.
+- **Ignoring correlated pairs.** A dollar surprise can hit several trades at once.
+- **Using no alerts.** Memory fails at the worst moments.
+
+## Put it into practice
+
+The best way to learn is to apply the routine on a demo account for a few weeks. Each week, pick one or two events, write down your forecast of how the market might react, then watch what actually happens. Over time you will see which releases matter for your pairs and which are noise.
+
+The Forex News app brings the pieces together on Android: a live economic calendar in your local time with actual, forecast and previous values, impact filters, release alerts and a countdown to the next high impact event. Pair it with a position size calculator so every event trade has a defined risk.
+
+## Wrap up
+
+Reading an economic calendar is not complicated once you know the pattern: check the time and currency, judge the impact, compare actual with forecast and previous, and think about interest rates. Filter ruthlessly, plan your week in ten minutes and decide in advance what you will do. The calendar will not tell you where price goes, but it will make sure you are never surprised by when it moves.
+
+## Frequently asked questions
+
+**What does impact level mean on a forex calendar?**
+Impact level is a rating of how much an event has historically moved the currency it affects. Red or high impact events such as US payrolls, inflation and central bank decisions usually move prices most. Medium and low events tend to cause smaller moves.
+
+**Does a better than forecast number always lift a currency?**
+No. The market reacts to the surprise relative to expectations, and to what the data implies for interest rates. A strong number that was already priced in, or a strong headline with a downward revision, can produce a weak reaction.
+
+**What is the previous value on an economic calendar?**
+The previous value is the result of the last release of the same indicator, shown so you can see the trend. It is sometimes revised, and the revised figure can matter as much as the new number.
+
+**How far ahead should I check the calendar?**
+Review the full week once, before the week starts, then check the next day each evening. Set alerts for the events you plan to trade or avoid so you do not rely on memory.
+
+**Why do release times look different on different calendars?**
+Calendars show times in a chosen time zone. A calendar that converts to your local time automatically avoids mistakes, especially in the weeks when daylight saving time changes in the US and Europe on different dates.
+
+---
+
+# How to Set Up NFP, CPI and FOMC Alerts on Android
+
+URL: https://forexnews.app/blog/set-up-nfp-cpi-fomc-alerts-android/
+Published: 2026-11-30
+Type: How-to, Alerts
+
+Short answer: Allow notifications for the app, choose the countries and impact levels you trade, pick a lead time such as 15 minutes, and add single event alarms for releases like NFP or an FOMC decision. Then turn off battery restrictions for the app so Android delivers alerts on time.
+
+The most expensive trading mistakes around news are not analysis errors. They are timing errors: you forgot a release, you read the time zone wrong, or you were away from the screen when the number hit. Alerts fix that, because they move the burden of remembering from you to your phone.
+
+This guide shows how to set up useful, low noise alerts for the three events most traders care about, nonfarm payrolls (NFP), consumer price inflation (CPI) and Federal Open Market Committee (FOMC) decisions, using the Forex News app on Android. It also covers price alerts and what to do when notifications arrive late. Nothing here is financial advice.
+
+## Decide what you actually need alerts for
+
+The first mistake is alerting on everything. If your phone buzzes twenty times a day, you will start ignoring it, and the alert that matters will get lost in the noise. Start with a short list.
+
+- **Events that move your pairs.** If you trade EUR/USD, that means high impact events for the US and the euro area.
+- **A small number of single event alarms** for releases you plan to trade or avoid, such as NFP or the next FOMC decision.
+- **Price levels you are watching,** such as a breakout level on gold or a target on EUR/USD.
+
+You can add more later. A quiet, trusted alert system is worth more than a loud one.
+
+## Step 1: Allow notifications
+
+Android needs your permission before an app can show notifications, so make sure it is switched on. On recent Android versions the app asks the first time you use alerts. If you dismissed the prompt, you can fix it any time.
+
+1. Open the Android Settings app.
+2. Go to Apps, then Forex News, then Notifications.
+3. Make sure notifications are allowed, and check that the alert categories inside are turned on.
+
+If you plan to rely on alerts, set the importance of the alert category to a level that makes sound or vibration, not "silent". A silent alert is easy to miss.
+
+## Step 2: Choose countries and impact levels
+
+Automatic alarms work best when they are filtered. In Forex News you choose the countries you care about and the impact levels that should trigger alerts. A typical setup for a US dollar and euro trader looks like this:
+
+- Countries: United States and Euro Area.
+- Impact: high for everything, and medium only if you trade short term.
+
+With that in place, the app schedules alarms for every matching event, so you do not need to add each one by hand. If you also trade the pound or the yen, add the United Kingdom or Japan, but expect more alerts.
+
+> **Tip:** Start with high impact only for one week. If you find you are missing events that matter, add medium impact for the countries you trade most.
+
+## Step 3: Pick a lead time
+
+The lead time is how long before the release the alert appears. The app supports lead times from a few minutes up to an hour, such as 5, 15, 30 or 60 minutes. The right choice depends on what you want the alert to do.
+
+| Lead time | Best for |
+| --- | --- |
+| 5 minutes | A final reminder when you already know your plan |
+| 15 minutes | Time to adjust stops and size, a good default |
+| 30 minutes | Preparing for a big event such as NFP or a rate decision |
+| 60 minutes | Planning around a busy day with several releases |
+
+Many traders use a longer lead time for the two or three big events of the month and a shorter one for everything else. You can do the same by setting a general lead time and then adding single event alarms with their own timing.
+
+## Step 4: Add single event alarms for NFP, CPI and FOMC
+
+Automatic alarms cover the schedule, but the events you really care about deserve a dedicated alarm. Open the event on the calendar and add an alarm to it. This is how to treat each of the big three.
+
+### Nonfarm payrolls
+
+NFP is the US employment report, usually published on the first Friday of the month at 8:30 a.m. Eastern Time. Add an alarm 30 minutes ahead so you can review the forecast, check open positions and decide whether to stay out. Our explainer on [what nonfarm payrolls are and how they move the dollar](/blog/what-is-nonfarm-payrolls-forex/) covers what to look for in the numbers.
+
+### Consumer price inflation
+
+CPI is published monthly in most major economies, and in the United States it also appears at 8:30 a.m. Eastern Time. Add an alarm 15 to 30 minutes ahead. Inflation data shapes interest rate expectations, which makes it one of the most closely watched releases. See [headline CPI versus core CPI](/blog/headline-cpi-vs-core-cpi-forex/) for which number matters more.
+
+### FOMC decisions
+
+The FOMC announces rate decisions after its meetings, and then the Federal Reserve chair holds a press conference shortly after. Treat it as two events: the statement and the press conference. Add one alarm for each, since the second often changes the market's reaction to the first.
+
+## Step 5: Turn on the "actual number" notification
+
+A pre-release alert tells you to get ready. A second notification when the actual number is published tells you what happened without opening the calendar and refreshing. Forex News can send both: one a few minutes before the release and another when the actual figure is out.
+
+That is useful when you are away from your desk, or when you want to avoid staring at the screen during the first seconds, which is the least reliable time to act. You get the result, then you decide.
+
+## Step 6: Set up price alerts
+
+Price alerts are different from event alerts. You pick a market and a level, then choose whether to be notified when price crosses above or crosses below it.
+
+1. Choose the instrument, for example gold (XAU/USD), silver, EUR/USD, WTI crude oil or Bitcoin.
+2. Enter the target price.
+3. Choose **Crosses Above** or **Crosses Below**.
+4. Save the alert.
+
+Use price alerts for levels you have already analyzed, such as a breakout level, a support zone or a take profit target. They free you from staring at charts and make sure you only look when something has happened.
+
+A few practical points:
+
+- Set the alert just beyond the level, not exactly on it, if you want confirmation that it broke.
+- Keep a short list. Old alerts you no longer care about add noise.
+- Remember that an alert is a notification, not an order. It does not place or close a trade.
+
+## Step 7: Make Android deliver alerts on time
+
+Alerts only help if they arrive on time. Android tries to save battery by putting apps to sleep, and that can delay notifications. If you notice late alerts, work through this checklist.
+
+1. **Battery usage.** In Settings, open Apps, then Forex News, then Battery, and choose unrestricted or the equivalent option so the system does not stop the app in the background.
+2. **Do Not Disturb.** Add Forex News to the list of apps allowed to interrupt, or schedule Do Not Disturb so it ends before the market opens.
+3. **Data saver.** Allow background data for the app, particularly if you use a data saving mode.
+4. **Manufacturer power settings.** Some phone brands have extra power managers. Look for options such as auto start, app lock or protected apps and allow the app.
+5. **Connection.** Push notifications need an internet connection. If your phone switches between Wi-Fi and mobile data, delays can occur.
+
+After changing settings, test with an event a few minutes away. If the alert arrives on time, you are set.
+
+## Add the home screen widget
+
+If you like to see what is coming without opening the app, add the widget to your home screen. It shows the next economic events, follows your impact filter and updates on its own. Combined with the countdown notification for the next high impact release, it keeps the schedule in front of you all day without extra effort.
+
+## A sample setup you can copy
+
+Here is a complete, low noise setup for a trader focused on EUR/USD and gold.
+
+- Countries: United States and Euro Area.
+- Impact: high only.
+- General lead time: 15 minutes.
+- Extra alarms: NFP at 30 minutes, the FOMC statement and press conference, and euro area inflation.
+- Actual number notification: on.
+- Price alerts: gold crossing above and below the two levels you are watching.
+- Widget: on the home screen.
+
+You will receive a handful of alerts a week, and each one will matter.
+
+## Troubleshooting common problems
+
+- **No alerts at all.** Check that notifications are allowed for the app and the alert category, then confirm that you selected countries and impact levels.
+- **Alerts at the wrong time.** Confirm the time zone used by the calendar and your phone. Automatic local time is the safest setting.
+- **Too many alerts.** Narrow the countries, raise the impact threshold, or remove low priority single event alarms.
+- **Alerts only when the app is open.** This points to battery optimization. Set battery to unrestricted for the app.
+- **Price alert did not fire.** Check that you chose the right direction, above or below, and that the level was actually crossed by the price source the app uses.
+
+## Wrap up
+
+Good alerts are specific, timed and quiet. Allow notifications, pick the countries and impact levels that match your pairs, choose a lead time that gives you room to act, add single event alarms for NFP, CPI and FOMC, and fix battery settings so Android delivers on time. Add price alerts for the levels you have already planned, and let your phone do the remembering.
+
+Remember that alerts help you prepare, not predict. Always size your trades with a [position size formula](/blog/forex-position-size-formula/) and read the [Risk Disclaimer](/risk-disclaimer/) before you trade.
+
+## Frequently asked questions
+
+**How early should an NFP alert fire?**
+Fifteen to thirty minutes is a common choice. That gives you time to close or reduce positions, check the forecast and decide on your approach. Choose a shorter lead time if you only want a final reminder, and a longer one if you need time to prepare.
+
+**Why did my alert arrive late or not at all?**
+The usual causes are blocked notifications, battery optimization that puts the app to sleep, Do Not Disturb mode, or an unstable connection. Check notification permission, set battery use to unrestricted for the app and test with an event a few minutes away.
+
+**Can I get an alert when the actual number is published?**
+Yes. Forex News can send one notification before a release and another when the actual figure is out, so you do not need to refresh the calendar.
+
+**What is the difference between event alerts and price alerts?**
+Event alerts are tied to the schedule of data releases and central bank meetings. Price alerts watch a market level, such as gold crossing above a target, and notify you when it is crossed.
+
+**Do I need an account to receive alerts?**
+Alerts are delivered to your device through Android push notifications. Your alert preferences, including lead times and chosen events, are used to schedule them. See the Privacy Policy for exactly what is handled.
+
+---
+
+# What Is Nonfarm Payrolls (NFP) and How Does It Move the US Dollar?
+
+URL: https://forexnews.app/blog/what-is-nonfarm-payrolls-forex/
+Published: 2026-11-24
+Type: Explainer, NFP
+
+Short answer: Nonfarm payrolls is the headline figure in the monthly US jobs report. It shows how many jobs the economy added outside farming. Forex traders watch it because it shapes expectations for Federal Reserve interest rates, and rate expectations are the biggest driver of the US dollar.
+
+On the first Friday of most months, currency markets pause for a few minutes of unusual quiet and then lurch. The cause is the US jobs report, known in trading circles as NFP, short for nonfarm payrolls. It is probably the single most famous data release in forex, and for good reason.
+
+This guide explains what NFP actually measures, which parts of the report matter beyond the headline, why it moves the dollar, and how to prepare for release day without being surprised. It is educational and not financial advice.
+
+## What nonfarm payrolls measures
+
+Nonfarm payrolls is the monthly change in the number of paid workers in the United States, excluding farm workers, private household employees, employees of nonprofit organizations that help individuals, and the military. The figure is published by the US Bureau of Labor Statistics as part of its Employment Situation report.
+
+A headline of plus 150,000 means that, according to the survey, the economy added about 150,000 net jobs in the reference month. A negative number means jobs were lost.
+
+The number comes from a large survey of businesses and government agencies, often called the establishment survey or payroll survey. Because it is a sample, it carries a margin of error, and it is revised in the following two months as more responses arrive. That revision detail becomes important later.
+
+## Why the report matters to forex
+
+Currencies respond to interest rates, and interest rates respond to the economy. The Federal Reserve has a dual mandate of maximum employment and stable prices. A strong labor market gives it room to keep rates higher, while a weakening labor market raises the odds of cuts.
+
+The jobs report therefore feeds directly into expectations for Fed policy. Traders use it to adjust the probability of future rate moves, and those probabilities flow into US Treasury yields and the dollar. The US dollar is on one side of most currency trades, so NFP often moves many pairs at once, including EUR/USD, USD/JPY, GBP/USD and gold.
+
+## The numbers inside the report
+
+The headline is only one line in a long report. Experienced traders look at several numbers together.
+
+| Number | What it shows | Why traders watch it |
+| --- | --- | --- |
+| Headline payrolls | Net change in jobs | The main surprise versus forecast |
+| Unemployment rate | Share of the labor force without work | A signal of slack in the labor market |
+| Average hourly earnings | Month on month and year on year wage growth | Wage pressure feeds into inflation |
+| Revisions | Changes to the previous two months | A large revision can outweigh the headline |
+| Participation rate | Share of adults working or looking for work | Explains why unemployment moves |
+| Average weekly hours | Hours worked | An early hint of hiring or cutbacks |
+
+### The headline versus the forecast
+
+Economists publish a consensus forecast ahead of the release, and the calendar shows it next to the previous value and the actual number. The gap between actual and forecast is the surprise, and it often drives the first reaction.
+
+### Wages
+
+Average hourly earnings are watched closely because wage growth can push up inflation. A strong job count with weak wages can send mixed signals, while a modest job count with strong wages can still worry the market about inflation. In periods when inflation is the central bank's main concern, wage data can matter as much as the headline.
+
+### Revisions
+
+The report revises the previous two months. A headline of 180,000 with a combined downward revision of 90,000 is not as strong as it first looks. Some traders add the revisions to the headline to get a net picture.
+
+### Unemployment rate
+
+The unemployment rate comes from a different survey, the household survey, which asks households about their work status. Because the two surveys use different methods, they sometimes disagree in the same month. The unemployment rate can change because people leave the labor force, not just because they find jobs, so the participation rate helps interpret it.
+
+## How NFP typically moves the dollar
+
+There is no guaranteed reaction, but a few patterns recur.
+
+- **Stronger than expected:** Often supports the dollar, since a strong labor market can mean the Fed keeps rates higher for longer. US yields may rise. Pairs such as EUR/USD can fall and USD/JPY can rise.
+- **Weaker than expected:** Often weighs on the dollar, since it raises the odds of rate cuts. Gold may rise as yields fall.
+- **In line with expectations:** Price may move little, and attention shifts to the details such as wages and revisions.
+- **Mixed reports:** A strong headline with weak wages or large downward revisions can cause a spike in one direction followed by a reversal.
+
+What the market already believes matters. If traders had priced in a rate cut and the data points to a stronger economy, the shift in expectations can be large. If the data confirms what everyone expected, the move can be small.
+
+## What the first minutes look like
+
+The first seconds after 8:30 a.m. Eastern Time are often chaotic. Liquidity providers pull back, spreads widen and orders fill at worse prices than requested. Price can jump in one direction, reverse and then jump again, a pattern often called a whipsaw.
+
+The first move is not always the real move. Because many algorithms trade the headline instantly, the initial spike can be reversed once participants digest the details. Many traders wait for a fifteen minute or thirty minute candle to close before deciding.
+
+> **Tip:** If you trade the release, plan for spreads that are several times wider than normal and for the possibility that a stop order will fill beyond your stop price. Size the position so that even a bad fill stays within your risk limit.
+
+## How to prepare for NFP day
+
+A short routine makes release day far less stressful.
+
+1. **Check the date and time** on the calendar in your local time zone. Add an alarm 30 minutes before.
+2. **Note the forecast and previous values** for the headline, unemployment rate and wages.
+3. **Look at the recent trend.** Has hiring been strengthening or slowing over the past several months?
+4. **Review your open trades.** Decide whether to close, reduce or hedge positions that are exposed to the dollar.
+5. **Choose your approach.** Stay out, trade the reaction after the dust settles, or take a small position before the release.
+6. **Calculate position size** from your risk limit and stop distance. Our [position size formula guide](/blog/forex-position-size-formula/) shows the math.
+7. **Plan the exit.** Write down where you will take profit and where you will stand aside.
+
+You can set NFP alarms in the Forex News app by following our guide to [setting up NFP, CPI and FOMC alerts on Android](/blog/set-up-nfp-cpi-fomc-alerts-android/).
+
+## Three ways traders approach NFP
+
+None of these is better in all conditions. Choose the one that fits your account size and temperament.
+
+- **Avoid it.** Close or reduce positions before the release and return after volatility settles. This removes slippage risk and emotional strain.
+- **Trade the reaction.** Wait for the first move, then trade a pullback or a break of the post release range with a defined stop. You give up the first seconds but avoid the worst of the noise.
+- **Trade the anticipation.** Take a position before the release based on your view of the forecast. This is the riskiest option, since the outcome is uncertain. If you do it, use small size.
+
+## NFP and other markets
+
+NFP is not only a forex event. It also moves Treasury yields, US stock indexes and gold. Gold often moves opposite to the dollar and yields, so a weak report can lift it while a strong report can pressure it. Traders in indexes may see the reaction depend on whether the market treats bad economic news as good news because it raises hopes of rate cuts. Keep an eye on bond yields during the release, since they often confirm the reaction.
+
+## Common mistakes
+
+- **Trading the headline only.** Check wages, revisions and the unemployment rate.
+- **Using normal position size.** Release day is not a normal day.
+- **Entering in the first seconds.** Spreads and slippage are at their worst.
+- **Ignoring the previous revision.** It can reverse the apparent message.
+- **Forgetting the time zone.** Confirm the local time of the release.
+- **Holding a full size position through the report by default.** Make it a decision, not an accident.
+
+## Other jobs data to watch
+
+NFP does not arrive alone. Several other labor releases give early hints. Weekly initial jobless claims show new applications for unemployment insurance. Private payroll reports and job openings surveys can come out earlier in the week and shift expectations ahead of NFP. If these point the same way, the market may already lean in that direction by Friday, which reduces the surprise.
+
+## Wrap up
+
+Nonfarm payrolls is the monthly count of jobs added in the US economy, and it matters to forex because it shapes expectations for Federal Reserve policy and therefore the dollar. The headline is only the start. Wages, revisions and the unemployment rate often decide how the market reacts. Prepare by checking the forecast, setting an alarm and sizing your position for wider spreads, and treat staying out as a legitimate choice.
+
+Use the Forex News calendar to see the actual, forecast and previous values in your own time zone, and read the [Risk Disclaimer](/risk-disclaimer/) before you trade.
+
+## Frequently asked questions
+
+**When is the NFP report released?**
+The US Bureau of Labor Statistics publishes the Employment Situation report monthly, usually on the first Friday of the month at 8:30 a.m. Eastern Time. Holidays and scheduling can shift the date, so confirm it on your calendar.
+
+**What counts as a good NFP number?**
+There is no fixed good number. What matters is the result compared with the forecast and with the trend, and what it implies for Federal Reserve policy. A number far above or below the forecast usually causes the biggest reaction.
+
+**Does a strong NFP always make the dollar rise?**
+Not always. A strong report often supports the dollar because it can lead to higher rates for longer, but the reaction depends on revisions, wages, the unemployment rate and what the market already expected.
+
+**What is the difference between nonfarm payrolls and the unemployment rate?**
+Nonfarm payrolls come from a survey of employers and count jobs. The unemployment rate comes from a separate household survey and measures the share of the labor force without work. They can tell different stories in the same month.
+
+**Is it safe to trade during NFP?**
+It is risky. Spreads widen, liquidity thins and price can move sharply in both directions in seconds. Many traders reduce size or stay out. If you trade it, define your risk first.
+
+---
+
+# Headline CPI vs Core CPI: Which One Moves Forex More?
+
+URL: https://forexnews.app/blog/headline-cpi-vs-core-cpi-forex/
+Published: 2026-11-17
+Type: Comparison, Inflation
+
+Short answer: Headline CPI measures all consumer prices, including food and energy. Core CPI removes those volatile items. Forex traders usually watch core CPI, and especially its monthly change, because it hints at underlying inflation and future interest rate decisions, but a large headline surprise can still move prices.
+
+Open an economic calendar on inflation day and you will see several lines that look almost identical: CPI m/m, CPI y/y, Core CPI m/m, Core CPI y/y. Each has its own forecast, its own previous value and sometimes a different market reaction. Which one should you care about?
+
+This comparison explains what each version measures, how they differ, and which one tends to drive forex. It is educational, not financial advice.
+
+## What CPI measures
+
+The consumer price index tracks the average change in prices paid by consumers for a basket of goods and services, such as food, housing, transportation, clothing and medical care. In the United States it is published monthly by the Bureau of Labor Statistics, usually around 8:30 a.m. Eastern Time. Other economies publish their own versions, such as the UK consumer price index and the euro area's harmonized index of consumer prices.
+
+Inflation matters to currencies because central banks set interest rates to keep it near a target. When inflation runs hot, they may raise rates or keep them high. When it cools, they may cut. Since currencies respond to rate expectations, CPI is among the most watched releases in forex.
+
+## Headline CPI
+
+Headline CPI is the broadest measure. It includes everything in the basket, including food and energy. It is the figure most people see in the news, and it reflects what households actually experience at the supermarket and the gas pump.
+
+**Strengths:** It is the full picture of consumer prices, and it matters for wage demands, consumer confidence and politics.
+
+**Weaknesses:** Food and energy prices can swing sharply because of weather, geopolitical events or supply disruptions. Those swings can cause headline inflation to jump or fall without any change in underlying demand. Central banks cannot do much about a sudden oil price spike, so they often look past it.
+
+## Core CPI
+
+Core CPI leaves out food and energy. The aim is to reveal the underlying trend that policy can influence. It tends to be steadier and is closer to what central banks consider persistent inflation.
+
+**Strengths:** Less noisy and more useful for judging where inflation is heading.
+
+**Weaknesses:** It can understate the pain consumers feel when energy and food prices rise. Critics also note that excluding items does not make them disappear from household budgets.
+
+## Side by side
+
+| | Headline CPI | Core CPI |
+| --- | --- | --- |
+| What it includes | All items, including food and energy | All items except food and energy |
+| Volatility | Higher | Lower |
+| What it shows | The total price pressure households feel | Underlying, persistent inflation |
+| Central bank focus | Important, but noise is discounted | Often the main signal |
+| Typical forex reaction | Large when the surprise is big or energy driven | Large when it shifts rate expectations |
+| Best use | Understanding the economy and politics | Judging the policy path |
+
+## Month on month versus year on year
+
+Each version appears in two forms on the calendar.
+
+- **Month on month (m/m)** is the change from the previous month. It is the freshest read, so it tends to produce the biggest surprise relative to forecast.
+- **Year on year (y/y)** is the change from the same month a year earlier. It shows the longer trend and is the number quoted in headlines such as "inflation is 3 percent". It moves more slowly, since a single month only replaces one month of the comparison.
+
+A practical rule: the monthly core number is often the biggest short term mover, while the annual figure sets the context. Both matter, and the calendar usually shows them on separate lines.
+
+> **Tip:** Check the forecast for each line. It is common for the monthly core number to surprise while the annual figure matches expectations, or the reverse. Trade the line that surprised.
+
+## Which one moves forex more?
+
+The honest answer is that it depends on the regime. In most conditions, traders focus on core, and particularly the monthly core number, because it best signals what the central bank will do. In periods when energy or food prices drive inflation, headline can dominate. Here is how to think about it.
+
+1. **When the central bank is focused on underlying inflation,** core is the headline. Markets compare core m/m with the forecast and adjust rate expectations accordingly.
+2. **When energy shocks dominate,** headline can matter more, particularly if it threatens to feed into wages and expectations.
+3. **When the two diverge,** the reaction can be messy. A hot headline with a soft core might cause a brief spike followed by a reversal as traders focus on the underlying trend.
+4. **When both surprise in the same direction,** the move is usually cleaner and larger.
+
+Look at how the currency reacted to the last several releases. That gives you a more reliable guide than any rule.
+
+## How inflation surprises translate into currency moves
+
+The usual chain is: inflation surprise, change in rate expectations, change in bond yields, change in currency.
+
+- **Hotter than expected:** Traders may expect tighter policy for longer. The currency often strengthens if the central bank is seen as likely to respond.
+- **Cooler than expected:** Traders may expect earlier or deeper rate cuts. The currency often weakens.
+- **In line:** Little reaction unless the details differ, such as shelter or services components.
+
+There are exceptions. If inflation is high because the economy is weak and the central bank is seen as unable to act, a hot number may weaken the currency instead. And when the market is already positioned for a surprise, even a "good" result can lead to a reversal. This is why the surprise relative to expectations matters more than the number.
+
+## Other CPI details traders watch
+
+The headline and core lines are only the start. Several components shape the reaction.
+
+- **Services inflation and shelter:** These are sticky and carry a large weight in the US index. Strength here suggests persistent inflation.
+- **Goods prices:** More sensitive to supply chains and currency moves.
+- **Supercore measures:** Some analysts look at services excluding housing as a guide to wage driven inflation.
+
+You do not need to track every component, but if a result looks odd, scan the details. A soft headline driven by a drop in used car prices says something different from a drop in services.
+
+## CPI around the world
+
+The pattern is similar elsewhere, but the details differ.
+
+- **United Kingdom:** The Bank of England watches headline CPI and services inflation closely. UK data often moves the pound sharply.
+- **Euro area:** The flash estimate of the harmonized index is published first, followed by a final release with more detail. The European Central Bank pays attention to core and services.
+- **Japan, Canada, Australia and others:** Each has its own methods and release schedule. Australia, for example, has historically published a monthly indicator alongside a more detailed quarterly report.
+
+Always check which version your calendar is showing and whether it is a flash or final release. Our guide to [reading a forex economic calendar](/blog/how-to-read-forex-economic-calendar/) explains how to spot these labels.
+
+## CPI versus PCE
+
+The Federal Reserve targets inflation using the personal consumption expenditures price index, not CPI. PCE has a different basket and weights, and it tends to run a little lower than CPI. It is released after CPI, so traders often use CPI and related data to forecast PCE.
+
+For forex, that means CPI usually moves the market first, while PCE confirms or adjusts the picture later. A surprise in CPI can lead to analysts changing their PCE forecasts within minutes.
+
+## How to prepare for CPI day
+
+1. **Check the time and set an alarm.** US CPI is usually at 8:30 a.m. Eastern Time. Our guide to [setting NFP, CPI and FOMC alerts on Android](/blog/set-up-nfp-cpi-fomc-alerts-android/) shows how.
+2. **Note the forecast and previous value for both core and headline,** m/m and y/y.
+3. **Identify which line matters most** based on what the central bank has said recently.
+4. **Reduce size or stay out** if you cannot accept wide spreads and slippage.
+5. **Plan the trade after the first reaction,** not in the first seconds.
+6. **Calculate position size** from your stop distance using the [position size formula](/blog/forex-position-size-formula/).
+
+## Common mistakes
+
+- **Reading only the headline.** The core line often carries the policy message.
+- **Ignoring m/m versus y/y.** They can send different signals on the same day.
+- **Assuming hot inflation always lifts the currency.** Context decides.
+- **Trading the first spike.** It often reverses.
+- **Forgetting about revisions.** Previous values can change.
+- **Not checking the central bank's stance.** The same number reads differently if the bank is hawkish or dovish.
+
+## Wrap up
+
+Headline CPI shows the total price pressure on households. Core CPI strips out food and energy to reveal the trend that central banks can influence. Forex traders usually watch the core monthly figure most closely because it best signals the likely policy path, but a large or energy driven headline surprise can still move prices, and the two together often produce the cleanest moves.
+
+Compare each line with its forecast, think about what it means for interest rates, and let the reaction prove itself before you trade. Use the Forex News calendar to see actual, forecast and previous values for each CPI line in your own time zone, and read the [Risk Disclaimer](/risk-disclaimer/) before you trade.
+
+## Frequently asked questions
+
+**What is the difference between headline CPI and core CPI?**
+Headline CPI covers the full basket of goods and services consumers buy. Core CPI excludes food and energy, whose prices swing a lot, to show the underlying trend of inflation.
+
+**Which CPI number do forex traders focus on?**
+Most focus on core CPI and compare it with the forecast, particularly the monthly change. Headline matters too, and when energy prices are driving inflation it can dominate the story.
+
+**What does CPI m/m versus y/y mean?**
+Month on month (m/m) is the change from the previous month. Year on year (y/y) is the change from the same month a year earlier. The monthly figure tends to surprise more, while the annual figure shows the longer trend.
+
+**Does higher inflation always strengthen a currency?**
+No. Higher inflation can strengthen a currency if it makes rate hikes more likely. It can weaken a currency if the central bank is expected to fall behind, or if inflation is hurting growth. The reaction depends on expectations.
+
+**Is PCE more important than CPI?**
+The US Federal Reserve targets inflation measured by the personal consumption expenditures (PCE) price index, so PCE matters for policy. CPI is released earlier, so it often moves markets first.
+
+---
+
+# How to Calculate Forex Position Size (Formula and Worked Examples)
+
+URL: https://forexnews.app/blog/forex-position-size-formula/
+Published: 2026-11-10
+Type: How-to, Position size
+
+Short answer: Lot size equals the amount you are willing to risk divided by the stop loss in pips times the pip value per lot. Decide your risk percentage first, place the stop where your trade idea is wrong, then let the formula tell you how many lots to trade.
+
+Two traders can take the same trade with the same entry, the same stop and the same target, and end the month with very different results. The difference is often position size. One risks a fixed, small slice of the account each time. The other trades whatever lot size feels right and occasionally gets hurt badly.
+
+This guide shows the position size formula, the three inputs you need, and worked examples for EUR/USD and USD/JPY. It ends with a cheat sheet and a list of mistakes to avoid. Everything here is educational, and trading leveraged products can lead to losses that exceed your expectations.
+
+## Why position size matters
+
+Your stop loss tells you how far price can move against you before the idea is wrong. Your position size decides how much that move costs. Without a formula, the cost varies from trade to trade: ten pips of risk on a large position might cost more than fifty pips on a small one.
+
+Sizing by risk makes every trade comparable. If you always risk one percent, a loss is one percent, whether the stop is 15 pips or 80. That consistency keeps drawdowns predictable and lets you judge your strategy on its merits instead of on luck with lot sizes.
+
+## The formula
+
+> **Lot size = (Account balance x Risk %) / (Stop loss in pips x Pip value per lot)**
+
+Break it into three inputs.
+
+1. **Risk amount in money.** Account balance multiplied by the percentage you are willing to lose on this trade.
+2. **Stop loss distance in pips.** The distance between your entry and your stop.
+3. **Pip value per lot.** How much one pip is worth for one lot of the pair you are trading, in your account currency.
+
+## Step 1: Decide your risk percentage
+
+Pick a percentage before looking at any chart. A common range is 0.5 to 2 percent. If you are new, or testing a strategy, the lower end is wise.
+
+The reason is the arithmetic of drawdowns. Losing 10 percent of an account requires a gain of about 11 percent to get back to even. Losing 50 percent requires a 100 percent gain. Keeping each loss small keeps the recovery climb gentle.
+
+For a 10,000 dollar account, the risk amount at different percentages is:
+
+| Risk % | Risk amount |
+| --- | --- |
+| 0.5% | 50 dollars |
+| 1% | 100 dollars |
+| 2% | 200 dollars |
+
+## Step 2: Place the stop where the idea is wrong
+
+Do not pick the stop to fit a lot size. Pick it based on the market. Common methods include placing it beyond a recent swing high or low, beyond a support or resistance zone, or at a multiple of average true range so it scales with volatility. Add a small buffer for the spread, especially around news.
+
+Then measure the distance in pips. For most pairs quoted to four decimals, a pip is 0.0001. For yen pairs, a pip is 0.01. If you enter EUR/USD at 1.0850 with a stop at 1.0825, the stop is 25 pips away.
+
+## Step 3: Find the pip value
+
+Pip value depends on the pair, the lot size and your account currency.
+
+| Lot type | Units | Pip value, USD quote pairs such as EUR/USD |
+| --- | --- | --- |
+| Standard lot | 100,000 | About 10 dollars |
+| Mini lot | 10,000 | About 1 dollar |
+| Micro lot | 1,000 | About 0.10 dollars |
+
+For pairs where the dollar is not the quote currency, you convert. USD/JPY, for example, is quoted in yen, so a pip on a standard lot is 1,000 yen. Divide by the current USD/JPY rate to get the dollar value. If USD/JPY is 150, one pip on a standard lot is about 6.67 dollars.
+
+> **Tip:** If your account is not in US dollars, convert the pip value to your account currency. Many brokers show pip value in the trade ticket, which is a good way to check your math.
+
+## Step 4: Put it together
+
+Now plug the inputs into the formula. Here are two worked examples.
+
+### Example 1: EUR/USD
+
+- Account: 10,000 dollars.
+- Risk: 1 percent, which is 100 dollars.
+- Entry 1.0850, stop 1.0825, so the stop is 25 pips.
+- Pip value: about 10 dollars per standard lot.
+
+Lot size = 100 / (25 x 10) = 0.40 lots.
+
+If the stop is hit, you lose about 100 dollars, which is 1 percent. If the stop were 40 pips instead, the size would be 100 / (40 x 10) = 0.25 lots, and the risk would still be 100 dollars.
+
+### Example 2: USD/JPY
+
+- Account: 5,000 dollars.
+- Risk: 1 percent, which is 50 dollars.
+- Stop: 30 pips.
+- USD/JPY rate: 150, so pip value is about 6.67 dollars per standard lot.
+
+Lot size = 50 / (30 x 6.67) = 0.25 lots.
+
+You can see how the pip value changes the answer. If you used 10 dollars per pip by mistake, you would calculate 0.17 lots and take less risk than planned. If you made the opposite mistake on another pair, you would take more.
+
+### Example 3: Same risk, three stop distances
+
+| Stop (pips) | Lots at 1% risk, EUR/USD, 10,000 dollar account |
+| --- | --- |
+| 15 | 0.67 |
+| 25 | 0.40 |
+| 50 | 0.20 |
+
+A tighter stop does not make the trade safer. It just allows a bigger size for the same risk, and tight stops are hit more often.
+
+## Round down, not up
+
+Brokers allow certain lot increments, often 0.01 lots. If the formula gives 0.427 lots, trade 0.42 or 0.40. Rounding up quietly increases your risk. Rounding down keeps you inside your limit.
+
+## Check margin and leverage
+
+Leverage determines how much margin the broker requires. It does not change how much you should risk. After calculating the size, confirm that your account can afford the margin without getting close to a margin call. If a position needs most of your account balance as margin, the trade is too large for your account no matter how the formula looks.
+
+## Adjust for costs and slippage
+
+Spreads, commissions and swaps are costs that add to your effective risk. Around news releases, spreads widen and stop orders can fill beyond the stop price. A pragmatic approach is to either reduce the position size a little or widen the stop and recalculate. Our guide on [NFP](/blog/what-is-nonfarm-payrolls-forex/) explains why release days are especially prone to slippage.
+
+## Account for correlation and total risk
+
+Taking five trades at 1 percent each is not the same as taking five independent risks. If the trades are correlated, they can lose together. Long EUR/USD and long GBP/USD, for instance, both bet against the dollar, so a dollar rally can hit both.
+
+Set a cap for total open risk, such as three percent of the account, and count correlated trades as one position when you measure it. The same logic applies to a position and an event: if you are exposed to the dollar, a US data release can hit you in several trades at once.
+
+## Position sizing for other instruments
+
+The principle is the same for gold, indices and crypto, but the contract specifications differ. For gold, check what one pip or one point is worth per lot at your broker, and how many ounces a standard lot represents. For indices, check the value of one point. The pip value part of the formula is the only piece that changes: find the value of a one unit move per lot, then use the same structure.
+
+## A cheat sheet you can keep
+
+1. Choose the risk percentage, for example 1 percent.
+2. Multiply by the account balance to get the risk amount.
+3. Set the stop where the idea is wrong and measure it in pips.
+4. Find the pip value per lot in your account currency.
+5. Divide the risk amount by the stop in pips times the pip value.
+6. Round down to the nearest lot increment.
+7. Check margin and total open risk.
+8. Place the trade with the stop already in.
+
+## Common mistakes
+
+- **Choosing the lot size first** and fitting the stop to it.
+- **Using the wrong pip value** for yen pairs or cross pairs.
+- **Moving the stop wider after entry** without reducing size.
+- **Increasing size after a loss** to win it back.
+- **Rounding up** the lot size.
+- **Ignoring correlation** across open trades.
+- **Treating leverage as a target.** The maximum leverage available is not an instruction.
+
+## Let a calculator do the arithmetic
+
+The formula is simple, but doing it by hand before every trade invites errors, especially when time is short. A calculator removes the risk of arithmetic slips. You can try the position size calculator on the [Forex News home page](/#calculators): enter your balance, risk percentage and stop loss in pips, and it returns the lot size. The Forex News app includes this and other calculators for Android, along with the economic calendar and alerts.
+
+Use sizing together with your calendar. Before any high impact release, recalculate your size for a wider stop, or decide to stay out. Our guide to [reading a forex economic calendar](/blog/how-to-read-forex-economic-calendar/) shows how to plan around the events that matter.
+
+## Wrap up
+
+Position sizing turns a stop loss into a known cost. Pick a risk percentage, place the stop where the idea is wrong, find the pip value and divide. Round down, check margin and watch total risk across correlated trades. Do this every time, and your losses become predictable, your drawdowns stay shallow and your results reflect your strategy rather than lucky lot sizes.
+
+Trading carries a high risk of loss. Read the [Risk Disclaimer](/risk-disclaimer/) before you trade, and test your process on a demo account first.
+
+## Frequently asked questions
+
+**What is the forex position size formula?**
+Position size in lots equals the account risk in money divided by the product of the stop loss in pips and the pip value per lot. Risk in money is the account balance multiplied by your risk percentage.
+
+**How much of my account should I risk per trade?**
+Many traders risk between 0.5 and 2 percent per trade. Smaller percentages keep drawdowns shallow, which matters most while you are learning or testing a strategy. The right number is the one you can accept without changing your plan after a loss.
+
+**What is the pip value for EUR/USD?**
+For a pair where the US dollar is the quote currency, such as EUR/USD, one pip is worth about 10 dollars per standard lot, 1 dollar per mini lot and 0.10 dollars per micro lot.
+
+**Why does the position size change when my stop changes?**
+Because the risk amount stays fixed. A wider stop means each lot can lose more, so you trade fewer lots to keep the same dollar risk. A tighter stop allows more lots for the same risk.
+
+**Does leverage change the position size?**
+Leverage changes the margin needed to open a position, not the risk you should take. Size the trade from your risk percentage and stop distance, then check that you have enough margin.
+
+---
+
+# Privacy Policy
+
+URL: https://forexnews.app/privacy/
+Last updated: 23 November 2026
+
+Forex News is an economic calendar and trading calculator app for Android. This policy sets out our data practices, third-party infrastructure, and advertising monetization SDK disclosures in full compliance with Google Play Developer policies.
+
+## 1. Who we are
+
+Forex News ("we", "us") publishes the Forex News Android application (package: com.forexnews.app) and the official website at forexnews.app. This policy explains what information the app and website handle, why, and what privacy controls you have over your data.
+
+## 2. Information we handle
+
+Forex News is built to operate without requiring user registration or account creation. We do not ask for your real name, email address, brokerage credentials, trading account numbers, or bank details.
+
+- App diagnostics: crash reports, device model, Android OS version, and app version, used to maintain application stability and performance.
+- Alert preferences: custom economic events, currency pairs, and lead times you select. These preferences are stored locally on your device so your alerts fire accurately.
+- Notification token: an anonymous Firebase Cloud Messaging (FCM) registration token used solely to route scheduled event alerts to your device.
+- Advertising identifiers & device signals: pseudonymous identifiers such as the Google Play Advertising ID (AAID), coarse IP location, device model, and ad performance metrics processed by our third-party advertising partners (Google AdMob, Unity Ads, Unity LevelPlay, and Meta Audience Network) as detailed in Section 6.
+- Website analytics: aggregated page views, referrer domains, and general technical parameters (such as browser type and approximate country).
+
+## 3. What we never collect
+
+- Your trading brokerage login credentials, open trading positions, order book history, or equity balances.
+- Your personal contacts, address book, phone numbers, or text messages.
+- Your photo gallery, camera, microphone, or storage files.
+- Your precise GPS coordinates or real-time physical location.
+- Credit card or banking payment details (in-app transactions or subscriptions, if any, are processed exclusively through Google Play Billing).
+
+## 4. How we use information
+
+We use collected information to deliver real-time economic calendar events and custom alerts, diagnose technical crashes and memory leaks, improve application performance, and provide a sustainable free service through ad-supported monetization. We do not sell your personal data to data brokers.
+
+## 5. Notifications & User Controls
+
+Economic calendar alerts are strictly optional. Android requires your explicit consent before push notifications can appear. You can configure granular lead times (5, 15, 30, or 60 minutes before the print) or disable notifications entirely at any time within the app settings or via Android system settings (Settings > Apps > Forex News > Notifications).
+
+## 6. Third-party services & Advertising SDKs
+
+To keep the Forex News application free and continually updated with high-frequency macroeconomic data and 16 trading calculators, we integrate reputable third-party infrastructure and advertising SDK partners. These partners process information under their respective privacy policies.
+
+### 6.1 Core App Infrastructure & Push Notifications
+
+- Google Play Services (Google LLC): App distribution, automated update delivery, and platform integrity checks.
+- Google Firebase Cloud Messaging & Crashlytics (Google LLC): Real-time push notification dispatch and anonymous crash diagnostics.
+- Institutional Macroeconomic Feeds: Live economic calendar event schedules, consensus forecasts, and historical indicator revisions.
+
+### 6.2 Advertising & Monetization Partners (AdMob, Unity, LevelPlay, Meta)
+
+Our mobile application integrates authorized third-party ad networks and mediation platforms to serve banner, interstitial, and optional rewarded video advertisements. These monetization SDKs may collect and process device telemetry, the Google Play Advertising ID (AAID), coarse IP geolocation (city/country level), and ad interaction events (impressions, clicks, and video completion rates):
+
+- Google AdMob (Google LLC): Serves mobile banner, native, and interstitial ads. Processes AAID, IP address, device specifications, and anti-fraud telemetry. Policy: [https://policies.google.com/technologies/ads](https://policies.google.com/technologies/ads)
+- Unity Ads (Unity Technologies): Delivers mobile video and interactive ads, including optional user-initiated rewarded video sessions. Processes advertising identifiers, device model, language, and ad engagement metrics. Policy: [https://unity.com/legal/privacy-policy](https://unity.com/legal/privacy-policy)
+- Unity LevelPlay / ironSource (Unity Technologies): Acts as our ad mediation platform, intelligently routing ad requests across connected ad networks to optimize ad delivery and prevent blank ad spaces. Processes device signals, network status, and mediation analytics. Policy: [https://unity.com/legal/privacy-policy](https://unity.com/legal/privacy-policy)
+- Meta Audience Network (Meta Platforms, Inc.): Displays targeted display and video ad inventory. Processes advertising identifiers, general device information, and ad interaction signals in accordance with Meta privacy controls. Policy: [https://www.facebook.com/privacy/policy/](https://www.facebook.com/privacy/policy/)
+
+### 6.3 How to Opt Out of Personalized Ads on Android
+
+You have direct control over personalized advertising on your Android device. You can reset or permanently delete your Google Advertising ID at any time:
+
+- Open your device Settings app.
+- Navigate to Privacy > Ads (or Google > Ads on older Android versions).
+- Tap 'Reset advertising ID' to disconnect past ad profiles, or tap 'Delete advertising ID' to prevent apps from accessing your identifier.
+- When you delete your advertising ID, ad networks cannot track your device across applications, and you will receive only non-personalized or contextual advertisements.
+
+## 7. Retention and security
+
+Diagnostic and crash logs are retained for a limited period (typically 90 days or less) to investigate stability issues, after which they are automatically purged or aggregated. Alert preferences are saved locally on your device and are cleared immediately upon application uninstallation. All data transmitted between the app, our website, and cloud endpoints is encrypted using TLS/HTTPS protocols.
+
+## 8. Data Deletion Rights (Google Play Compliance)
+
+Under Google Play User Data policies and global privacy regulations (including GDPR and CCPA), you have the right to request the permanent deletion of any data associated with your device. You can submit an account and data deletion request through our interactive portal at forexnews.app/delete-account or by emailing [hello@forexnews.app](mailto:hello@forexnews.app) with the subject line 'Account Deletion Request'. All requests are permanently fulfilled within 30 days.
+
+## 9. Children's Privacy
+
+Forex News is strictly designed for adult financial market traders and analysts. The service is not targeted at or intended for children under 18 years of age, and we do not knowingly collect personal information from minors.
+
+## 10. International transfers
+
+Our third-party cloud and monetization providers may process data in data centers located in the United States and other global jurisdictions. These providers employ standard contractual clauses and security certifications to safeguard cross-border data transfers.
+
+## 11. Changes to this policy
+
+We may update this Privacy Policy from time to time to reflect changes in our app features, monetization partners, or legal requirements. When updates occur, the 'Last updated' date at the top of this document will be revised accordingly.
+
+## 12. Contact
+
+For questions, privacy inquiries, or data protection requests, contact our developer operations team directly at [hello@forexnews.app](mailto:hello@forexnews.app).
+
+---
+
+# Terms of Service
+
+URL: https://forexnews.app/terms/
+Last updated: 8 November 2026
+
+These terms cover your use of the Forex News Android app and this website, including the limits of what the calendar, alerts and calculators can promise.
+
+## 1. Agreement
+
+By downloading, installing or using the Forex News application or visiting forexnews.app, you agree to these terms. If you do not agree, please do not use the service.
+
+## 2. What the service is
+
+Forex News is an information and calculation tool for people who follow financial markets. It displays economic calendar data, sends the alerts you configure, and performs trading arithmetic. It is not a broker, a trading platform, a signal service or a portfolio manager, and it never places orders on your behalf.
+
+## 3. Not financial advice
+
+Nothing in the app or on this website is investment, financial, legal or tax advice, and nothing should be read as a recommendation to buy or sell any instrument. You are solely responsible for your trading decisions.
+
+## 4. Data accuracy
+
+Calendar data is compiled from third-party sources and is provided as-is. Release times, forecasts and actual values can be revised, delayed or published incorrectly by the original source. Always confirm against a primary source before acting on any figure.
+
+## 5. Calculations
+
+The calculators return estimates based on the numbers you enter. Broker rules, contract specifications, spreads, commissions, swap rates and rounding can all change the real figure. Treat the output as a working estimate, not a guarantee.
+
+## 6. Your licence to use the app
+
+We grant you a personal, non-exclusive, non-transferable, revocable licence to use the app on devices you own or control, for your own non-commercial use. You may not copy, resell, sublicense, reverse-engineer or redistribute the app or its data feeds, or use automated means to scrape the calendar.
+
+## 7. Subscriptions, Billing & Refund Policy
+
+Certain features, premium tools, or ad-free experiences may require a paid subscription or in-app purchase managed through Google Play Store billing.
+
+All purchases and subscription payments are strictly final and non-refundable once provisioned. We do not provide refunds or credits for partial subscription periods, unused features, change of mind, trading losses, or forgotten auto-renewals.
+
+The sole exception: If your payment is successfully debited but due to a verified technical failure the subscription fails to activate or become accessible on your account, and cannot be resolved, you may request a refund within 7 calendar days with valid proof of purchase (GPA Order ID). Please review our dedicated Refund Policy (/refund-policy) for complete details.
+
+Subscriptions auto-renew automatically unless cancelled at least 24 hours prior to the renewal date via your Google Play account settings. Uninstalling the application does not cancel an active subscription.
+
+## 8. Third-party services and stores
+
+The app is distributed through Google Play, and its use is also subject to Google's terms. Market data and notification delivery depend on third-party providers whose availability we do not control.
+
+## 8. Availability and changes
+
+We may add, change, suspend or discontinue features - including the calendar feed, alerts or individual calculators - at any time. We aim to keep the service available, but we do not guarantee uninterrupted access.
+
+## 9. Limitation of liability
+
+To the fullest extent permitted by law, Forex News is not liable for any trading losses, lost profits, lost data or indirect or consequential loss arising from your use of, or inability to use, the app or this website - including any reliance on calendar data, alerts or calculator output.
+
+## 10. Intellectual property
+
+The Forex News name, logo, interface and original content belong to us. Economic data remains the property of its respective providers. Nothing in these terms transfers ownership of that material to you.
+
+## 11. Termination
+
+You may stop using the service at any time by uninstalling the app. We may suspend or end access where these terms are breached or where we are required to by law.
+
+## 12. Changes to these terms
+
+We may update these terms from time to time. The date at the top of this page shows the current version, and continued use of the app after a change means you accept the updated terms.
+
+## 13. Contact
+
+For anything related to these terms: [hello@forexnews.app](mailto:hello@forexnews.app).
+
+---
+
+# Risk Disclaimer
+
+URL: https://forexnews.app/risk-disclaimer/
+Last updated: 8 November 2026
+
+Forex News is a market information tool. Please read this before you use its calendar, alerts or calculators to make a trading decision.
+
+## 1. Trading carries substantial risk
+
+Foreign exchange and leveraged products carry a high level of risk. Losses can exceed your initial deposit, and a large share of retail accounts lose money when trading. You should not trade with funds you cannot afford to lose.
+
+## 2. Forex News does not give advice
+
+Forex News reports economic data and performs arithmetic. It does not provide signals, recommendations, predictions or investment advice, and no content in the app or on this website should be interpreted that way.
+
+## 3. Economic data is unpredictable
+
+A scheduled release says what time a number is published, not what it will say or how a market will react. Prices can move sharply in either direction regardless of whether a release beats or misses its forecast, and liquidity can disappear around major events.
+
+## 4. Alerts are a convenience, not a guarantee
+
+Push notifications depend on your device, network and operating system, and may be delayed or fail to arrive. Never rely on an alert as the only safeguard for an open position.
+
+## 5. Calculator output is an estimate
+
+Calculations use the inputs you provide and standard formulas. Your broker's contract specifications, leverage rules, spreads, commissions, financing charges and rounding conventions may produce different results.
+
+## 6. Third-party data
+
+Calendar figures come from third-party sources and may be delayed, revised or incorrect. We are not responsible for errors in that data or for any decision made on the basis of it.
+
+## 7. Your responsibility
+
+You are solely responsible for your own research, risk management and trading decisions, and for complying with the laws and regulations that apply to you in your jurisdiction.
+
+## 8. Contact
+
+Questions about this disclaimer: [hello@forexnews.app](mailto:hello@forexnews.app).
+
+---
+
+# Refund Policy
+
+URL: https://forexnews.app/refund-policy/
+Last updated: 10 November 2026
+
+Our comprehensive refund policy for Forex News. All purchases are final, with exceptions strictly limited to verified technical billing non-activation.
+
+## 1. Overview & General Policy
+
+Forex News ("we", "us", or "our") provides digital software services, real-time economic calendar tracking, notification infrastructure, and financial analytical calculators accessible through our Android application and website (forexnews.app).
+
+Because our digital products, Pro features, and subscriptions provide immediate digital access upon purchase, ALL PURCHASES AND SUBSCRIPTION PAYMENTS ARE STRICTLY NON-REFUNDABLE AND FINAL, subject only to the single technical exception expressly defined in Section 2 below.
+
+By purchasing a subscription, digital upgrade, or in-app product, you expressly acknowledge and agree that your statutory right of withdrawal/cancellation for digital content is waived once digital provisioning commences, and you agree to be bound by the terms of this Refund Policy.
+
+## 2. The Sole Eligible Exception: Technical Non-Activation
+
+A refund will be granted ONLY AND EXCLUSIVELY under the following condition:
+
+A user completes a valid payment transaction, their payment method is successfully debited, but due to a verified server-side technical defect, database failure, or billing integration error, the purchased Pro/Subscription features were NOT activated or accessible on the user's account.
+
+If our technical team verifies that the payment was received but the digital service failed to provision entirely due to our technical malfunction, and the issue cannot be resolved within 48 hours of notification, we will issue a full 100% refund of the affected transaction.
+
+## 3. Non-Refundable Circumstances (No Exceptions)
+
+Except for the technical failure explicitly stated in Section 2, absolutely no refunds, partial refunds, credits, or prorated reimbursements will be issued under any circumstances, including but not limited to:
+
+• Change of mind: Deciding you no longer need, want, or enjoy the application after purchase.
+
+• Failure to cancel auto-renewal: Forgetting to turn off or cancel an auto-renewing subscription before the next recurring billing date.
+
+• App uninstallation: Uninstalling or deleting the application from your mobile device does not automatically cancel an active Google Play subscription.
+
+• Trading results: Any trading losses, missed market opportunities, or dissatisfaction with economic events, volatility, or third-party market data.
+
+• Misunderstood functionality: Expecting investment recommendations, automated trading, trading signals, or broker integration (Forex News is strictly an informational and calculation tool).
+
+• Device incompatibility: Attempting to use the application on unsupported, jailbroken, rooted, or outdated Android operating systems.
+
+• Partial or unused periods: Unused days, weeks, or months remaining on a monthly, quarterly, annual, or multi-year subscription plan.
+
+## 4. Subscription Cancellation Policy
+
+You have the right to cancel your subscription auto-renewal at any time:
+
+For subscriptions purchased via Google Play Store, you must manage and cancel your subscription directly through the Google Play app: Google Play Store > Profile Icon > Payments & Subscriptions > Subscriptions > Forex News > Cancel Subscription.
+
+When you cancel an auto-renewing subscription, auto-renewal will be turned off immediately. You will retain full access to all purchased Pro features until the end of your current paid billing period. No prorated or partial refund will be provided for the remaining days of the current billing cycle.
+
+## 5. How to Submit a Technical Refund Claim
+
+If you believe your transaction qualifies for a refund under the technical non-activation exception described in Section 2, you must submit a formal refund request within 7 calendar days of the transaction timestamp.
+
+Email your claim to: [hello@forexnews.app](mailto:hello@forexnews.app) with the subject line: "Refund Claim: Technical Non-Activation - [Your Order ID]".
+
+Your request MUST include all of the following information:
+
+1. Full Name and registered account email address.
+
+2. Official Google Play Order Number (formatted as GPA.XXXX-XXXX-XXXX-XXXXX) or payment processor receipt.
+
+3. Exact transaction date, time, and currency amount.
+
+4. A clear description of the technical issue, accompanied by screenshots showing payment confirmation and the corresponding locked/unactivated state inside the application.
+
+Claims submitted without valid transaction proof or submitted outside the 7-day window will not be eligible for review.
+
+## 6. Investigation and Refund Processing
+
+Upon receiving your claim, our engineering team will inspect transaction logs, Google Play Real-Time Developer Notifications (RTDN), and account entitlement records.
+
+We will respond to your request within two (2) business days.
+
+If a genuine technical failure is confirmed, our support team may first offer to immediately activate and provision your subscription manually, along with appropriate complimentary extension time for the inconvenience.
+
+If manual provisioning is impossible or if you decline activation due to the technical failure, an authorized refund will be processed immediately. Refunds are returned strictly to the original payment method used. Depending on your financial institution or card issuer, funds typically reflect in your account within 5 to 10 business days.
+
+## 7. Google Play Purchases
+
+Because the Forex News Android application is distributed through the Google Play Store, in-app purchases are subject to Google's standard developer billing frameworks. Users may also request refunds directly from Google Play within 48 hours of purchase by visiting play.google.com and checking their Order History, subject to Google Play's refund guidelines.
+
+## 8. Chargebacks and Fraud Prevention
+
+We urge users to contact our support team directly to resolve any technical billing errors. Initiating an unjustified chargeback, payment dispute, or fraudulent payment reversal without first contacting our support team constitutes a breach of our Terms of Service.
+
+We reserve the right to immediately suspend or permanently terminate user accounts, revoke digital licences, and dispute false chargebacks with supporting server logs and proof of digital delivery.
+
+## 9. Contact Us
+
+For any billing questions, subscription inquiries, or technical support requests regarding this Refund Policy, please contact our support desk:
+
+Email: [hello@forexnews.app](mailto:hello@forexnews.app)
+
+Website: [https://forexnews.app](/)
+
+---
+
+# Delete Account and Data
+
+URL: https://forexnews.app/delete-account/
+Last updated: 23 November 2026
+
+Request deletion of data associated with the Forex News Android app.
+
+## How to request deletion
+
+Forex News lets you sign in with Google. Your alert preferences and journal entries live on your device, so you can remove them at any time by clearing the app storage in Android settings or by uninstalling the app. To delete data held on our side, including data linked to your Google sign-in, use the form below.
+
+You can also email [hello@forexnews.app](mailto:hello@forexnews.app) with the subject line "Data deletion request". Please include the following so we can verify and process your request:
+
+- The Google account email you use to sign in to the app.
+- The Android device model and app version you used.
+- Your advertising ID, if you want us to look for records tied to it. You can find it in Android settings under Privacy and Ads.
+
+## What happens next
+
+Verified requests are completed within 30 calendar days. We will confirm by email once deletion is finished.
+
+## What is deleted
+
+- Profile details received through Google sign-in, such as your name and email address.
+- Notification tokens and alert preferences linked to your device or account.
+- Diagnostic records that can be linked to your device.
+- Any support correspondence you ask us to remove, unless we must keep it to meet a legal obligation.
+
+## What we cannot delete
+
+Data held by third parties, such as Google Play, Google Firebase and the advertising networks listed in our privacy policy, is governed by their own policies. You can reset or delete your Android advertising ID at any time in your device settings. Aggregated and anonymous statistics that cannot identify you may be retained.
+
+## More information
+
+For details about what the app handles and how long it is retained, read the [Privacy Policy](/privacy/). For other questions, visit the [Contact](/contact/) page.

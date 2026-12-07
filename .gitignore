@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+
+# Secrets and local state
+.env
+.env.*
+!.env.example
+.circle/
+recovery_file*
+
+# Arc Studio runtime captures
+traces.jsonl
+console.jsonl
+
+# Foundry
+contracts/out/
+contracts/cache/
+cache/
+out/
+
+# Foundry dependencies
+lib/

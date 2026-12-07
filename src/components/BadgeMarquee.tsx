@@ -1,0 +1,48 @@
+import { BADGES, type Badge } from '@/content/badges'
+
+function BadgeItem({ badge }: { badge: Badge }) {
+  return (
+    <a
+      href={badge.href}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={badge.label}
+      className="flex min-h-[46px] shrink-0 items-center justify-center rounded-[7px] bg-white px-3 py-1.5 text-[13px] font-semibold text-[#27203b] shadow-sm transition-transform hover:-translate-y-0.5"
+    >
+      {badge.img ? (
+        <img src={badge.img} alt={badge.label} loading="lazy" decoding="async" referrerPolicy="no-referrer" className="h-[34px] w-auto max-w-[160px] object-contain" />
+      ) : (
+        <span className="whitespace-nowrap">{badge.label}</span>
+      )}
+    </a>
+  )
+}
+
+/** One horizontal row of directory badges that scrolls continuously from right to left. */
+export function BadgeMarquee() {
+  return (
+    <div className="mx-auto w-full max-w-6xl px-6 sm:px-8">
+      <div className="mb-4 flex items-center gap-3">
+        <h2 className="text-[11px] font-semibold uppercase tracking-[0.14em] text-white/45">Featured in</h2>
+        <span className="h-px flex-1 bg-white/10" aria-hidden="true" />
+      </div>
+      <div
+        className="badge-marquee relative overflow-hidden"
+        style={{
+          maskImage: 'linear-gradient(to right, transparent, black 5%, black 95%, transparent)',
+          WebkitMaskImage: 'linear-gradient(to right, transparent, black 5%, black 95%, transparent)',
+        }}
+      >
+        <div className="badge-track flex w-max gap-4 py-1">
+          {[0, 1].map((copy) => (
+            <div key={copy} className="flex shrink-0 gap-4" aria-hidden={copy === 1 ? true : undefined}>
+              {BADGES.map((b) => (
+                <BadgeItem key={`${copy}-${b.href}`} badge={b} />
+              ))}
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  )
+}
