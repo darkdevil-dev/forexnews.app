@@ -89,7 +89,7 @@ export function Hero() {
           className="relative z-10 mx-auto mb-6 max-w-5xl text-center sm:mb-16 lg:mb-10"
         >
           <h1
-            className="font-sora flex flex-nowrap items-baseline justify-center gap-x-[0.16em] whitespace-nowrap text-[clamp(1.7em,6.5vw,2.6rem)] leading-[1.12] tracking-[-0.04em] text-[#111] sm:flex-wrap sm:gap-x-[0.35em] sm:whitespace-normal sm:text-[3.4rem] sm:leading-[1.08] sm:tracking-[-0.03em] md:text-[4rem]"
+            className="font-sora flex flex-wrap items-baseline justify-center gap-x-[0.3em] text-[clamp(1.75rem,8.5vw,2.6rem)] leading-[1.15] tracking-[-0.04em] text-[#111] sm:text-[3.4rem] sm:leading-[1.08] sm:tracking-[-0.03em] md:text-[4rem]"
             style={{ textShadow: '4px 4px 4px #aaa' }}
           >
             <span className="font-merienda">A New Way to Follow</span>
@@ -116,9 +116,9 @@ export function Hero() {
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.3 }}
-              className="-mt-1 mb-0 flex h-[208px] w-full items-center justify-center min-[390px]:h-[300px] md:hidden"
+              className="-mt-1 mb-2 flex w-full items-center justify-center md:hidden"
             >
-              <HeroCard className="h-full !w-auto max-w-full" />
+              <HeroCard className="max-w-[420px]" />
             </motion.div>
 
             <motion.div
