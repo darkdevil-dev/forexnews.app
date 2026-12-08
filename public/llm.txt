@@ -13,6 +13,8 @@ Forex News (https://forexnews.app/) is an Android app for currency traders who f
 
 ## Guides
 
+- [Best Forex Economic Calendar Apps in 2027: An Honest Comparison](https://forexnews.app/blog/best-forex-economic-calendar-apps-2027/): Compare the best forex economic calendar apps for 2027: Forex Factory, Investing.com, FXStreet, TradingView, Myfxbook, MT5 and Forex News, plus how to choose.
+- [Best Forex News Apps and Sources in 2027](https://forexnews.app/blog/best-forex-news-apps-2027/): Find the best forex news apps and sources for 2027. Compare feeds, calendars and primary sources, and build a simple news stack that keeps you informed.
 - [How to Read a Forex Economic Calendar (and Plan Your Week Around It)](https://forexnews.app/blog/how-to-read-forex-economic-calendar/): Learn what every column on a forex economic calendar means, how to judge impact levels and surprises, and how to build a weekly news plan in ten minutes.
 - [How to Set Up NFP, CPI and FOMC Alerts on Android](https://forexnews.app/blog/set-up-nfp-cpi-fomc-alerts-android/): Set up NFP, CPI and FOMC alerts on Android: automatic alarms by country and impact, single event alarms, price alerts and fixes for late notifications.
 - [What Is Nonfarm Payrolls (NFP) and How Does It Move the US Dollar?](https://forexnews.app/blog/what-is-nonfarm-payrolls-forex/): Nonfarm payrolls explained: what the US jobs report measures, which numbers matter beyond the headline, how NFP moves the dollar and how to prepare.

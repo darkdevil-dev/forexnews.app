@@ -2,18 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://forexnews.app/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://forexnews.app/blog/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://forexnews.app/contact/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://forexnews.app/blog/best-forex-economic-calendar-apps-2027/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://forexnews.app/blog/best-forex-news-apps-2027/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://forexnews.app/blog/how-to-read-forex-economic-calendar/</loc>
@@ -42,27 +52,27 @@
   </url>
   <url>
     <loc>https://forexnews.app/privacy/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://forexnews.app/terms/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://forexnews.app/risk-disclaimer/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://forexnews.app/refund-policy/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://forexnews.app/delete-account/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <priority>0.3</priority>
   </url>
 </urlset>
