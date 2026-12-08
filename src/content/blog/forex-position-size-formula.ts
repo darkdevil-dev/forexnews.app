@@ -169,7 +169,7 @@ The principle is the same for gold, indices and crypto, but the contract specifi
 
 ## Let a calculator do the arithmetic
 
-The formula is simple, but doing it by hand before every trade invites errors, especially when time is short. A calculator removes the risk of arithmetic slips. You can try the position size calculator on the [Forex News home page](/#calculators): enter your balance, risk percentage and stop loss in pips, and it returns the lot size. The Forex News app includes this and other calculators for Android, along with the [economic calendar](/blog/how-to-read-forex-economic-calendar/) and [alerts](/blog/set-up-nfp-cpi-fomc-alerts-android/).
+The formula is simple, but doing it by hand before every trade invites errors, especially when time is short. A calculator removes the risk of arithmetic slips. You can try the [position size calculator](/#calculators) on the [Forex News home page](/#calculators): enter your balance, risk percentage and stop loss in pips, and it returns the lot size. The [Forex News app](https://play.google.com/store/apps/details?id=com.forexnews.app) includes this and other calculators for Android, along with the [economic calendar](/blog/how-to-read-forex-economic-calendar/) and [alerts](/blog/set-up-nfp-cpi-fomc-alerts-android/).
 
 Use sizing together with your calendar. Before any high impact release, recalculate your size for a wider stop, or decide to stay out. Our guide to [reading a forex economic calendar](/blog/how-to-read-forex-economic-calendar/) shows how to plan around the events that matter.
 
@@ -178,6 +178,10 @@ Use sizing together with your calendar. Before any high impact release, recalcul
 Position sizing turns a stop loss into a known cost. Pick a risk percentage, place the stop where the idea is wrong, find the pip value and divide. Round down, check margin and watch total risk across correlated trades. Do this every time, and your losses become predictable, your drawdowns stay shallow and your results reflect your strategy rather than lucky lot sizes.
 
 Trading carries a high risk of loss. Read the [Risk Disclaimer](/risk-disclaimer/) before you trade, and test your process on a demo account first.
+
+## Try it in the Forex News app
+
+Forex News is a free Android app with a live [economic calendar](/#features), release and price alerts, a [position size calculator](/#calculators), a live [market session map](/#sessions), AI summaries and a trade journal. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.forexnews.app), read what traders say in the [reviews](/#reviews), or [contact us](/contact/) with feedback.
 
 ## Sources and further reading
 

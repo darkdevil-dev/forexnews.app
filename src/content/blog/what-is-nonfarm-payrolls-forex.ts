@@ -112,7 +112,7 @@ A short routine makes release day far less stressful.
 6. **Calculate position size** from your risk limit and stop distance. Our [position size formula guide](/blog/forex-position-size-formula/) shows the math.
 7. **Plan the exit.** Write down where you will take profit and where you will stand aside.
 
-You can set NFP alarms in the Forex News app by following our guide to [setting up NFP, CPI and FOMC alerts on Android](/blog/set-up-nfp-cpi-fomc-alerts-android/).
+You can set NFP alarms in the [Forex News app](https://play.google.com/store/apps/details?id=com.forexnews.app) by following our guide to [setting up NFP, CPI and FOMC alerts on Android](/blog/set-up-nfp-cpi-fomc-alerts-android/).
 
 ## Three ways traders approach NFP
 
@@ -143,7 +143,11 @@ NFP does not arrive alone. Several other labor releases give early hints. Weekly
 
 Nonfarm payrolls is the monthly count of jobs added in the US economy, and it matters to forex because it shapes expectations for Federal Reserve policy and therefore the dollar. The headline is only the start. Wages, revisions and the unemployment rate often decide how the market reacts. Prepare by checking the forecast, setting an alarm and sizing your position for wider spreads, and treat staying out as a legitimate choice.
 
-Use the Forex News calendar to see the actual, forecast and previous values in your own time zone, and read the [Risk Disclaimer](/risk-disclaimer/) before you trade.
+Use the [Forex News calendar](/#features) to see the actual, forecast and previous values in your own time zone, and read the [Risk Disclaimer](/risk-disclaimer/) before you trade.
+
+## Try it in the Forex News app
+
+Forex News is a free Android app with a live [economic calendar](/#features), release and price alerts, a [position size calculator](/#calculators), a live [market session map](/#sessions), AI summaries and a trade journal. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.forexnews.app), read what traders say in the [reviews](/#reviews), or [contact us](/contact/) with feedback.
 
 ## Sources and further reading
 

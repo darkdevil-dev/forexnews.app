@@ -36,7 +36,7 @@ export const post: BlogPost = {
   body: `
 The most expensive trading mistakes around news are not analysis errors. They are timing errors: you forgot a release, you read the time zone wrong, or you were away from the screen when the number hit. Alerts fix that, because they move the burden of remembering from you to your phone.
 
-This guide shows how to set up useful, low noise alerts for the three events most traders care about, [nonfarm payrolls](/blog/what-is-nonfarm-payrolls-forex/) (NFP), consumer price inflation (CPI) and Federal Open Market Committee (FOMC) decisions, using the Forex News app on Android. It also covers price alerts and what to do when notifications arrive late. Nothing here is financial advice.
+This guide shows how to set up useful, low noise alerts for the three events most traders care about, [nonfarm payrolls](/blog/what-is-nonfarm-payrolls-forex/) (NFP), consumer price inflation (CPI) and Federal Open Market Committee (FOMC) decisions, using the [Forex News app](https://play.google.com/store/apps/details?id=com.forexnews.app) on Android. It also covers [price alerts](/#features) and what to do when notifications arrive late. Nothing here is financial advice.
 
 ## Decide what you actually need alerts for
 
@@ -53,7 +53,7 @@ You can add more later. A quiet, trusted alert system is worth more than a loud 
 Android needs your permission before an app can show notifications, so make sure it is switched on. On recent Android versions the app asks the first time you use alerts. If you dismissed the prompt, you can fix it any time.
 
 1. Open the Android Settings app.
-2. Go to Apps, then Forex News, then Notifications.
+2. Go to Apps, then [Forex News](/), then Notifications.
 3. Make sure notifications are allowed, and check that the alert categories inside are turned on.
 
 If you plan to rely on alerts, set the importance of the alert category to a level that makes sound or vibration, not "silent". A silent alert is easy to miss.
@@ -164,6 +164,10 @@ You will receive a handful of alerts a week, and each one will matter.
 Good alerts are specific, timed and quiet. Allow notifications, pick the countries and impact levels that match your pairs, choose a lead time that gives you room to act, add single event alarms for NFP, CPI and FOMC, and fix battery settings so Android delivers on time. Add price alerts for the levels you have already planned, and let your phone do the remembering.
 
 Remember that alerts help you prepare, not predict. Always size your trades with a [position size formula](/blog/forex-position-size-formula/) and read the [Risk Disclaimer](/risk-disclaimer/) before you trade.
+
+## Try it in the Forex News app
+
+Forex News is a free Android app with a live [economic calendar](/#features), release and price alerts, a [position size calculator](/#calculators), a live [market session map](/#sessions), AI summaries and a trade journal. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.forexnews.app), read what traders say in the [reviews](/#reviews), or [contact us](/contact/) with feedback.
 
 ## Sources and further reading
 

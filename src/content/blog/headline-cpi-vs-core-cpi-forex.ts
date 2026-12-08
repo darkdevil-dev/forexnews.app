@@ -151,7 +151,11 @@ For forex, that means CPI usually moves the market first, while PCE confirms or 
 
 Headline CPI shows the total price pressure on households. Core CPI strips out food and energy to reveal the trend that central banks can influence. Forex traders usually watch the core monthly figure most closely because it best signals the likely policy path, but a large or energy driven headline surprise can still move prices, and the two together often produce the cleanest moves.
 
-Compare each line with its forecast, think about what it means for interest rates, and let the reaction prove itself before you trade. Use the Forex News calendar to see actual, forecast and previous values for each CPI line in your own time zone, and read the [Risk Disclaimer](/risk-disclaimer/) before you trade.
+Compare each line with its forecast, think about what it means for interest rates, and let the reaction prove itself before you trade. Use the [Forex News](https://play.google.com/store/apps/details?id=com.forexnews.app) calendar to see actual, forecast and previous values for each CPI line in your own time zone, and read the [Risk Disclaimer](/risk-disclaimer/) before you trade.
+
+## Try it in the Forex News app
+
+Forex News is a free Android app with a live [economic calendar](/#features), release and price alerts, a [position size calculator](/#calculators), a live [market session map](/#sessions), AI summaries and a trade journal. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.forexnews.app), read what traders say in the [reviews](/#reviews), or [contact us](/contact/) with feedback.
 
 ## Sources and further reading
 

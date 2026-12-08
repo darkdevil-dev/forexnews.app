@@ -34,7 +34,7 @@ export const post: BlogPost = {
     },
   ],
   body: `
-Disclosure: this article is published by the team behind Forex News, an Android [economic calendar](/blog/how-to-read-forex-economic-calendar/) app. We mention it where it fits and say clearly what it does not do. We have not benchmarked any news source, and features and pricing change, so check each product's current details.
+Disclosure: this article is published by the team behind [Forex News](/), an Android [economic calendar](/blog/how-to-read-forex-economic-calendar/) app. We mention it where it fits and say clearly what it does not do. We have not benchmarked any news source, and features and pricing change, so check each product's current details.
 
 Forex traders face two opposite problems. Too little information means missing the release that moves your trade. Too much means a screen full of headlines, opinions and noise. The solution is not a single perfect app. It is a small, deliberate stack where each tool has a job.
 
@@ -80,7 +80,7 @@ Use these questions to judge any source.
 
 ### Economic calendar apps
 
-These handle the first layer. They list scheduled releases with impact levels and values, and they send reminders. [Forex Factory](https://www.forexfactory.com/calendar), [Investing.com](https://www.investing.com/economic-calendar/), [FXStreet](https://www.fxstreet.com/economic-calendar), [TradingView](https://www.tradingview.com/economic-calendar/) and others have calendars, and our own Forex News app focuses on Android alerts: automatic alarms by country and impact, notifications before and after a release, [price alerts](/blog/set-up-nfp-cpi-fomc-alerts-android/), calculators, a trade journal and AI summaries of major releases.
+These handle the first layer. They list scheduled releases with impact levels and values, and they send reminders. [Forex Factory](https://www.forexfactory.com/calendar), [Investing.com](https://www.investing.com/economic-calendar/), [FXStreet](https://www.fxstreet.com/economic-calendar), [TradingView](https://www.tradingview.com/economic-calendar/) and others have calendars, and our own [Forex News app](https://play.google.com/store/apps/details?id=com.forexnews.app) focuses on Android alerts: automatic alarms by country and impact, notifications before and after a release, [price alerts](/blog/set-up-nfp-cpi-fomc-alerts-android/), calculators, a [trade journal](/#features) and [AI summaries](/#features) of major releases.
 
 To be clear about what Forex News is: it is calendar first. It is not a continuous newsroom, so if you want a live stream of headlines, add a source from the next two layers.
 
@@ -133,7 +133,7 @@ Alerts are useful until there are too many. A few habits keep your phone helpful
 
 - Limit calendar alerts to the countries and impact levels you trade.
 - Turn on a second notification for the actual number only for the events you care about.
-- Use price alerts for levels you have already analyzed.
+- Use [price alerts](/#features) for levels you have already analyzed.
 - Mute headline notifications outside your trading hours.
 - Review your alert list once a month and remove anything you ignore.
 
@@ -158,6 +158,10 @@ Alerts are useful until there are too many. A few habits keep your phone helpful
 The best forex news app in 2027 is not one app. It is a small stack: a reliable economic calendar with alerts, a headline source you trust and the primary sources that tell you what was actually said. Choose each for its job, keep notifications under control and verify before you act on any headline.
 
 If you use Android, you can [get Forex News on Google Play](https://play.google.com/store/apps/details?id=com.forexnews.app) for the calendar layer. Whatever tools you choose, remember that news creates volatility, and volatility creates risk. Read our [Risk Disclaimer](/risk-disclaimer/) before you trade.
+
+## Try it in the Forex News app
+
+Forex News is a free Android app with a live [economic calendar](/#features), release and price alerts, a [position size calculator](/#calculators), a live [market session map](/#sessions), AI summaries and a trade journal. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.forexnews.app), read what traders say in the [reviews](/#reviews), or [contact us](/contact/) with feedback.
 
 ## Sources and further reading
 

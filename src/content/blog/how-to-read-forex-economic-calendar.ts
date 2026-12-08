@@ -48,7 +48,7 @@ Think of it as a weather forecast for volatility. You still decide whether to go
 
 ## The columns, one by one
 
-Almost every calendar uses the same layout. In the Forex News app the events are grouped by day, shown in your local time zone and can be filtered by country and impact level.
+Almost every calendar uses the same layout. In the [Forex News app](https://play.google.com/store/apps/details?id=com.forexnews.app) the events are grouped by day, shown in your local time zone and can be filtered by country and impact level.
 
 | Column | What it tells you |
 | --- | --- |
@@ -116,7 +116,7 @@ A full calendar shows dozens of events a day across more than forty countries. T
 - **Filter by impact.** Start with high and medium. Add low impact only if you trade very short term.
 - **Filter by day.** Look at today and tomorrow when you are in trading mode, and the full week when you are planning.
 
-The Forex News app lets you filter by country and impact, so the list shows only what matters to you. Fewer events means better preparation for each one.
+The [Forex News](/) app lets you filter by country and impact, so the list shows only what matters to you. Fewer events means better preparation for each one.
 
 ## Build a weekly news plan in ten minutes
 
@@ -158,6 +158,10 @@ The Forex News app brings the pieces together on Android: a live economic calend
 ## Wrap up
 
 Reading an economic calendar is not complicated once you know the pattern: check the time and currency, judge the impact, compare actual with forecast and previous, and think about interest rates. Filter ruthlessly, plan your week in ten minutes and decide in advance what you will do. The calendar will not tell you where price goes, but it will make sure you are never surprised by when it moves.
+
+## Try it in the Forex News app
+
+Forex News is a free Android app with a live [economic calendar](/#features), release and price alerts, a [position size calculator](/#calculators), a live [market session map](/#sessions), AI summaries and a trade journal. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.forexnews.app), read what traders say in the [reviews](/#reviews), or [contact us](/contact/) with feedback.
 
 ## Sources and further reading
 
