@@ -40,7 +40,7 @@ This comparison explains what each version measures, how they differ, and which 
 
 ## What CPI measures
 
-The consumer price index tracks the average change in prices paid by consumers for a basket of goods and services, such as food, housing, transportation, clothing and medical care. In the United States it is published monthly by the Bureau of Labor Statistics, usually around 8:30 a.m. Eastern Time. Other economies publish their own versions, such as the UK consumer price index and the euro area's harmonized index of consumer prices.
+The consumer price index tracks the average change in prices paid by consumers for a basket of goods and services, such as food, housing, transportation, clothing and medical care. In the United States it is published monthly by the [Bureau of Labor Statistics](https://www.bls.gov/cpi/), usually around 8:30 a.m. Eastern Time. Other economies publish their own versions, such as the UK consumer price index and the euro area's harmonized index of consumer prices.
 
 Inflation matters to currencies because central banks set interest rates to keep it near a target. When inflation runs hot, they may raise rates or keep them high. When it cools, they may cut. Since currencies respond to rate expectations, CPI is among the most watched releases in forex.
 
@@ -117,7 +117,7 @@ You do not need to track every component, but if a result looks odd, scan the de
 
 The pattern is similar elsewhere, but the details differ.
 
-- **United Kingdom:** The Bank of England watches headline CPI and services inflation closely. UK data often moves the pound sharply.
+- **United Kingdom:** The [Bank of England](https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates) watches headline CPI and services inflation closely. UK data often moves the pound sharply.
 - **Euro area:** The flash estimate of the harmonized index is published first, followed by a final release with more detail. The European Central Bank pays attention to core and services.
 - **Japan, Canada, Australia and others:** Each has its own methods and release schedule. Australia, for example, has historically published a monthly indicator alongside a more detailed quarterly report.
 
@@ -125,7 +125,7 @@ Always check which version your calendar is showing and whether it is a flash or
 
 ## CPI versus PCE
 
-The Federal Reserve targets inflation using the personal consumption expenditures price index, not CPI. PCE has a different basket and weights, and it tends to run a little lower than CPI. It is released after CPI, so traders often use CPI and related data to forecast PCE.
+The [Federal Reserve](https://www.federalreserve.gov/monetarypolicy/fomc.htm) targets inflation using the personal consumption expenditures price index, not CPI. [PCE](https://www.bea.gov/data/personal-consumption-expenditures-price-index) has a different basket and weights, and it tends to run a little lower than CPI. It is released after CPI, so traders often use CPI and related data to forecast PCE.
 
 For forex, that means CPI usually moves the market first, while PCE confirms or adjusts the picture later. A surprise in CPI can lead to analysts changing their PCE forecasts within minutes.
 
@@ -152,5 +152,16 @@ For forex, that means CPI usually moves the market first, while PCE confirms or 
 Headline CPI shows the total price pressure on households. Core CPI strips out food and energy to reveal the trend that central banks can influence. Forex traders usually watch the core monthly figure most closely because it best signals the likely policy path, but a large or energy driven headline surprise can still move prices, and the two together often produce the cleanest moves.
 
 Compare each line with its forecast, think about what it means for interest rates, and let the reaction prove itself before you trade. Use the Forex News calendar to see actual, forecast and previous values for each CPI line in your own time zone, and read the [Risk Disclaimer](/risk-disclaimer/) before you trade.
+
+## Sources and further reading
+
+These are the official or primary pages behind the numbers in this guide. Check them for the latest dates and methodology.
+
+- [US Consumer Price Index (BLS)](https://www.bls.gov/cpi/): official CPI data and methodology.
+- [Personal consumption expenditures price index (BEA)](https://www.bea.gov/data/personal-consumption-expenditures-price-index): the inflation measure the Fed targets.
+- [ECB monetary policy decisions](https://www.ecb.europa.eu/mopo/decisions/html/index.en.html): euro area policy.
+- [Bank of England MPC dates](https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates): UK policy decisions.
+- [UK inflation and price indices (ONS)](https://www.ons.gov.uk/economy/inflationandpriceindices): UK CPI releases.
+- [Euro area HICP (Eurostat)](https://ec.europa.eu/eurostat/web/hicp): euro area inflation data.
 `,
 }

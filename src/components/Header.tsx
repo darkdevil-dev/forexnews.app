@@ -21,9 +21,9 @@ export function Header() {
   const [open, setOpen] = useState(false)
 
   return (
-    <header className="relative z-50 w-full px-4 pb-5 pt-5 sm:pb-7 sm:pt-9">
+    <header className="pointer-events-none sticky top-[-0.5rem] z-50 w-full px-4 pb-5 pt-5 sm:top-[-1.5rem] sm:pb-7 sm:pt-9">
       {/* The patterned band is the outer box, so it grows with the mobile menu instead of overlapping the page. */}
-      <div className="header-pattern relative mx-auto overflow-hidden rounded-lg" style={{ width: 'min(1280px, 100%)' }}>
+      <div className="header-pattern pointer-events-auto relative mx-auto overflow-hidden rounded-lg shadow-[0_10px_30px_rgba(0,0,0,0.22)]" style={{ width: 'min(1280px, 100%)' }}>
         <div className="rounded-lg bg-[#181c21]/50 px-4 backdrop-blur-[14px] backdrop-saturate-[120%] sm:px-6">
           <div className="flex min-h-[60px] w-full items-center justify-between gap-3 sm:min-h-[64px]">
             <Link to="/" aria-label="Forex News home" onClick={() => setOpen(false)} className="min-w-0">

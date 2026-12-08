@@ -36,7 +36,7 @@ export const post: BlogPost = {
   body: `
 The most expensive trading mistakes around news are not analysis errors. They are timing errors: you forgot a release, you read the time zone wrong, or you were away from the screen when the number hit. Alerts fix that, because they move the burden of remembering from you to your phone.
 
-This guide shows how to set up useful, low noise alerts for the three events most traders care about, nonfarm payrolls (NFP), consumer price inflation (CPI) and Federal Open Market Committee (FOMC) decisions, using the Forex News app on Android. It also covers price alerts and what to do when notifications arrive late. Nothing here is financial advice.
+This guide shows how to set up useful, low noise alerts for the three events most traders care about, [nonfarm payrolls](/blog/what-is-nonfarm-payrolls-forex/) (NFP), consumer price inflation (CPI) and Federal Open Market Committee (FOMC) decisions, using the Forex News app on Android. It also covers price alerts and what to do when notifications arrive late. Nothing here is financial advice.
 
 ## Decide what you actually need alerts for
 
@@ -96,7 +96,7 @@ CPI is published monthly in most major economies, and in the United States it al
 
 ### FOMC decisions
 
-The FOMC announces rate decisions after its meetings, and then the Federal Reserve chair holds a press conference shortly after. Treat it as two events: the statement and the press conference. Add one alarm for each, since the second often changes the market's reaction to the first.
+The FOMC announces rate decisions after its meetings, and then the [Federal Reserve](https://www.federalreserve.gov/monetarypolicy/fomc.htm) chair holds a press conference shortly after. Treat it as two events: the statement and the press conference. Add one alarm for each, since the second often changes the market's reaction to the first.
 
 ## Step 5: Turn on the "actual number" notification
 
@@ -164,5 +164,15 @@ You will receive a handful of alerts a week, and each one will matter.
 Good alerts are specific, timed and quiet. Allow notifications, pick the countries and impact levels that match your pairs, choose a lead time that gives you room to act, add single event alarms for NFP, CPI and FOMC, and fix battery settings so Android delivers on time. Add price alerts for the levels you have already planned, and let your phone do the remembering.
 
 Remember that alerts help you prepare, not predict. Always size your trades with a [position size formula](/blog/forex-position-size-formula/) and read the [Risk Disclaimer](/risk-disclaimer/) before you trade.
+
+## Sources and further reading
+
+These are the official or primary pages behind the numbers in this guide. Check them for the latest dates and methodology.
+
+- [Android notification permission guide](https://developer.android.com/develop/ui/views/notifications/notification-permission): how notification permission works on Android 13 and later.
+- [Don't kill my app](https://dontkillmyapp.com): how phone makers limit background apps and how to fix it.
+- [Federal Reserve FOMC meeting calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm): confirm decision dates before you set alerts.
+- [US Bureau of Labor Statistics release schedule](https://www.bls.gov/schedule/news_release/): jobs and CPI release dates.
+- [US Consumer Price Index home page](https://www.bls.gov/cpi/): official CPI releases.
 `,
 }

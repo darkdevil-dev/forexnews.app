@@ -40,7 +40,7 @@ This guide walks through the calendar column by column, then shows how to turn i
 
 ## What an economic calendar actually is
 
-An economic calendar is a schedule of data releases and policy events that are published on known dates and times. Governments, statistical agencies and central banks announce them in advance. Examples include the US employment report, consumer price inflation, gross domestic product, retail sales, purchasing managers surveys and interest rate decisions.
+An economic calendar is a schedule of data releases and policy events that are published on known dates and times. Governments, statistical agencies and central banks announce them in advance. Examples include the US employment report, consumer price inflation, gross domestic product, [retail sales](https://www.census.gov/retail/index.html), purchasing managers surveys and interest rate decisions.
 
 Forex prices move on expectations about interest rates and economic strength. These releases are the moments when new information about both arrives all at once. The calendar does not predict the direction of the market. It tells you when the information arrives and how seriously the market tends to take it.
 
@@ -68,7 +68,7 @@ Always confirm the time zone. A calendar set to the wrong zone is the most commo
 
 ### Event name
 
-Names carry details that change the meaning. "CPI m/m" is the monthly change, "CPI y/y" is the annual change and "Core CPI" excludes food and energy. "Flash" or "preliminary" releases are early estimates that can be revised later. "Press conference" and "meeting minutes" are separate events from the rate decision itself, and each can move the market.
+Names carry details that change the meaning. "[CPI](/blog/headline-cpi-vs-core-cpi-forex/) m/m" is the monthly change, "CPI y/y" is the annual change and "Core CPI" excludes food and energy. "Flash" or "preliminary" releases are early estimates that can be revised later. "Press conference" and "meeting minutes" are separate events from the rate decision itself, and each can move the market.
 
 ### Impact
 
@@ -126,7 +126,7 @@ A plan turns the calendar from a curiosity into a tool. Do this once a week, ide
 2. **Pick the two or three key events.** These are the releases most likely to move your pairs, such as a central bank decision for one of the currencies you trade.
 3. **Write down the forecast and previous values** so you know what the market expects.
 4. **Choose your approach for each event:** trade it, avoid it, or just reduce risk on open positions.
-5. **Set alerts** so you are reminded minutes before each release.
+5. **Set [alerts](/blog/set-up-nfp-cpi-fomc-alerts-android/)** so you are reminded minutes before each release.
 6. **Review on Friday.** Note how each event played out and whether your plan worked.
 
 If you only do one thing, do step four. Deciding in advance removes the pressure of choosing in the middle of a fast move.
@@ -153,10 +153,21 @@ Events do not arrive evenly. Some days are crowded, with several high impact rel
 
 The best way to learn is to apply the routine on a demo account for a few weeks. Each week, pick one or two events, write down your forecast of how the market might react, then watch what actually happens. Over time you will see which releases matter for your pairs and which are noise.
 
-The Forex News app brings the pieces together on Android: a live economic calendar in your local time with actual, forecast and previous values, impact filters, release alerts and a countdown to the next high impact event. Pair it with a position size calculator so every event trade has a defined risk.
+The Forex News app brings the pieces together on Android: a live economic calendar in your local time with actual, forecast and previous values, impact filters, release alerts and a countdown to the next high impact event. Pair it with a [position size](/blog/forex-position-size-formula/) calculator so every event trade has a defined risk.
 
 ## Wrap up
 
 Reading an economic calendar is not complicated once you know the pattern: check the time and currency, judge the impact, compare actual with forecast and previous, and think about interest rates. Filter ruthlessly, plan your week in ten minutes and decide in advance what you will do. The calendar will not tell you where price goes, but it will make sure you are never surprised by when it moves.
+
+## Sources and further reading
+
+These are the official or primary pages behind the numbers in this guide. Check them for the latest dates and methodology.
+
+- [US Bureau of Labor Statistics release schedule](https://www.bls.gov/schedule/news_release/): dates for jobs, inflation and other US data.
+- [Federal Reserve FOMC meeting calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm): official rate decision dates.
+- [European Central Bank monetary policy decisions](https://www.ecb.europa.eu/mopo/decisions/html/index.en.html): ECB decisions and statements.
+- [Bank of England MPC dates](https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates): upcoming Monetary Policy Committee decisions.
+- [Bureau of Economic Analysis GDP data](https://www.bea.gov/data/gdp/gross-domestic-product): US growth releases and revisions.
+- [US Census Bureau retail sales](https://www.census.gov/retail/index.html): the source of US retail sales.
 `,
 }

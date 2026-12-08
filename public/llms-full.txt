@@ -44,7 +44,7 @@ Treat this table as a starting point. Each product changes, and the best way to 
 
 ## Forex Factory
 
-Forex Factory is one of the best known calendars among retail traders. Its strength is a compact, trader-oriented layout: events by time, impact flags, forecast and previous values, and the actual number once released, with detail pages and history for each indicator. It also has a large community forum.
+[Forex Factory](https://www.forexfactory.com/calendar) is one of the best known calendars among retail traders. Its strength is a compact, trader-oriented layout: events by time, impact flags, forecast and previous values, and the actual number once released, with detail pages and history for each indicator. It also has a large community forum.
 
 **Good for:** traders who want to scan the day quickly and see what is high impact.
 
@@ -52,7 +52,7 @@ Forex Factory is one of the best known calendars among retail traders. Its stren
 
 ## Investing.com
 
-Investing.com is a broad financial platform covering stocks, commodities, bonds, currencies and crypto, with an economic calendar built into the same app. It is useful when you follow several markets and want events, prices and news in one place. Events carry a star importance rating, and there are filters by country and importance.
+[Investing.com](https://www.investing.com/economic-calendar/) is a broad financial platform covering stocks, commodities, bonds, currencies and crypto, with an economic calendar built into the same app. It is useful when you follow several markets and want events, prices and news in one place. Events carry a star importance rating, and there are filters by country and importance.
 
 **Good for:** people who follow several asset classes and want one app.
 
@@ -60,7 +60,7 @@ Investing.com is a broad financial platform covering stocks, commodities, bonds,
 
 ## FXStreet
 
-FXStreet combines a calendar with forex news and analysis. Each event can link to background information, historical data and related coverage, which helps when you want to understand why a release matters rather than just see the numbers.
+[FXStreet](https://www.fxstreet.com/economic-calendar) combines a calendar with forex news and analysis. Each event can link to background information, historical data and related coverage, which helps when you want to understand why a release matters rather than just see the numbers.
 
 **Good for:** traders who like context around each event and a news feed in the same place.
 
@@ -68,7 +68,7 @@ FXStreet combines a calendar with forex news and analysis. Each event can link t
 
 ## TradingView
 
-TradingView is known for charts. Its economic calendar and event markers let you view releases alongside price action, and its watchlist and symbol linked news make it handy for checking how a market behaved around a release. The platform offers a free tier and paid plans.
+[TradingView](https://www.tradingview.com/economic-calendar/) is known for charts. Its economic calendar and event markers let you view releases alongside price action, and its watchlist and symbol linked news make it handy for checking how a market behaved around a release. The platform offers a free tier and paid plans.
 
 **Good for:** chart based traders who want events overlaid on price.
 
@@ -76,7 +76,7 @@ TradingView is known for charts. Its economic calendar and event markers let you
 
 ## Myfxbook
 
-Myfxbook is best known for tracking and analyzing trading accounts, and it includes an economic calendar with impact and currency filters, countdowns and event details. If you already use it for analytics, the calendar is a convenient add-on.
+[Myfxbook](https://www.myfxbook.com/forex-economic-calendar) is best known for tracking and analyzing trading accounts, and it includes an economic calendar with impact and currency filters, countdowns and event details. If you already use it for analytics, the calendar is a convenient add-on.
 
 **Good for:** traders who already live in Myfxbook.
 
@@ -84,7 +84,7 @@ Myfxbook is best known for tracking and analyzing trading accounts, and it inclu
 
 ## MetaTrader 5
 
-MetaTrader 5 includes an economic calendar inside the platform, filterable by currency and importance, with previous, forecast and actual columns. It is useful because it sits next to your chart, so you do not need to switch windows during a release.
+[MetaTrader 5](https://www.metatrader5.com/en) includes an economic calendar inside the platform, filterable by currency and importance, with previous, forecast and actual columns. It is useful because it sits next to your chart, so you do not need to switch windows during a release.
 
 **Good for:** quick checks and weekly planning while you trade on MT5.
 
@@ -92,7 +92,7 @@ MetaTrader 5 includes an economic calendar inside the platform, filterable by cu
 
 ## Forex News
 
-Forex News is an Android app for the economic calendar. It shows events in your local time zone with impact filters and actual, forecast and previous values, filtered by country and impact. Its focus is alerts: automatic alarms for high or medium impact events in the countries you choose, a notification a few minutes before the release and another when the actual number is out, alarms on single events such as NFP or an FOMC decision, and a countdown to the next high impact release. It also includes custom price alerts with crosses above or below triggers, trading calculators, a trade journal, a market session map and a home screen widget, plus AI summaries of major releases.
+Forex News is an Android app for the economic calendar. It shows events in your local time zone with impact filters and actual, forecast and previous values, filtered by country and impact. Its focus is alerts: automatic alarms for high or medium impact events in the countries you choose, a notification a few minutes before the release and another when the actual number is out, alarms on single events such as NFP or an FOMC decision, and a countdown to the next high impact release. It also includes custom [price alerts](/blog/set-up-nfp-cpi-fomc-alerts-android/) with crosses above or below triggers, trading calculators, a trade journal, a market session map and a home screen widget, plus AI summaries of major releases.
 
 **Good for:** Android users who want alerts and a few trading tools in one app. See [how to set up NFP, CPI and FOMC alerts](/blog/set-up-nfp-cpi-fomc-alerts-android/) for a walkthrough.
 
@@ -138,6 +138,17 @@ The best forex economic calendar in 2027 is the one you will actually open befor
 
 Whichever you choose, pair it with a plan: filter to the events that matter, set alerts, and size every trade from your risk limit using the [position size formula](/blog/forex-position-size-formula/). Trading carries a high risk of loss, so read our [Risk Disclaimer](/risk-disclaimer/) first.
 
+## Sources and further reading
+
+These are the official or primary pages behind the numbers in this guide. Check them for the latest dates and methodology.
+
+- [Forex Factory calendar](https://www.forexfactory.com/calendar)
+- [Investing.com economic calendar](https://www.investing.com/economic-calendar/)
+- [FXStreet economic calendar](https://www.fxstreet.com/economic-calendar)
+- [TradingView economic calendar](https://www.tradingview.com/economic-calendar/)
+- [Myfxbook economic calendar](https://www.myfxbook.com/forex-economic-calendar)
+- [MetaTrader 5](https://www.metatrader5.com/en)
+
 ## Frequently asked questions
 
 **What is the best economic calendar app for forex in 2027?**
@@ -165,7 +176,7 @@ Type: Comparison, News apps
 
 Short answer: No single app covers everything. A good forex news setup has three layers: an economic calendar with alerts for scheduled data, a headline feed for breaking news, and primary sources such as central bank sites for the facts. Choose one tool for each layer instead of one app for all.
 
-Disclosure: this article is published by the team behind Forex News, an Android economic calendar app. We mention it where it fits and say clearly what it does not do. We have not benchmarked any news source, and features and pricing change, so check each product's current details.
+Disclosure: this article is published by the team behind Forex News, an Android [economic calendar](/blog/how-to-read-forex-economic-calendar/) app. We mention it where it fits and say clearly what it does not do. We have not benchmarked any news source, and features and pricing change, so check each product's current details.
 
 Forex traders face two opposite problems. Too little information means missing the release that moves your trade. Too much means a screen full of headlines, opinions and noise. The solution is not a single perfect app. It is a small, deliberate stack where each tool has a job.
 
@@ -211,7 +222,7 @@ Use these questions to judge any source.
 
 ### Economic calendar apps
 
-These handle the first layer. They list scheduled releases with impact levels and values, and they send reminders. Forex Factory, Investing.com, FXStreet, TradingView and others have calendars, and our own Forex News app focuses on Android alerts: automatic alarms by country and impact, notifications before and after a release, price alerts, calculators, a trade journal and AI summaries of major releases.
+These handle the first layer. They list scheduled releases with impact levels and values, and they send reminders. [Forex Factory](https://www.forexfactory.com/calendar), [Investing.com](https://www.investing.com/economic-calendar/), [FXStreet](https://www.fxstreet.com/economic-calendar), [TradingView](https://www.tradingview.com/economic-calendar/) and others have calendars, and our own Forex News app focuses on Android alerts: automatic alarms by country and impact, notifications before and after a release, [price alerts](/blog/set-up-nfp-cpi-fomc-alerts-android/), calculators, a trade journal and AI summaries of major releases.
 
 To be clear about what Forex News is: it is calendar first. It is not a continuous newsroom, so if you want a live stream of headlines, add a source from the next two layers.
 
@@ -225,11 +236,11 @@ Investing.com and TradingView carry headlines across forex, stocks, commodities 
 
 ### Professional newswires
 
-Reuters and Bloomberg are established news organizations with global reach, and their reporting is a common source for headlines that move markets. Their full services are aimed at professionals and can be costly, though some free articles are available. If you are a retail trader, you will often see their stories quoted in other apps.
+[Reuters](https://www.reuters.com/markets/currencies/) and [Bloomberg](https://www.bloomberg.com/markets/currencies) are established news organizations with global reach, and their reporting is a common source for headlines that move markets. Their full services are aimed at professionals and can be costly, though some free articles are available. If you are a retail trader, you will often see their stories quoted in other apps.
 
 ### Central banks and statistical agencies
 
-Official websites are the ultimate source for rate decisions, statements and minutes. The Federal Reserve, European Central Bank, Bank of England and Bank of Japan publish them for free. Statistical agencies such as the US Bureau of Labor Statistics publish the data itself. Reading the actual statement before and after a decision builds your intuition and protects you from headline distortions.
+Official websites are the ultimate source for rate decisions, statements and minutes. The [Federal Reserve](https://www.federalreserve.gov/monetarypolicy/fomc.htm), [European Central Bank](https://www.ecb.europa.eu/mopo/decisions/html/index.en.html), [Bank of England](https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates) and [Bank of Japan](https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm) publish them for free. Statistical agencies such as the US [Bureau of Labor Statistics](https://www.bls.gov/news.release/empsit.nr0.htm) publish the data itself. Reading the actual statement before and after a decision builds your intuition and protects you from headline distortions.
 
 ### Social media
 
@@ -290,6 +301,17 @@ The best forex news app in 2027 is not one app. It is a small stack: a reliable 
 
 If you use Android, you can [get Forex News on Google Play](https://play.google.com/store/apps/details?id=com.forexnews.app) for the calendar layer. Whatever tools you choose, remember that news creates volatility, and volatility creates risk. Read our [Risk Disclaimer](/risk-disclaimer/) before you trade.
 
+## Sources and further reading
+
+These are the official or primary pages behind the numbers in this guide. Check them for the latest dates and methodology.
+
+- [Reuters currencies](https://www.reuters.com/markets/currencies/)
+- [Bloomberg currencies](https://www.bloomberg.com/markets/currencies)
+- [Federal Reserve FOMC](https://www.federalreserve.gov/monetarypolicy/fomc.htm): official statements and calendars.
+- [European Central Bank decisions](https://www.ecb.europa.eu/mopo/decisions/html/index.en.html)
+- [Bank of England MPC dates](https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates)
+- [Bank of Japan meetings](https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm)
+
 ## Frequently asked questions
 
 **What is the best forex news app for beginners?**
@@ -323,7 +345,7 @@ This guide walks through the calendar column by column, then shows how to turn i
 
 ## What an economic calendar actually is
 
-An economic calendar is a schedule of data releases and policy events that are published on known dates and times. Governments, statistical agencies and central banks announce them in advance. Examples include the US employment report, consumer price inflation, gross domestic product, retail sales, purchasing managers surveys and interest rate decisions.
+An economic calendar is a schedule of data releases and policy events that are published on known dates and times. Governments, statistical agencies and central banks announce them in advance. Examples include the US employment report, consumer price inflation, gross domestic product, [retail sales](https://www.census.gov/retail/index.html), purchasing managers surveys and interest rate decisions.
 
 Forex prices move on expectations about interest rates and economic strength. These releases are the moments when new information about both arrives all at once. The calendar does not predict the direction of the market. It tells you when the information arrives and how seriously the market tends to take it.
 
@@ -351,7 +373,7 @@ Always confirm the time zone. A calendar set to the wrong zone is the most commo
 
 ### Event name
 
-Names carry details that change the meaning. "CPI m/m" is the monthly change, "CPI y/y" is the annual change and "Core CPI" excludes food and energy. "Flash" or "preliminary" releases are early estimates that can be revised later. "Press conference" and "meeting minutes" are separate events from the rate decision itself, and each can move the market.
+Names carry details that change the meaning. "[CPI](/blog/headline-cpi-vs-core-cpi-forex/) m/m" is the monthly change, "CPI y/y" is the annual change and "Core CPI" excludes food and energy. "Flash" or "preliminary" releases are early estimates that can be revised later. "Press conference" and "meeting minutes" are separate events from the rate decision itself, and each can move the market.
 
 ### Impact
 
@@ -409,7 +431,7 @@ A plan turns the calendar from a curiosity into a tool. Do this once a week, ide
 2. **Pick the two or three key events.** These are the releases most likely to move your pairs, such as a central bank decision for one of the currencies you trade.
 3. **Write down the forecast and previous values** so you know what the market expects.
 4. **Choose your approach for each event:** trade it, avoid it, or just reduce risk on open positions.
-5. **Set alerts** so you are reminded minutes before each release.
+5. **Set [alerts](/blog/set-up-nfp-cpi-fomc-alerts-android/)** so you are reminded minutes before each release.
 6. **Review on Friday.** Note how each event played out and whether your plan worked.
 
 If you only do one thing, do step four. Deciding in advance removes the pressure of choosing in the middle of a fast move.
@@ -436,11 +458,22 @@ Events do not arrive evenly. Some days are crowded, with several high impact rel
 
 The best way to learn is to apply the routine on a demo account for a few weeks. Each week, pick one or two events, write down your forecast of how the market might react, then watch what actually happens. Over time you will see which releases matter for your pairs and which are noise.
 
-The Forex News app brings the pieces together on Android: a live economic calendar in your local time with actual, forecast and previous values, impact filters, release alerts and a countdown to the next high impact event. Pair it with a position size calculator so every event trade has a defined risk.
+The Forex News app brings the pieces together on Android: a live economic calendar in your local time with actual, forecast and previous values, impact filters, release alerts and a countdown to the next high impact event. Pair it with a [position size](/blog/forex-position-size-formula/) calculator so every event trade has a defined risk.
 
 ## Wrap up
 
 Reading an economic calendar is not complicated once you know the pattern: check the time and currency, judge the impact, compare actual with forecast and previous, and think about interest rates. Filter ruthlessly, plan your week in ten minutes and decide in advance what you will do. The calendar will not tell you where price goes, but it will make sure you are never surprised by when it moves.
+
+## Sources and further reading
+
+These are the official or primary pages behind the numbers in this guide. Check them for the latest dates and methodology.
+
+- [US Bureau of Labor Statistics release schedule](https://www.bls.gov/schedule/news_release/): dates for jobs, inflation and other US data.
+- [Federal Reserve FOMC meeting calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm): official rate decision dates.
+- [European Central Bank monetary policy decisions](https://www.ecb.europa.eu/mopo/decisions/html/index.en.html): ECB decisions and statements.
+- [Bank of England MPC dates](https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates): upcoming Monetary Policy Committee decisions.
+- [Bureau of Economic Analysis GDP data](https://www.bea.gov/data/gdp/gross-domestic-product): US growth releases and revisions.
+- [US Census Bureau retail sales](https://www.census.gov/retail/index.html): the source of US retail sales.
 
 ## Frequently asked questions
 
@@ -471,7 +504,7 @@ Short answer: Allow notifications for the app, choose the countries and impact l
 
 The most expensive trading mistakes around news are not analysis errors. They are timing errors: you forgot a release, you read the time zone wrong, or you were away from the screen when the number hit. Alerts fix that, because they move the burden of remembering from you to your phone.
 
-This guide shows how to set up useful, low noise alerts for the three events most traders care about, nonfarm payrolls (NFP), consumer price inflation (CPI) and Federal Open Market Committee (FOMC) decisions, using the Forex News app on Android. It also covers price alerts and what to do when notifications arrive late. Nothing here is financial advice.
+This guide shows how to set up useful, low noise alerts for the three events most traders care about, [nonfarm payrolls](/blog/what-is-nonfarm-payrolls-forex/) (NFP), consumer price inflation (CPI) and Federal Open Market Committee (FOMC) decisions, using the Forex News app on Android. It also covers price alerts and what to do when notifications arrive late. Nothing here is financial advice.
 
 ## Decide what you actually need alerts for
 
@@ -531,7 +564,7 @@ CPI is published monthly in most major economies, and in the United States it al
 
 ### FOMC decisions
 
-The FOMC announces rate decisions after its meetings, and then the Federal Reserve chair holds a press conference shortly after. Treat it as two events: the statement and the press conference. Add one alarm for each, since the second often changes the market's reaction to the first.
+The FOMC announces rate decisions after its meetings, and then the [Federal Reserve](https://www.federalreserve.gov/monetarypolicy/fomc.htm) chair holds a press conference shortly after. Treat it as two events: the statement and the press conference. Add one alarm for each, since the second often changes the market's reaction to the first.
 
 ## Step 5: Turn on the "actual number" notification
 
@@ -600,6 +633,16 @@ Good alerts are specific, timed and quiet. Allow notifications, pick the countri
 
 Remember that alerts help you prepare, not predict. Always size your trades with a [position size formula](/blog/forex-position-size-formula/) and read the [Risk Disclaimer](/risk-disclaimer/) before you trade.
 
+## Sources and further reading
+
+These are the official or primary pages behind the numbers in this guide. Check them for the latest dates and methodology.
+
+- [Android notification permission guide](https://developer.android.com/develop/ui/views/notifications/notification-permission): how notification permission works on Android 13 and later.
+- [Don't kill my app](https://dontkillmyapp.com): how phone makers limit background apps and how to fix it.
+- [Federal Reserve FOMC meeting calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm): confirm decision dates before you set alerts.
+- [US Bureau of Labor Statistics release schedule](https://www.bls.gov/schedule/news_release/): jobs and CPI release dates.
+- [US Consumer Price Index home page](https://www.bls.gov/cpi/): official CPI releases.
+
 ## Frequently asked questions
 
 **How early should an NFP alert fire?**
@@ -633,7 +676,7 @@ This guide explains what NFP actually measures, which parts of the report matter
 
 ## What nonfarm payrolls measures
 
-Nonfarm payrolls is the monthly change in the number of paid workers in the United States, excluding farm workers, private household employees, employees of nonprofit organizations that help individuals, and the military. The figure is published by the US Bureau of Labor Statistics as part of its Employment Situation report.
+Nonfarm payrolls is the monthly change in the number of paid workers in the United States, excluding farm workers, private household employees, employees of nonprofit organizations that help individuals, and the military. The figure is published by the US [Bureau of Labor Statistics](https://www.bls.gov/news.release/empsit.nr0.htm) as part of its Employment Situation report.
 
 A headline of plus 150,000 means that, according to the survey, the economy added about 150,000 net jobs in the reference month. A negative number means jobs were lost.
 
@@ -641,7 +684,7 @@ The number comes from a large survey of businesses and government agencies, ofte
 
 ## Why the report matters to forex
 
-Currencies respond to interest rates, and interest rates respond to the economy. The Federal Reserve has a dual mandate of maximum employment and stable prices. A strong labor market gives it room to keep rates higher, while a weakening labor market raises the odds of cuts.
+Currencies respond to interest rates, and interest rates respond to the economy. The [Federal Reserve](https://www.federalreserve.gov/monetarypolicy/fomc.htm) has a dual mandate of maximum employment and stable prices. A strong labor market gives it room to keep rates higher, while a weakening labor market raises the odds of cuts.
 
 The jobs report therefore feeds directly into expectations for Fed policy. Traders use it to adjust the probability of future rate moves, and those probabilities flow into US Treasury yields and the dollar. The US dollar is on one side of most currency trades, so NFP often moves many pairs at once, including EUR/USD, USD/JPY, GBP/USD and gold.
 
@@ -738,6 +781,16 @@ Nonfarm payrolls is the monthly count of jobs added in the US economy, and it ma
 
 Use the Forex News calendar to see the actual, forecast and previous values in your own time zone, and read the [Risk Disclaimer](/risk-disclaimer/) before you trade.
 
+## Sources and further reading
+
+These are the official or primary pages behind the numbers in this guide. Check them for the latest dates and methodology.
+
+- [Employment Situation summary (BLS)](https://www.bls.gov/news.release/empsit.nr0.htm): the official jobs report.
+- [Current Employment Statistics, the payroll survey (BLS)](https://www.bls.gov/ces/): how payroll employment is measured.
+- [Current Population Survey, the household survey (BLS)](https://www.bls.gov/cps/): where the unemployment rate comes from.
+- [Federal Reserve FOMC overview](https://www.federalreserve.gov/monetarypolicy/fomc.htm): how the Fed weighs jobs and inflation.
+- [BLS release schedule](https://www.bls.gov/schedule/news_release/): upcoming NFP dates.
+
 ## Frequently asked questions
 
 **When is the NFP report released?**
@@ -771,7 +824,7 @@ This comparison explains what each version measures, how they differ, and which 
 
 ## What CPI measures
 
-The consumer price index tracks the average change in prices paid by consumers for a basket of goods and services, such as food, housing, transportation, clothing and medical care. In the United States it is published monthly by the Bureau of Labor Statistics, usually around 8:30 a.m. Eastern Time. Other economies publish their own versions, such as the UK consumer price index and the euro area's harmonized index of consumer prices.
+The consumer price index tracks the average change in prices paid by consumers for a basket of goods and services, such as food, housing, transportation, clothing and medical care. In the United States it is published monthly by the [Bureau of Labor Statistics](https://www.bls.gov/cpi/), usually around 8:30 a.m. Eastern Time. Other economies publish their own versions, such as the UK consumer price index and the euro area's harmonized index of consumer prices.
 
 Inflation matters to currencies because central banks set interest rates to keep it near a target. When inflation runs hot, they may raise rates or keep them high. When it cools, they may cut. Since currencies respond to rate expectations, CPI is among the most watched releases in forex.
 
@@ -848,7 +901,7 @@ You do not need to track every component, but if a result looks odd, scan the de
 
 The pattern is similar elsewhere, but the details differ.
 
-- **United Kingdom:** The Bank of England watches headline CPI and services inflation closely. UK data often moves the pound sharply.
+- **United Kingdom:** The [Bank of England](https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates) watches headline CPI and services inflation closely. UK data often moves the pound sharply.
 - **Euro area:** The flash estimate of the harmonized index is published first, followed by a final release with more detail. The European Central Bank pays attention to core and services.
 - **Japan, Canada, Australia and others:** Each has its own methods and release schedule. Australia, for example, has historically published a monthly indicator alongside a more detailed quarterly report.
 
@@ -856,7 +909,7 @@ Always check which version your calendar is showing and whether it is a flash or
 
 ## CPI versus PCE
 
-The Federal Reserve targets inflation using the personal consumption expenditures price index, not CPI. PCE has a different basket and weights, and it tends to run a little lower than CPI. It is released after CPI, so traders often use CPI and related data to forecast PCE.
+The [Federal Reserve](https://www.federalreserve.gov/monetarypolicy/fomc.htm) targets inflation using the personal consumption expenditures price index, not CPI. [PCE](https://www.bea.gov/data/personal-consumption-expenditures-price-index) has a different basket and weights, and it tends to run a little lower than CPI. It is released after CPI, so traders often use CPI and related data to forecast PCE.
 
 For forex, that means CPI usually moves the market first, while PCE confirms or adjusts the picture later. A surprise in CPI can lead to analysts changing their PCE forecasts within minutes.
 
@@ -883,6 +936,17 @@ For forex, that means CPI usually moves the market first, while PCE confirms or 
 Headline CPI shows the total price pressure on households. Core CPI strips out food and energy to reveal the trend that central banks can influence. Forex traders usually watch the core monthly figure most closely because it best signals the likely policy path, but a large or energy driven headline surprise can still move prices, and the two together often produce the cleanest moves.
 
 Compare each line with its forecast, think about what it means for interest rates, and let the reaction prove itself before you trade. Use the Forex News calendar to see actual, forecast and previous values for each CPI line in your own time zone, and read the [Risk Disclaimer](/risk-disclaimer/) before you trade.
+
+## Sources and further reading
+
+These are the official or primary pages behind the numbers in this guide. Check them for the latest dates and methodology.
+
+- [US Consumer Price Index (BLS)](https://www.bls.gov/cpi/): official CPI data and methodology.
+- [Personal consumption expenditures price index (BEA)](https://www.bea.gov/data/personal-consumption-expenditures-price-index): the inflation measure the Fed targets.
+- [ECB monetary policy decisions](https://www.ecb.europa.eu/mopo/decisions/html/index.en.html): euro area policy.
+- [Bank of England MPC dates](https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates): UK policy decisions.
+- [UK inflation and price indices (ONS)](https://www.ons.gov.uk/economy/inflationandpriceindices): UK CPI releases.
+- [Euro area HICP (Eurostat)](https://ec.europa.eu/eurostat/web/hicp): euro area inflation data.
 
 ## Frequently asked questions
 
@@ -1046,7 +1110,7 @@ The principle is the same for gold, indices and crypto, but the contract specifi
 
 ## Let a calculator do the arithmetic
 
-The formula is simple, but doing it by hand before every trade invites errors, especially when time is short. A calculator removes the risk of arithmetic slips. You can try the position size calculator on the [Forex News home page](/#calculators): enter your balance, risk percentage and stop loss in pips, and it returns the lot size. The Forex News app includes this and other calculators for Android, along with the economic calendar and alerts.
+The formula is simple, but doing it by hand before every trade invites errors, especially when time is short. A calculator removes the risk of arithmetic slips. You can try the position size calculator on the [Forex News home page](/#calculators): enter your balance, risk percentage and stop loss in pips, and it returns the lot size. The Forex News app includes this and other calculators for Android, along with the [economic calendar](/blog/how-to-read-forex-economic-calendar/) and [alerts](/blog/set-up-nfp-cpi-fomc-alerts-android/).
 
 Use sizing together with your calendar. Before any high impact release, recalculate your size for a wider stop, or decide to stay out. Our guide to [reading a forex economic calendar](/blog/how-to-read-forex-economic-calendar/) shows how to plan around the events that matter.
 
@@ -1055,6 +1119,12 @@ Use sizing together with your calendar. Before any high impact release, recalcul
 Position sizing turns a stop loss into a known cost. Pick a risk percentage, place the stop where the idea is wrong, find the pip value and divide. Round down, check margin and watch total risk across correlated trades. Do this every time, and your losses become predictable, your drawdowns stay shallow and your results reflect your strategy rather than lucky lot sizes.
 
 Trading carries a high risk of loss. Read the [Risk Disclaimer](/risk-disclaimer/) before you trade, and test your process on a demo account first.
+
+## Sources and further reading
+
+These are the official or primary pages behind the numbers in this guide. Check them for the latest dates and methodology.
+
+- [BIS Triennial Central Bank Survey of FX turnover](https://www.bis.org/statistics/rpfx22.htm): how large and liquid the forex market is.
 
 ## Frequently asked questions
 

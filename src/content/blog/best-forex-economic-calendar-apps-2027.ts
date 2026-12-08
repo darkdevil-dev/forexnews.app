@@ -68,7 +68,7 @@ Treat this table as a starting point. Each product changes, and the best way to 
 
 ## Forex Factory
 
-Forex Factory is one of the best known calendars among retail traders. Its strength is a compact, trader-oriented layout: events by time, impact flags, forecast and previous values, and the actual number once released, with detail pages and history for each indicator. It also has a large community forum.
+[Forex Factory](https://www.forexfactory.com/calendar) is one of the best known calendars among retail traders. Its strength is a compact, trader-oriented layout: events by time, impact flags, forecast and previous values, and the actual number once released, with detail pages and history for each indicator. It also has a large community forum.
 
 **Good for:** traders who want to scan the day quickly and see what is high impact.
 
@@ -76,7 +76,7 @@ Forex Factory is one of the best known calendars among retail traders. Its stren
 
 ## Investing.com
 
-Investing.com is a broad financial platform covering stocks, commodities, bonds, currencies and crypto, with an economic calendar built into the same app. It is useful when you follow several markets and want events, prices and news in one place. Events carry a star importance rating, and there are filters by country and importance.
+[Investing.com](https://www.investing.com/economic-calendar/) is a broad financial platform covering stocks, commodities, bonds, currencies and crypto, with an economic calendar built into the same app. It is useful when you follow several markets and want events, prices and news in one place. Events carry a star importance rating, and there are filters by country and importance.
 
 **Good for:** people who follow several asset classes and want one app.
 
@@ -84,7 +84,7 @@ Investing.com is a broad financial platform covering stocks, commodities, bonds,
 
 ## FXStreet
 
-FXStreet combines a calendar with forex news and analysis. Each event can link to background information, historical data and related coverage, which helps when you want to understand why a release matters rather than just see the numbers.
+[FXStreet](https://www.fxstreet.com/economic-calendar) combines a calendar with forex news and analysis. Each event can link to background information, historical data and related coverage, which helps when you want to understand why a release matters rather than just see the numbers.
 
 **Good for:** traders who like context around each event and a news feed in the same place.
 
@@ -92,7 +92,7 @@ FXStreet combines a calendar with forex news and analysis. Each event can link t
 
 ## TradingView
 
-TradingView is known for charts. Its economic calendar and event markers let you view releases alongside price action, and its watchlist and symbol linked news make it handy for checking how a market behaved around a release. The platform offers a free tier and paid plans.
+[TradingView](https://www.tradingview.com/economic-calendar/) is known for charts. Its economic calendar and event markers let you view releases alongside price action, and its watchlist and symbol linked news make it handy for checking how a market behaved around a release. The platform offers a free tier and paid plans.
 
 **Good for:** chart based traders who want events overlaid on price.
 
@@ -100,7 +100,7 @@ TradingView is known for charts. Its economic calendar and event markers let you
 
 ## Myfxbook
 
-Myfxbook is best known for tracking and analyzing trading accounts, and it includes an economic calendar with impact and currency filters, countdowns and event details. If you already use it for analytics, the calendar is a convenient add-on.
+[Myfxbook](https://www.myfxbook.com/forex-economic-calendar) is best known for tracking and analyzing trading accounts, and it includes an economic calendar with impact and currency filters, countdowns and event details. If you already use it for analytics, the calendar is a convenient add-on.
 
 **Good for:** traders who already live in Myfxbook.
 
@@ -108,7 +108,7 @@ Myfxbook is best known for tracking and analyzing trading accounts, and it inclu
 
 ## MetaTrader 5
 
-MetaTrader 5 includes an economic calendar inside the platform, filterable by currency and importance, with previous, forecast and actual columns. It is useful because it sits next to your chart, so you do not need to switch windows during a release.
+[MetaTrader 5](https://www.metatrader5.com/en) includes an economic calendar inside the platform, filterable by currency and importance, with previous, forecast and actual columns. It is useful because it sits next to your chart, so you do not need to switch windows during a release.
 
 **Good for:** quick checks and weekly planning while you trade on MT5.
 
@@ -116,7 +116,7 @@ MetaTrader 5 includes an economic calendar inside the platform, filterable by cu
 
 ## Forex News
 
-Forex News is an Android app for the economic calendar. It shows events in your local time zone with impact filters and actual, forecast and previous values, filtered by country and impact. Its focus is alerts: automatic alarms for high or medium impact events in the countries you choose, a notification a few minutes before the release and another when the actual number is out, alarms on single events such as NFP or an FOMC decision, and a countdown to the next high impact release. It also includes custom price alerts with crosses above or below triggers, trading calculators, a trade journal, a market session map and a home screen widget, plus AI summaries of major releases.
+Forex News is an Android app for the economic calendar. It shows events in your local time zone with impact filters and actual, forecast and previous values, filtered by country and impact. Its focus is alerts: automatic alarms for high or medium impact events in the countries you choose, a notification a few minutes before the release and another when the actual number is out, alarms on single events such as NFP or an FOMC decision, and a countdown to the next high impact release. It also includes custom [price alerts](/blog/set-up-nfp-cpi-fomc-alerts-android/) with crosses above or below triggers, trading calculators, a trade journal, a market session map and a home screen widget, plus AI summaries of major releases.
 
 **Good for:** Android users who want alerts and a few trading tools in one app. See [how to set up NFP, CPI and FOMC alerts](/blog/set-up-nfp-cpi-fomc-alerts-android/) for a walkthrough.
 
@@ -161,5 +161,16 @@ This takes a few minutes of setup and gives you evidence instead of opinions.
 The best forex economic calendar in 2027 is the one you will actually open before every release. For scanning, a focused trader calendar is hard to beat. For charts, use TradingView or your platform's calendar. For a multi-market view, Investing.com is convenient, and for context, FXStreet adds depth. For Android alerts with calculators and a journal in one place, Forex News is built for that job.
 
 Whichever you choose, pair it with a plan: filter to the events that matter, set alerts, and size every trade from your risk limit using the [position size formula](/blog/forex-position-size-formula/). Trading carries a high risk of loss, so read our [Risk Disclaimer](/risk-disclaimer/) first.
+
+## Sources and further reading
+
+These are the official or primary pages behind the numbers in this guide. Check them for the latest dates and methodology.
+
+- [Forex Factory calendar](https://www.forexfactory.com/calendar)
+- [Investing.com economic calendar](https://www.investing.com/economic-calendar/)
+- [FXStreet economic calendar](https://www.fxstreet.com/economic-calendar)
+- [TradingView economic calendar](https://www.tradingview.com/economic-calendar/)
+- [Myfxbook economic calendar](https://www.myfxbook.com/forex-economic-calendar)
+- [MetaTrader 5](https://www.metatrader5.com/en)
 `,
 }

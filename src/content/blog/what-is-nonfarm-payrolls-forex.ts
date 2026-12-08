@@ -40,7 +40,7 @@ This guide explains what NFP actually measures, which parts of the report matter
 
 ## What nonfarm payrolls measures
 
-Nonfarm payrolls is the monthly change in the number of paid workers in the United States, excluding farm workers, private household employees, employees of nonprofit organizations that help individuals, and the military. The figure is published by the US Bureau of Labor Statistics as part of its Employment Situation report.
+Nonfarm payrolls is the monthly change in the number of paid workers in the United States, excluding farm workers, private household employees, employees of nonprofit organizations that help individuals, and the military. The figure is published by the US [Bureau of Labor Statistics](https://www.bls.gov/news.release/empsit.nr0.htm) as part of its Employment Situation report.
 
 A headline of plus 150,000 means that, according to the survey, the economy added about 150,000 net jobs in the reference month. A negative number means jobs were lost.
 
@@ -48,7 +48,7 @@ The number comes from a large survey of businesses and government agencies, ofte
 
 ## Why the report matters to forex
 
-Currencies respond to interest rates, and interest rates respond to the economy. The Federal Reserve has a dual mandate of maximum employment and stable prices. A strong labor market gives it room to keep rates higher, while a weakening labor market raises the odds of cuts.
+Currencies respond to interest rates, and interest rates respond to the economy. The [Federal Reserve](https://www.federalreserve.gov/monetarypolicy/fomc.htm) has a dual mandate of maximum employment and stable prices. A strong labor market gives it room to keep rates higher, while a weakening labor market raises the odds of cuts.
 
 The jobs report therefore feeds directly into expectations for Fed policy. Traders use it to adjust the probability of future rate moves, and those probabilities flow into US Treasury yields and the dollar. The US dollar is on one side of most currency trades, so NFP often moves many pairs at once, including EUR/USD, USD/JPY, GBP/USD and gold.
 
@@ -144,5 +144,15 @@ NFP does not arrive alone. Several other labor releases give early hints. Weekly
 Nonfarm payrolls is the monthly count of jobs added in the US economy, and it matters to forex because it shapes expectations for Federal Reserve policy and therefore the dollar. The headline is only the start. Wages, revisions and the unemployment rate often decide how the market reacts. Prepare by checking the forecast, setting an alarm and sizing your position for wider spreads, and treat staying out as a legitimate choice.
 
 Use the Forex News calendar to see the actual, forecast and previous values in your own time zone, and read the [Risk Disclaimer](/risk-disclaimer/) before you trade.
+
+## Sources and further reading
+
+These are the official or primary pages behind the numbers in this guide. Check them for the latest dates and methodology.
+
+- [Employment Situation summary (BLS)](https://www.bls.gov/news.release/empsit.nr0.htm): the official jobs report.
+- [Current Employment Statistics, the payroll survey (BLS)](https://www.bls.gov/ces/): how payroll employment is measured.
+- [Current Population Survey, the household survey (BLS)](https://www.bls.gov/cps/): where the unemployment rate comes from.
+- [Federal Reserve FOMC overview](https://www.federalreserve.gov/monetarypolicy/fomc.htm): how the Fed weighs jobs and inflation.
+- [BLS release schedule](https://www.bls.gov/schedule/news_release/): upcoming NFP dates.
 `,
 }

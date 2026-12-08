@@ -34,7 +34,7 @@ export const post: BlogPost = {
     },
   ],
   body: `
-Disclosure: this article is published by the team behind Forex News, an Android economic calendar app. We mention it where it fits and say clearly what it does not do. We have not benchmarked any news source, and features and pricing change, so check each product's current details.
+Disclosure: this article is published by the team behind Forex News, an Android [economic calendar](/blog/how-to-read-forex-economic-calendar/) app. We mention it where it fits and say clearly what it does not do. We have not benchmarked any news source, and features and pricing change, so check each product's current details.
 
 Forex traders face two opposite problems. Too little information means missing the release that moves your trade. Too much means a screen full of headlines, opinions and noise. The solution is not a single perfect app. It is a small, deliberate stack where each tool has a job.
 
@@ -80,7 +80,7 @@ Use these questions to judge any source.
 
 ### Economic calendar apps
 
-These handle the first layer. They list scheduled releases with impact levels and values, and they send reminders. Forex Factory, Investing.com, FXStreet, TradingView and others have calendars, and our own Forex News app focuses on Android alerts: automatic alarms by country and impact, notifications before and after a release, price alerts, calculators, a trade journal and AI summaries of major releases.
+These handle the first layer. They list scheduled releases with impact levels and values, and they send reminders. [Forex Factory](https://www.forexfactory.com/calendar), [Investing.com](https://www.investing.com/economic-calendar/), [FXStreet](https://www.fxstreet.com/economic-calendar), [TradingView](https://www.tradingview.com/economic-calendar/) and others have calendars, and our own Forex News app focuses on Android alerts: automatic alarms by country and impact, notifications before and after a release, [price alerts](/blog/set-up-nfp-cpi-fomc-alerts-android/), calculators, a trade journal and AI summaries of major releases.
 
 To be clear about what Forex News is: it is calendar first. It is not a continuous newsroom, so if you want a live stream of headlines, add a source from the next two layers.
 
@@ -94,11 +94,11 @@ Investing.com and TradingView carry headlines across forex, stocks, commodities 
 
 ### Professional newswires
 
-Reuters and Bloomberg are established news organizations with global reach, and their reporting is a common source for headlines that move markets. Their full services are aimed at professionals and can be costly, though some free articles are available. If you are a retail trader, you will often see their stories quoted in other apps.
+[Reuters](https://www.reuters.com/markets/currencies/) and [Bloomberg](https://www.bloomberg.com/markets/currencies) are established news organizations with global reach, and their reporting is a common source for headlines that move markets. Their full services are aimed at professionals and can be costly, though some free articles are available. If you are a retail trader, you will often see their stories quoted in other apps.
 
 ### Central banks and statistical agencies
 
-Official websites are the ultimate source for rate decisions, statements and minutes. The Federal Reserve, European Central Bank, Bank of England and Bank of Japan publish them for free. Statistical agencies such as the US Bureau of Labor Statistics publish the data itself. Reading the actual statement before and after a decision builds your intuition and protects you from headline distortions.
+Official websites are the ultimate source for rate decisions, statements and minutes. The [Federal Reserve](https://www.federalreserve.gov/monetarypolicy/fomc.htm), [European Central Bank](https://www.ecb.europa.eu/mopo/decisions/html/index.en.html), [Bank of England](https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates) and [Bank of Japan](https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm) publish them for free. Statistical agencies such as the US [Bureau of Labor Statistics](https://www.bls.gov/news.release/empsit.nr0.htm) publish the data itself. Reading the actual statement before and after a decision builds your intuition and protects you from headline distortions.
 
 ### Social media
 
@@ -158,5 +158,16 @@ Alerts are useful until there are too many. A few habits keep your phone helpful
 The best forex news app in 2027 is not one app. It is a small stack: a reliable economic calendar with alerts, a headline source you trust and the primary sources that tell you what was actually said. Choose each for its job, keep notifications under control and verify before you act on any headline.
 
 If you use Android, you can [get Forex News on Google Play](https://play.google.com/store/apps/details?id=com.forexnews.app) for the calendar layer. Whatever tools you choose, remember that news creates volatility, and volatility creates risk. Read our [Risk Disclaimer](/risk-disclaimer/) before you trade.
+
+## Sources and further reading
+
+These are the official or primary pages behind the numbers in this guide. Check them for the latest dates and methodology.
+
+- [Reuters currencies](https://www.reuters.com/markets/currencies/)
+- [Bloomberg currencies](https://www.bloomberg.com/markets/currencies)
+- [Federal Reserve FOMC](https://www.federalreserve.gov/monetarypolicy/fomc.htm): official statements and calendars.
+- [European Central Bank decisions](https://www.ecb.europa.eu/mopo/decisions/html/index.en.html)
+- [Bank of England MPC dates](https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates)
+- [Bank of Japan meetings](https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm)
 `,
 }
