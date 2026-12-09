@@ -20,7 +20,7 @@ export function BlogPost() {
   return (
     <article className="px-6 pb-20 pt-6 sm:px-10">
       <Seo
-        title={`${post.title} | Forex News`}
+        title={post.title.length + 13 <= 60 ? `${post.title} | Forex News` : post.title}
         description={post.description}
         path={path}
         type="article"

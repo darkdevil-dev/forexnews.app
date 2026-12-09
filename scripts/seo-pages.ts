@@ -77,7 +77,7 @@ const pages: Page[] = [
   },
   ...POSTS.map<Page>((p) => ({
     path: `/blog/${p.slug}/`,
-    title: `${p.title} | Forex News`,
+    title: p.title.length + 13 <= 60 ? `${p.title} | Forex News` : p.title,
     description: p.description,
     type: 'article',
     lastmod: p.date,
