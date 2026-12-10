@@ -12,7 +12,8 @@ const XIcon = ({ className = 'w-[18px] h-[18px]' }: { className?: string }) => (
 
 const NAV = [
   { label: 'Features', to: '/#features' },
-  { label: 'Sessions', to: '/#sessions' },
+  { label: 'Calendar', to: '/economic-calendar/' },
+  { label: 'Calculator', to: '/position-size-calculator/' },
   { label: 'Blog', to: '/blog/' },
   { label: 'Contact', to: '/contact/' },
 ]

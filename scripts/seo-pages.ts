@@ -7,6 +7,8 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { badgesBlockHtml } from '../src/content/badge-list'
 import { FAQS } from '../src/content/faqs'
+import { GLOSSARY, termSlug } from '../src/content/glossary'
+import { LANDING_PAGES } from '../src/content/landing'
 import { BLOG_INDEX_TITLE, LEGAL_SEO_TITLES, pageTitle } from '../src/content/seo-titles'
 import { join } from 'node:path'
 import { POSTS } from '../src/content/blog'
@@ -55,7 +57,7 @@ function markdownToHtml(md: string): string {
     .join('\n')
 }
 
-const nav = `<footer><nav aria-label="Site pages"><ul><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Contact</a></li>${POSTS.map((p) => `<li><a href="/blog/${p.slug}/">${esc(p.title)}</a></li>`).join('')}${LEGAL_DOCS.map((d) => `<li><a href="/${d.slug}/">${esc(d.title)}</a></li>`).join('')}<li><a href="${SITE.play}">Forex News on Google Play</a></li><li><a href="${SITE.x}">Forex News builder on X</a></li></ul></nav></footer>`
+const nav = `<footer><nav aria-label="Site pages"><ul><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Contact</a></li><li><a href="/forex-glossary/">Forex glossary</a></li>${LANDING_PAGES.map((p) => `<li><a href="/${p.slug}/">${esc(p.title)}</a></li>`).join('')}${POSTS.map((p) => `<li><a href="/blog/${p.slug}/">${esc(p.title)}</a></li>`).join('')}${LEGAL_DOCS.map((d) => `<li><a href="/${d.slug}/">${esc(d.title)}</a></li>`).join('')}<li><a href="${SITE.play}">Forex News on Google Play</a></li><li><a href="${SITE.x}">Forex News builder on X</a></li></ul></nav></footer>`
 
 const crumbs = (items: { name: string; path: string }[]) => ({
   '@type': 'BreadcrumbList',
@@ -100,6 +102,43 @@ const pages: Page[] = [
     priority: '0.5',
     html: `${contactHtml}${nav}`,
     ld: [crumbs([{ name: 'Home', path: '/' }, { name: 'Contact', path: '/contact/' }])],
+  },
+  ...LANDING_PAGES.map<Page>((p) => ({
+    path: `/${p.slug}/`,
+    title: p.seoTitle,
+    description: p.description,
+    priority: '0.8',
+    ld: [
+      p.slug === 'about'
+        ? { '@type': 'AboutPage', name: p.title, description: p.description, url: `${SITE.url}/${p.slug}/`, isPartOf: { '@id': `${SITE.url}/#website` } }
+        : p.tool
+          ? { '@type': 'WebApplication', name: p.title, description: p.description, url: `${SITE.url}/${p.slug}/`, applicationCategory: 'FinanceApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, isPartOf: { '@id': `${SITE.url}/#website` } }
+          : { '@type': 'WebPage', name: p.title, description: p.description, url: `${SITE.url}/${p.slug}/`, isPartOf: { '@id': `${SITE.url}/#website` } },
+      { '@type': 'FAQPage', mainEntity: p.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+      crumbs([{ name: 'Home', path: '/' }, { name: p.title, path: `/${p.slug}/` }]),
+    ],
+    html: `<article><h1>${esc(p.title)}</h1><p>${esc(p.intro)}</p>${markdownToHtml(p.body)}<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</article>${nav}`,
+  })),
+  {
+    path: '/forex-glossary/',
+    title: 'Forex Glossary: Trading Terms and Definitions',
+    description: `Plain English definitions of ${GLOSSARY.length} forex trading terms, from pip, spread and leverage to NFP, CPI, FOMC, hawkish and dovish.`,
+    priority: '0.8',
+    ld: [
+      {
+        '@type': 'DefinedTermSet',
+        name: 'Forex News glossary',
+        url: `${SITE.url}/forex-glossary/`,
+        hasDefinedTerm: [...GLOSSARY]
+          .sort((a, b) => a.term.localeCompare(b.term))
+          .map((t) => ({ '@type': 'DefinedTerm', name: t.term, description: t.def, url: `${SITE.url}/forex-glossary/#${termSlug(t.term)}`, inDefinedTermSet: `${SITE.url}/forex-glossary/` })),
+      },
+      crumbs([{ name: 'Home', path: '/' }, { name: 'Forex glossary', path: '/forex-glossary/' }]),
+    ],
+    html: `<article><h1>Forex Glossary: ${GLOSSARY.length} Trading Terms Explained</h1><p>Clear, short definitions of the terms you meet on the economic calendar and in your trading platform.</p><dl>${[...GLOSSARY]
+      .sort((a, b) => a.term.localeCompare(b.term))
+      .map((t) => `<dt id="${termSlug(t.term)}">${esc(t.term)}</dt><dd>${esc(t.def)}</dd>`)
+      .join('')}</dl></article>${nav}`,
   },
   ...POSTS.map<Page>((p) => ({
     path: `/blog/${p.slug}/`,
@@ -179,6 +218,11 @@ function llmsTxt(): string {
     line('Contact', '/contact/', `Support, feedback and partnerships. Email ${SITE.email}.`),
     `- [Google Play listing](${SITE.play}): Download the Android app.`,
     '',
+    '## Tools and reference',
+    '',
+    ...LANDING_PAGES.map((p) => line(p.title, `/${p.slug}/`, p.description)),
+    line('Forex glossary', '/forex-glossary/', `Definitions of ${GLOSSARY.length} forex trading terms.`),
+    '',
     '## Guides',
     '',
     ...POSTS.map((p) => line(p.title, `/blog/${p.slug}/`, p.description)),
@@ -199,6 +243,8 @@ function llmsTxt(): string {
 function llmsFull(): string {
   const docs = [
     ...POSTS.map((p) => `# ${p.title}\n\nURL: ${SITE.url}/blog/${p.slug}/\nPublished: ${p.date}\nType: ${p.kind}, ${p.tag}\n\nShort answer: ${p.shortAnswer}\n\n${withEmail(p.body).trim()}\n\n## Frequently asked questions\n\n${p.faqs.map((f) => `**${f.q}**\n${f.a}`).join('\n\n')}`),
+    ...LANDING_PAGES.map((p) => `# ${p.title}\n\nURL: ${SITE.url}/${p.slug}/\n\n${p.intro}\n\n${withEmail(p.body).trim()}\n\n## Frequently asked questions\n\n${p.faqs.map((f) => `**${f.q}**\n${f.a}`).join('\n\n')}`),
+    `# Forex glossary\n\nURL: ${SITE.url}/forex-glossary/\n\n${[...GLOSSARY].sort((a, b) => a.term.localeCompare(b.term)).map((t) => `**${t.term}**: ${t.def}`).join('\n\n')}`,
     ...LEGAL_DOCS.map((d) => `# ${d.title}\n\nURL: ${SITE.url}/${d.slug}/\n${d.updated ? `Last updated: ${d.updated}\n` : ''}\n${withEmail(d.intro)}\n\n${withEmail(d.body).trim()}`),
   ]
   return `# ${SITE.name}: full text\n\n> ${SITE.tagline}\n\n${docs.join('\n\n---\n\n')}\n`

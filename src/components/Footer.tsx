@@ -54,18 +54,21 @@ export function Footer() {
           <nav className="flex flex-col text-center md:text-left" aria-label="Company">
             <p className={headCls}>Company</p>
             <ul className="space-y-2.5">
-              <li><Link className={linkCls} to="/#features">About the app</Link></li>
+              <li><Link className={linkCls} to="/about/">About</Link></li>
               <li><Link className={linkCls} to="/blog/">Blog</Link></li>
               <li><Link className={linkCls} to="/contact/">Contact</Link></li>
+              <li><Link className={linkCls} to="/#faq">FAQ</Link></li>
             </ul>
           </nav>
 
-          <nav className="flex flex-col text-center md:text-left" aria-label="App">
-            <p className={headCls}>App</p>
+          <nav className="flex flex-col text-center md:text-left" aria-label="Tools">
+            <p className={headCls}>Tools</p>
             <ul className="space-y-2.5">
-              <li><Link className={linkCls} to="/#calculators">Calculators</Link></li>
-              <li><Link className={linkCls} to="/#sessions">Sessions</Link></li>
-              <li><Link className={linkCls} to="/#faq">FAQ</Link></li>
+              <li><Link className={linkCls} to="/economic-calendar/">Economic calendar</Link></li>
+              <li><Link className={linkCls} to="/position-size-calculator/">Position size calculator</Link></li>
+              <li><Link className={linkCls} to="/risk-reward-calculator/">Risk to reward calculator</Link></li>
+              <li><Link className={linkCls} to="/forex-market-hours/">Forex market hours</Link></li>
+              <li><Link className={linkCls} to="/forex-glossary/">Forex glossary</Link></li>
               <li>
                 <a className={linkCls} href={SITE.play} target="_blank" rel="noopener noreferrer">
                   Google Play

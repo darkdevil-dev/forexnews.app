@@ -8,7 +8,10 @@ import { BlogPost } from '@/pages/BlogPost'
 import { Contact } from '@/pages/Contact'
 import { LegalPage } from '@/pages/LegalPage'
 import { NotFound } from '@/pages/NotFound'
+import { LandingPage } from '@/pages/LandingPage'
+import { Glossary } from '@/pages/Glossary'
 import { LEGAL_DOCS } from '@/content/legal'
+import { LANDING_PAGES } from '@/content/landing'
 
 /** Scrolls to a #hash target after navigation, or to the top of the page. */
 function ScrollManager() {
@@ -46,6 +49,10 @@ export default function App() {
           <Route path="blog" element={<BlogIndex />} />
           <Route path="blog/:slug" element={<BlogPost />} />
           <Route path="contact" element={<Contact />} />
+          <Route path="forex-glossary" element={<Glossary />} />
+          {LANDING_PAGES.map((p) => (
+            <Route key={p.slug} path={p.slug} element={<LandingPage slug={p.slug} />} />
+          ))}
           {LEGAL_DOCS.map((d) => (
             <Route key={d.slug} path={d.slug} element={<LegalPage slug={d.slug} />} />
           ))}

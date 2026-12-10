@@ -1341,6 +1341,458 @@ Leverage changes the margin needed to open a position, not the risk you should t
 
 ---
 
+# Forex Economic Calendar for Android
+
+URL: https://forexnews.app/economic-calendar/
+
+The Forex News economic calendar shows every market moving release in your local time, with impact levels, filters by country and alerts before the numbers come out. Here is what it covers and which releases matter most for currencies.
+
+## What a forex economic calendar shows
+
+An economic calendar lists scheduled data releases and central bank events so you know when the market is likely to move. Each row shows the time, the country and currency, the event name, an impact level and three numbers: the previous reading, the forecast and the actual result once it is published.
+
+Forex News presents this for today, tomorrow and the whole week, converted to your local time zone automatically or to any time zone you choose. You can filter by impact (high, medium or low) and by country, including the US, Euro Area, UK, Japan, China, Canada, Australia, Switzerland and more than 40 others. Actual values are updated when the data is released.
+
+## The releases that move currencies most
+
+| Release | Published by | How often | Why traders watch it |
+| --- | --- | --- | --- |
+| Nonfarm payrolls | US Bureau of Labor Statistics | Monthly | Jobs growth shapes US rate expectations and the dollar |
+| Consumer price index (CPI) | National statistics offices | Monthly | Inflation drives central bank decisions |
+| Rate decision | Federal Reserve, ECB, Bank of England, Bank of Japan and others | Several times a year | Sets policy rates and guidance |
+| Gross domestic product | National statistics offices | Quarterly | Measures the size and pace of growth |
+| Retail sales | National statistics offices | Monthly | Shows consumer demand |
+| Purchasing managers index | Survey providers | Monthly | An early read on business conditions |
+| Jobless claims | US Department of Labor | Weekly | A fast read on labor market stress |
+
+## How to read the impact levels
+
+High impact events, such as NFP, CPI and rate decisions, are the ones most likely to cause sharp moves and wider spreads. Medium impact events can move a single currency. Low impact events rarely matter on their own. Impact levels are a guide and not a promise, so a low rated number can still move price if it is far from the forecast.
+
+## Alerts before every release
+
+Forex News can set automatic alarms for high or medium impact events in the countries you choose. You receive a notification minutes before the release and another when the actual number is out. You can also add an alarm to a single event, such as NFP or an FOMC decision, and a countdown notification can tell you how long is left until the next high impact release. See [how to set up NFP, CPI and FOMC alerts on Android](/blog/set-up-nfp-cpi-fomc-alerts-android/) for the steps.
+
+## AI summaries in plain language
+
+Open a major release to get a short summary of what the numbers mean, why they matter for currency pairs and how markets reacted to similar events in the past. It is a way to understand a result quickly, not a trading signal.
+
+## Plan your week with the calendar
+
+A simple routine works well. On Sunday, filter to high impact events for the currencies you trade and note the days with the most risk. Each morning, check the day's list and your open positions. Around a release, reduce size or stay flat until the first reaction settles. Read [how to read a forex economic calendar](/blog/how-to-read-forex-economic-calendar/) for the full routine and [what nonfarm payrolls is and how it moves the dollar](/blog/what-is-nonfarm-payrolls-forex/) for the biggest monthly event.
+
+## Get the app
+
+[Get Forex News on Google Play](https://play.google.com/store/apps/details?id=com.forexnews.app) for Android 8.0 and up. Pair the calendar with the [position size calculator](/position-size-calculator/), the [risk to reward calculator](/risk-reward-calculator/) and the [live market hours map](/forex-market-hours/).
+
+Calendar data comes from third party sources and can contain delays or errors, so confirm important numbers with an official source before you trade. This page is not financial advice. See the [risk disclaimer](/risk-disclaimer/).
+
+## Frequently asked questions
+
+**What is a forex economic calendar?**
+It is a schedule of upcoming data releases and central bank events with their time, country, impact level and previous, forecast and actual values. Traders use it to know when volatility is likely.
+
+**Which economic events move forex the most?**
+Nonfarm payrolls, CPI inflation and central bank rate decisions usually cause the biggest moves, followed by GDP, retail sales and purchasing managers index surveys.
+
+**Does the calendar show my local time?**
+Yes. Times are shown in your local time zone automatically, and you can also pick any other time zone.
+
+**Can I get alerts before news releases?**
+Yes. You can set automatic alarms for high or medium impact events in the countries you choose, or add an alarm to a single event such as NFP or an FOMC decision.
+
+**Is the Forex News calendar free?**
+The app is free to download and contains ads, with optional in-app purchases. Prices vary by region.
+
+---
+
+# Forex Position Size Calculator
+
+URL: https://forexnews.app/position-size-calculator/
+
+Work out the right lot size before you enter a trade. Enter your account balance, the percent you are willing to risk and your stop loss distance in pips, and the calculator returns your lot size, units and the money at risk.
+
+## How the position size calculator works
+
+A position size calculator turns your risk rule into a number of lots. You decide how much of your account you accept losing if the trade fails, you decide where your stop loss goes, and the calculator finds the trade size that makes those two things match.
+
+The formula is simple:
+
+**Lots = (Account balance x Risk percent) / (Stop loss in pips x Pip value per lot)**
+
+For example, with a 10,000 dollar account, a 1 percent risk and a 25 pip stop on a pair where one pip is worth 10 dollars per standard lot, the money at risk is 100 dollars. Dividing 100 by 25 pips times 10 dollars gives 0.4 lots, which is 40,000 units. If the stop is hit you lose about 100 dollars, which is 1 percent of the account.
+
+## What each input means
+
+- **Account balance:** the equity you trade with, in the same currency as the pip value you enter. Use your current balance, not the starting balance.
+- **Risk percent:** the share of the account you accept losing on one trade. Many traders keep it between 0.5 and 2 percent so that a losing streak does not do lasting damage.
+- **Stop loss in pips:** the distance between your entry and your stop. Place the stop where your trade idea is proven wrong, then size the trade to fit it. Do not move the stop to make a bigger position fit.
+- **Pip value per standard lot:** how much one pip is worth for one standard lot of 100,000 units. For pairs quoted in US dollars, such as EUR/USD, GBP/USD, AUD/USD and NZD/USD, it is 10 dollars. For other pairs it changes with the exchange rate, so check your broker platform and type the value in.
+
+## Why position sizing matters more than entries
+
+Two traders can take the same entry and the same stop and still end up with very different results because of size. A fixed risk percent means a losing trade costs the same small amount whether the stop is 10 pips or 60 pips. A wider stop simply means a smaller position.
+
+Risking a fixed percent also protects you from ruin. Ten losses in a row at 1 percent leave you with about 90 percent of your account. Ten losses at 10 percent leave you with about 35 percent, and getting back from there needs a gain of almost 190 percent.
+
+## Position sizing around news releases
+
+Scheduled releases such as NFP, CPI and central bank decisions can widen spreads and cause slippage, so a stop can fill beyond its price. Many traders cut their normal size or stay out until the first reaction settles. Use the economic calendar in the [Forex News app](/#features) to see which events are coming, and read [how to read a forex economic calendar](/blog/how-to-read-forex-economic-calendar/) before you plan your week.
+
+## Related tools and guides
+
+Pair this tool with the [risk to reward calculator](/risk-reward-calculator/) to check that the reward justifies the risk, and read the full walkthrough in [how to calculate forex position size](/blog/forex-position-size-formula/). The app also includes calculators for position size, stop loss and risk to reward so you can size trades from your phone.
+
+This calculator is an educational estimate. It does not know your broker, your spread or your account currency conversion. Always confirm the lot size in your trading platform and read the [risk disclaimer](/risk-disclaimer/).
+
+## Frequently asked questions
+
+**How do I calculate position size in forex?**
+Multiply your account balance by your risk percent to get the money at risk, then divide it by your stop loss in pips times the pip value per lot. The result is the lot size that loses only your chosen amount if the stop is hit.
+
+**What is a good risk percent per trade?**
+Many traders risk between 0.5 and 2 percent of their account on each trade. The right number depends on your strategy, your win rate and how much drawdown you can tolerate, so treat 1 percent as a starting point and not a rule.
+
+**How many units are in a lot?**
+A standard lot is 100,000 units of the base currency, a mini lot is 10,000 units and a micro lot is 1,000 units. A position of 0.40 lots is 40,000 units.
+
+**What is the pip value for EUR/USD?**
+For one standard lot of EUR/USD the pip value is about 10 US dollars when your account is in dollars. Pairs where the dollar is not the quote currency have a pip value that changes with the exchange rate.
+
+**Does this calculator work for gold and indices?**
+It works if you enter the correct value per point or pip for the instrument from your broker. Contract sizes differ between brokers, so confirm the value in your platform before you rely on the result.
+
+---
+
+# Forex Risk to Reward Ratio Calculator
+
+URL: https://forexnews.app/risk-reward-calculator/
+
+Check whether a trade is worth taking before you place it. Enter your entry, stop loss and take profit prices to see the risk to reward ratio and the win rate you need just to break even.
+
+## What the risk to reward ratio tells you
+
+The risk to reward ratio compares how far your stop loss is from your entry with how far your take profit is. If you enter at 1.1000, place a stop at 1.0975 and a target at 1.1050, you risk 25 pips to gain 50 pips. That is a ratio of 1 to 2, often written as 1:2 or 2R.
+
+The ratio does not say whether a trade will win. It says how much you earn when you are right compared with how much you lose when you are wrong. That balance decides how often you need to win to stay profitable.
+
+## The break even win rate
+
+The calculator also shows the break even win rate, which is the share of trades you must win so that wins and losses cancel out before costs. The formula is:
+
+**Break even win rate = 1 / (1 + reward to risk)**
+
+- At 1:1 you need to win 50 percent of trades.
+- At 1:2 you need to win about 33 percent.
+- At 1:3 you need to win 25 percent.
+- At 1:0.5 you need to win about 67 percent.
+
+Spreads, commissions and slippage push the real number higher, so treat the result as a floor and not a target.
+
+## How to use the calculator
+
+1. Enter the price where you plan to enter the trade.
+2. Enter the price of your stop loss. It should sit at a level that proves your idea wrong.
+3. Enter the price of your take profit target.
+4. Read the ratio and the break even win rate. The tool detects a long or short trade from the order of your prices.
+
+If the stop and target are on the wrong sides of your entry, the calculator will tell you so instead of showing a misleading number.
+
+## A higher ratio is not always better
+
+It is tempting to push the target far away to make the ratio look attractive. A distant target is hit less often, so the real win rate falls. The useful question is whether the ratio matches how your setup behaves. Look back through your trade journal to see how often similar setups reached their targets, and set the ratio from that evidence.
+
+## Using the ratio around news
+
+Data releases such as NFP, CPI and central bank decisions can move price through a stop or past a target in seconds. If you trade around them, widen your stop to allow for the move and shrink your size to keep the money at risk the same. You can see upcoming releases in the [Forex News economic calendar](/economic-calendar/), and the [position size calculator](/position-size-calculator/) shows the lot size that fits your stop.
+
+## Keep reading
+
+Read [how to calculate forex position size](/blog/forex-position-size-formula/) for worked examples, and look up unfamiliar terms in the [forex glossary](/forex-glossary/). This tool is educational and is not financial advice. See the [risk disclaimer](/risk-disclaimer/).
+
+## Frequently asked questions
+
+**What is a good risk to reward ratio in forex?**
+Many traders look for at least 1:2, which only needs a win rate of about 33 percent to break even. The best ratio depends on how often your setup reaches its target, so check it against your own trade history.
+
+**How do I calculate risk to reward ratio?**
+Divide the distance from entry to take profit by the distance from entry to stop loss. A 50 pip target and a 25 pip stop give a reward to risk of 2, which is a 1:2 ratio.
+
+**What win rate do I need for a 1:2 ratio?**
+You need to win about 33 percent of trades to break even before costs. Spreads and commissions raise the number, so aim above it.
+
+**Should I use the same ratio on every trade?**
+Not necessarily. The target should come from the market structure of the trade, and the ratio is the result. Skip trades where the realistic target does not give a ratio that fits your plan.
+
+**Does the calculator work for short trades?**
+Yes. If your stop is above your entry and your target is below it, the tool treats the trade as a short and calculates the distances in the right direction.
+
+---
+
+# Forex Market Hours and Trading Sessions
+
+URL: https://forexnews.app/forex-market-hours/
+
+See which forex sessions are open right now. The live map below tracks Sydney, Tokyo, London and New York in UTC and marks the current time, so you can spot the overlaps where liquidity is highest.
+
+## Forex market hours in one table
+
+The forex market runs around the clock from Monday to Friday because trading follows the sun across financial centers. The times below are typical hours in UTC. They shift by an hour when countries change their clocks for daylight saving, so confirm exact times for the week you trade.
+
+| Session | Typical UTC hours | Main currencies |
+| --- | --- | --- |
+| Sydney | 22:00 to 07:00 | AUD, NZD |
+| Tokyo | 00:00 to 09:00 | JPY, AUD |
+| London | 08:00 to 17:00 | EUR, GBP, CHF |
+| New York | 13:00 to 22:00 | USD, CAD |
+
+## When does the forex market open and close each week?
+
+The week begins when Sydney opens on Sunday evening in New York time and ends when New York closes on Friday afternoon, usually around 5 pm New York time. The market is closed on the weekend, and prices can gap at the Sunday open if news arrived while it was shut.
+
+## Session overlaps and liquidity
+
+Liquidity is the amount of buying and selling available, and it is highest when two large sessions are open together.
+
+- **Tokyo and London:** a short overlap near 08:00 to 09:00 UTC when European traders arrive.
+- **London and New York:** the busiest window, around 13:00 to 17:00 UTC. Spreads are usually tight and moves are often the strongest of the day, especially for EUR/USD and GBP/USD.
+- **Sydney and Tokyo:** a long Asian overlap from 00:00 to 07:00 UTC, usually calmer except for AUD, NZD and JPY pairs.
+
+## The best time to trade each currency
+
+Trade a currency when its home market is open or when the pair has an overlap. EUR/USD and GBP/USD tend to be most active during the London and New York overlap. USD/JPY and AUD/JPY often move during the Tokyo session and again at the New York open. AUD/USD and NZD/USD can be active in the Sydney and Tokyo hours.
+
+## Sessions and the economic calendar
+
+Scheduled releases are tied to local business hours, so many land at the start of a session. US data such as NFP and CPI is usually released at 8:30 am New York time, which falls inside the London and New York overlap. Plan around the calendar in the [Forex News app](/economic-calendar/), and read [how to read a forex economic calendar](/blog/how-to-read-forex-economic-calendar/) for a weekly routine.
+
+## How to use the live map
+
+The bars show when each session is open in UTC and the marker shows the current time. When two bars share the marker, you are in an overlap. The Forex News app includes the same session map on your phone, with opens, closes and overlaps. Size your trades with the [position size calculator](/position-size-calculator/) before you trade a busy window.
+
+This page is for education only and is not financial advice. See the [risk disclaimer](/risk-disclaimer/).
+
+## Frequently asked questions
+
+**Is the forex market open 24 hours?**
+It is open 24 hours a day from the Sydney open on Sunday evening in New York time to the New York close on Friday afternoon. It is closed on weekends.
+
+**What is the best time to trade forex?**
+Many traders prefer the London and New York overlap, around 13:00 to 17:00 UTC, because liquidity is highest and spreads are usually tight. The best time also depends on the pair you trade.
+
+**What time does the London session open in UTC?**
+London typically opens at 08:00 UTC and closes at 17:00 UTC. In summer time it shifts by an hour in local clock terms, so check the current week.
+
+**Do forex session times change with daylight saving?**
+Yes. Sessions follow local business hours, so they move by an hour when a country changes its clocks. UTC times shift in the weeks between different regions changing their clocks.
+
+**Is the forex market open on holidays?**
+Forex stays open on most holidays but liquidity can be thin and spreads wider when a major center such as the United States or the United Kingdom is closed.
+
+---
+
+# About Forex News
+
+URL: https://forexnews.app/about/
+
+Forex News is an Android app for traders who plan around scheduled data. This page explains what the app is, what it does, who it is for and what it does not do.
+
+## What is Forex News?
+
+Forex News is a live forex economic calendar and news app for Android. It tracks market moving releases such as NFP, CPI, FOMC and central bank rate decisions and shows the actual, forecast and previous values with impact levels. It adds alerts, AI summaries, a trade journal, trading calculators, a market sessions map and a forex dictionary in one app.
+
+## Key facts
+
+- **Platform:** Android 8.0 and up, available on Google Play.
+- **Rating:** 4.6 stars from 301 reviews on Google Play.
+- **Downloads:** more than 5,000.
+- **Languages:** English, Spanish, French, German, Japanese and Arabic.
+- **Themes:** light, dark and a true dark mode for AMOLED screens.
+- **Pricing:** free to download with ads, and optional in-app purchases.
+- **Developer:** Amanblaze. Updates and news are on [X](https://x.com/BuildByAman/).
+- **Website:** forexnews.app.
+
+## What the app includes
+
+- A [live economic calendar](/economic-calendar/) for today, tomorrow and the week, in your local time zone, filtered by country and impact.
+- Automatic alarms for high and medium impact events, alarms for single events and countdown notifications.
+- Custom price alerts for pairs, gold, silver, oil and Bitcoin that trigger when a level is crossed.
+- Plain language AI summaries and trade verdicts that explain a release and its likely market impact.
+- A [market sessions map](/forex-market-hours/) for Sydney, Tokyo, London and New York.
+- Trading calculators, including a [position size calculator](/position-size-calculator/) and a [risk to reward calculator](/risk-reward-calculator/).
+- A trade journal that tracks entries, exits, size, stop loss, take profit, win rate and profit factor.
+- A [forex dictionary](/forex-glossary/) with clear definitions of trading terms.
+- A home screen widget that shows the next economic events.
+
+## Who is it for?
+
+Forex, gold and index traders who plan their week around NFP, CPI and central bank days, investors who follow the global economy, and students who want to learn how economic indicators move markets.
+
+## What Forex News is not
+
+Forex News does not execute trades, manage funds or give personal financial advice. Calendar data comes from third party sources and may contain delays or errors. AI summaries and trade verdicts are educational and can be wrong. Trading leveraged products carries a high risk of loss, so read the [risk disclaimer](/risk-disclaimer/) and the [terms of service](/terms/).
+
+## Learn more
+
+Read the [forex guides](/blog/) for how-to articles on the calendar, alerts, NFP, CPI and position sizing. For support, privacy questions or partnerships, use the [contact page](/contact/). Read how data is handled in the [privacy policy](/privacy/).
+
+## Frequently asked questions
+
+**What is the Forex News app?**
+Forex News is an Android app with a live forex economic calendar, release and price alerts, AI summaries, a trade journal, trading calculators and a market sessions map.
+
+**Is Forex News available on iPhone?**
+Forex News is currently available for Android on Google Play. It requires Android 8.0 or newer.
+
+**Who makes Forex News?**
+Forex News is developed by Amanblaze. You can follow updates from the builder on X at BuildByAman.
+
+**Does Forex News give trading signals or advice?**
+No. The app provides information and education only. AI summaries and trade verdicts are not financial advice, and you are responsible for your own trading decisions.
+
+**Is Forex News free?**
+It is free to download and use with ads, and has optional in-app purchases whose prices vary by region.
+
+---
+
+# Forex glossary
+
+URL: https://forexnews.app/forex-glossary/
+
+**Actual, forecast and previous**: Actual is the number just released, forecast is the consensus expectation before the release and previous is the last reading. The gap between actual and forecast is the surprise that moves price.
+
+**Base currency**: The base currency is the first currency in a pair. In EUR/USD the euro is the base, so a price of 1.1000 means one euro costs 1.10 US dollars.
+
+**Bid and ask**: The bid is the price at which you can sell a currency pair and the ask is the price at which you can buy it. The ask is always slightly higher than the bid.
+
+**Breakout**: A breakout is when price moves beyond a support or resistance level, often with a surge in momentum. News releases can trigger breakouts and false breakouts alike.
+
+**Carry trade**: A carry trade buys a currency with a high interest rate funded by a currency with a low rate, aiming to earn the difference. It can unwind quickly when risk appetite falls.
+
+**Central bank**: A central bank manages a currency and sets monetary policy for an economy. Examples are the Federal Reserve, the European Central Bank, the Bank of England and the Bank of Japan.
+
+**Consumer price index (CPI)**: CPI measures the average change in prices consumers pay for a basket of goods and services. It is the main inflation gauge and strongly influences central bank rate expectations.
+
+**Core CPI**: Core CPI is CPI excluding food and energy, which are volatile. It gives a steadier read on underlying inflation and is often the focus of market reaction.
+
+**Cross pair**: A cross pair does not include the US dollar, for example EUR/GBP or GBP/JPY. Cross pairs are driven by the economies and central banks of both currencies directly.
+
+**Currency pair**: A currency pair quotes the value of one currency against another, for example EUR/USD. The first currency is the base and the second is the quote, so the price shows how much quote currency one unit of base currency costs.
+
+**Day trading**: Day trading opens and closes positions within the same day so nothing is held overnight. Day traders often plan their session around the daily calendar.
+
+**Dollar index (DXY)**: The dollar index tracks the US dollar against a basket of six major currencies, led by the euro. It shows whether the dollar is broadly strengthening or weakening.
+
+**Dovish**: A dovish stance favors lower interest rates or looser policy to support growth. Dovish surprises tend to weigh on a currency.
+
+**Drawdown**: Drawdown is the drop in account equity from a peak to a later low, usually shown as a percentage. It measures how much a losing streak has cost you.
+
+**Economic calendar**: An economic calendar is a schedule of upcoming data releases and central bank events, with their time, country, impact level and previous, forecast and actual values.
+
+**Exotic pair**: An exotic pair combines a major currency with the currency of a smaller or emerging economy, such as USD/TRY or USD/ZAR. Exotic pairs usually have wider spreads and sharper moves.
+
+**Expectancy**: Expectancy is the average amount you expect to make per trade, combining win rate with average win and average loss. Positive expectancy is the goal of a trading plan.
+
+**FOMC**: The Federal Open Market Committee is the US Federal Reserve body that sets the federal funds rate. Its decisions, statements and press conferences are among the biggest events for the dollar.
+
+**Forward guidance**: Forward guidance is a central bank signaling the likely path of future policy. Markets often move more on guidance than on the rate decision itself.
+
+**Fundamental analysis**: Fundamental analysis studies economic data, interest rates and central bank policy to judge a currency value. An economic calendar is its main planning tool.
+
+**Gap**: A gap is a jump between one price and the next with no trading in between. In forex it most often appears at the weekly open after weekend news.
+
+**GDP**: Gross domestic product is the total value of goods and services an economy produces in a period. Faster than expected growth tends to support a currency, while weak growth can weigh on it.
+
+**Hawkish**: A hawkish stance favors higher interest rates or tighter policy to fight inflation. Hawkish surprises tend to support a currency.
+
+**Impact level**: The impact level rates how likely a scheduled event is to move markets, usually as low, medium or high. High impact events such as NFP and rate decisions often cause sharp moves.
+
+**Interest rate decision**: An interest rate decision is when a central bank announces whether it will raise, cut or hold its policy rate. Currencies react to the decision and to the guidance about future moves.
+
+**Interest rate differential**: The interest rate differential is the gap between the policy rates of two currencies in a pair. A widening gap in favor of one currency often supports it.
+
+**Leverage**: Leverage lets you control a larger position than your account balance by borrowing from your broker. It magnifies both profits and losses, so a small adverse move can cause a large loss.
+
+**Limit order**: A limit order buys or sells only at a specified price or better. It controls the entry price but may not be filled if price never reaches it.
+
+**Liquidity**: Liquidity describes how easily you can buy or sell without moving the price. Forex liquidity is highest when the London and New York sessions overlap.
+
+**Liquidity sweep**: A liquidity sweep is a brief move through an obvious high or low that triggers clustered stop orders before price reverses. It is often seen around news events.
+
+**Lot**: A lot is the standard trade size in forex. One standard lot is 100,000 units of the base currency, a mini lot is 10,000 units and a micro lot is 1,000 units.
+
+**Major pairs**: Major pairs are the most traded currency pairs and all include the US dollar, such as EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD and NZD/USD. They usually have the tightest spreads.
+
+**Margin**: Margin is the amount of your own money a broker holds as collateral to keep a leveraged position open. It is not a fee, and it is released when the position is closed.
+
+**Margin call**: A margin call is a warning that your account equity has fallen too close to the margin needed for your open trades. If it keeps falling, the broker can close positions automatically.
+
+**Market order**: A market order buys or sells immediately at the best available price. It guarantees execution but not the exact price.
+
+**Nonfarm payrolls (NFP)**: Nonfarm payrolls is the monthly US report on how many jobs were added outside the farm sector. Published by the Bureau of Labor Statistics, it is one of the most watched releases for the US dollar.
+
+**PCE**: The personal consumption expenditures price index is another US inflation measure. The Federal Reserve targets 2 percent inflation using PCE, so core PCE is closely watched.
+
+**Pip**: A pip is the standard unit used to measure a price move in a currency pair. For most pairs it is the fourth decimal place (0.0001), and for yen pairs it is the second decimal place (0.01).
+
+**Pipette**: A pipette is one tenth of a pip, the fifth decimal place on most pairs. Many brokers quote prices with a pipette so spreads can be shown more precisely.
+
+**PMI**: A purchasing managers index is a survey of business conditions. A reading above 50 signals expansion and below 50 signals contraction, and it is published ahead of many harder data releases.
+
+**Position size**: Position size is how many units or lots you trade. It is normally calculated from your account balance, the percentage you are willing to risk and the distance to your stop loss.
+
+**Profit factor**: Profit factor is gross profit divided by gross loss. A value above 1 means winning trades earned more than losing trades lost.
+
+**Quantitative easing**: Quantitative easing is when a central bank buys bonds to add money to the financial system and lower longer term rates. It can weaken the currency over time.
+
+**Quantitative tightening**: Quantitative tightening is the reverse of easing, when a central bank lets bonds roll off or sells them to reduce liquidity. It tends to support a currency.
+
+**Quote currency**: The quote currency is the second currency in a pair and the currency in which the price and your profit or loss on each pip are expressed. In EUR/USD it is the US dollar.
+
+**Revision**: A revision is an update to a figure that was published earlier, such as a changed prior month in the jobs report. Revisions can matter as much as the new headline number.
+
+**Risk on and risk off**: Risk on describes markets where investors favor higher yielding or growth assets such as AUD and NZD. Risk off describes a move into safe havens such as JPY, CHF and USD.
+
+**Risk to reward ratio**: The risk to reward ratio compares how much you risk with how much you aim to gain. A trade risking 25 pips to target 50 pips has a ratio of 1 to 2.
+
+**Safe haven**: A safe haven is an asset that investors favor when markets are stressed. The US dollar, Japanese yen, Swiss franc and gold are common safe havens.
+
+**Scalping**: Scalping is a style that aims for many small profits over very short holding times. Wide spreads and slippage around news can make it difficult.
+
+**Session overlap**: A session overlap is when two major sessions are open at the same time. The London and New York overlap usually has the highest liquidity.
+
+**Slippage**: Slippage is the difference between the price you expected and the price at which an order is filled. It is most common during fast markets such as major data releases.
+
+**Spread**: The spread is the difference between the bid price and the ask price. It is the main cost of opening a trade and usually widens around major news releases or when liquidity is thin.
+
+**Stop loss**: A stop loss is an order that closes a trade automatically at a set price to cap the loss. Placing it at a level that proves your trade idea wrong is the basis of risk management.
+
+**Stop order**: A stop order becomes a market order once price reaches a chosen level. Traders use it to enter on a breakout or to exit a losing trade.
+
+**Support and resistance**: Support is a price area where buying tends to stop a decline and resistance is a price area where selling tends to stop a rise. Traders use them to place entries and stops.
+
+**Swap or rollover**: A swap, also called rollover, is the interest charged or paid for holding a position past the daily cutoff. It depends on the interest rates of the two currencies.
+
+**Swing trading**: Swing trading holds positions for days to weeks to capture larger moves. Swing traders follow scheduled events that can change the broader trend.
+
+**Take profit**: A take profit is an order that closes a trade automatically once price reaches a target. It locks in a gain without needing to watch the screen.
+
+**Technical analysis**: Technical analysis studies price charts, patterns and indicators to find trade setups. Many traders combine it with fundamental analysis around news events.
+
+**Trade journal**: A trade journal is a record of every trade with entry, exit, size, stop, target and notes. Reviewing it shows which setups actually work.
+
+**Trading session**: A trading session is a period when a major financial center is open. The four main sessions are Sydney, Tokyo, London and New York.
+
+**Trailing stop**: A trailing stop is a stop loss that follows price by a set distance as the trade moves in your favor. It protects gains while letting winners run.
+
+**Volatility**: Volatility measures how much and how fast a price moves. Scheduled releases such as NFP, CPI and central bank decisions are common triggers for sudden volatility.
+
+**Whipsaw**: A whipsaw is a sharp move in one direction that quickly reverses. Whipsaws are common in the first minutes after a major release.
+
+**Win rate**: Win rate is the percentage of trades that finish in profit. It only tells part of the story, because the size of winners and losers matters as much.
+
+---
+
 # Privacy Policy
 
 URL: https://forexnews.app/privacy/

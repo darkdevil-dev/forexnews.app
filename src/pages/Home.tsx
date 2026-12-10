@@ -5,6 +5,7 @@ import { Sessions } from '@/components/Sessions'
 import { Reviews } from '@/components/Reviews'
 import { Stats } from '@/components/Stats'
 import { BlogTeaser } from '@/components/BlogTeaser'
+import { ToolsStrip } from '@/components/ToolsStrip'
 import { Faq } from '@/components/Faq'
 import { FAQS } from '@/content/faqs'
 import { Seo } from '@/lib/seo'
@@ -31,6 +32,7 @@ export function Home() {
         <Sessions />
         <Reviews />
         <Stats />
+        <ToolsStrip />
         <BlogTeaser />
       </div>
       <Faq />

@@ -1,0 +1,81 @@
+export interface GlossaryTerm {
+  term: string
+  /** Short answer used as the definition, 20 to 45 words. */
+  def: string
+}
+
+export const GLOSSARY: GlossaryTerm[] = [
+  { term: 'Pip', def: 'A pip is the standard unit used to measure a price move in a currency pair. For most pairs it is the fourth decimal place (0.0001), and for yen pairs it is the second decimal place (0.01).' },
+  { term: 'Pipette', def: 'A pipette is one tenth of a pip, the fifth decimal place on most pairs. Many brokers quote prices with a pipette so spreads can be shown more precisely.' },
+  { term: 'Lot', def: 'A lot is the standard trade size in forex. One standard lot is 100,000 units of the base currency, a mini lot is 10,000 units and a micro lot is 1,000 units.' },
+  { term: 'Spread', def: 'The spread is the difference between the bid price and the ask price. It is the main cost of opening a trade and usually widens around major news releases or when liquidity is thin.' },
+  { term: 'Bid and ask', def: 'The bid is the price at which you can sell a currency pair and the ask is the price at which you can buy it. The ask is always slightly higher than the bid.' },
+  { term: 'Currency pair', def: 'A currency pair quotes the value of one currency against another, for example EUR/USD. The first currency is the base and the second is the quote, so the price shows how much quote currency one unit of base currency costs.' },
+  { term: 'Base currency', def: 'The base currency is the first currency in a pair. In EUR/USD the euro is the base, so a price of 1.1000 means one euro costs 1.10 US dollars.' },
+  { term: 'Quote currency', def: 'The quote currency is the second currency in a pair and the currency in which the price and your profit or loss on each pip are expressed. In EUR/USD it is the US dollar.' },
+  { term: 'Major pairs', def: 'Major pairs are the most traded currency pairs and all include the US dollar, such as EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD and NZD/USD. They usually have the tightest spreads.' },
+  { term: 'Cross pair', def: 'A cross pair does not include the US dollar, for example EUR/GBP or GBP/JPY. Cross pairs are driven by the economies and central banks of both currencies directly.' },
+  { term: 'Exotic pair', def: 'An exotic pair combines a major currency with the currency of a smaller or emerging economy, such as USD/TRY or USD/ZAR. Exotic pairs usually have wider spreads and sharper moves.' },
+  { term: 'Leverage', def: 'Leverage lets you control a larger position than your account balance by borrowing from your broker. It magnifies both profits and losses, so a small adverse move can cause a large loss.' },
+  { term: 'Margin', def: 'Margin is the amount of your own money a broker holds as collateral to keep a leveraged position open. It is not a fee, and it is released when the position is closed.' },
+  { term: 'Margin call', def: 'A margin call is a warning that your account equity has fallen too close to the margin needed for your open trades. If it keeps falling, the broker can close positions automatically.' },
+  { term: 'Stop loss', def: 'A stop loss is an order that closes a trade automatically at a set price to cap the loss. Placing it at a level that proves your trade idea wrong is the basis of risk management.' },
+  { term: 'Take profit', def: 'A take profit is an order that closes a trade automatically once price reaches a target. It locks in a gain without needing to watch the screen.' },
+  { term: 'Risk to reward ratio', def: 'The risk to reward ratio compares how much you risk with how much you aim to gain. A trade risking 25 pips to target 50 pips has a ratio of 1 to 2.' },
+  { term: 'Position size', def: 'Position size is how many units or lots you trade. It is normally calculated from your account balance, the percentage you are willing to risk and the distance to your stop loss.' },
+  { term: 'Drawdown', def: 'Drawdown is the drop in account equity from a peak to a later low, usually shown as a percentage. It measures how much a losing streak has cost you.' },
+  { term: 'Slippage', def: 'Slippage is the difference between the price you expected and the price at which an order is filled. It is most common during fast markets such as major data releases.' },
+  { term: 'Liquidity', def: 'Liquidity describes how easily you can buy or sell without moving the price. Forex liquidity is highest when the London and New York sessions overlap.' },
+  { term: 'Volatility', def: 'Volatility measures how much and how fast a price moves. Scheduled releases such as NFP, CPI and central bank decisions are common triggers for sudden volatility.' },
+  { term: 'Economic calendar', def: 'An economic calendar is a schedule of upcoming data releases and central bank events, with their time, country, impact level and previous, forecast and actual values.' },
+  { term: 'Impact level', def: 'The impact level rates how likely a scheduled event is to move markets, usually as low, medium or high. High impact events such as NFP and rate decisions often cause sharp moves.' },
+  { term: 'Actual, forecast and previous', def: 'Actual is the number just released, forecast is the consensus expectation before the release and previous is the last reading. The gap between actual and forecast is the surprise that moves price.' },
+  { term: 'Revision', def: 'A revision is an update to a figure that was published earlier, such as a changed prior month in the jobs report. Revisions can matter as much as the new headline number.' },
+  { term: 'Nonfarm payrolls (NFP)', def: 'Nonfarm payrolls is the monthly US report on how many jobs were added outside the farm sector. Published by the Bureau of Labor Statistics, it is one of the most watched releases for the US dollar.' },
+  { term: 'Consumer price index (CPI)', def: 'CPI measures the average change in prices consumers pay for a basket of goods and services. It is the main inflation gauge and strongly influences central bank rate expectations.' },
+  { term: 'Core CPI', def: 'Core CPI is CPI excluding food and energy, which are volatile. It gives a steadier read on underlying inflation and is often the focus of market reaction.' },
+  { term: 'PCE', def: 'The personal consumption expenditures price index is another US inflation measure. The Federal Reserve targets 2 percent inflation using PCE, so core PCE is closely watched.' },
+  { term: 'GDP', def: 'Gross domestic product is the total value of goods and services an economy produces in a period. Faster than expected growth tends to support a currency, while weak growth can weigh on it.' },
+  { term: 'PMI', def: 'A purchasing managers index is a survey of business conditions. A reading above 50 signals expansion and below 50 signals contraction, and it is published ahead of many harder data releases.' },
+  { term: 'FOMC', def: 'The Federal Open Market Committee is the US Federal Reserve body that sets the federal funds rate. Its decisions, statements and press conferences are among the biggest events for the dollar.' },
+  { term: 'Interest rate decision', def: 'An interest rate decision is when a central bank announces whether it will raise, cut or hold its policy rate. Currencies react to the decision and to the guidance about future moves.' },
+  { term: 'Central bank', def: 'A central bank manages a currency and sets monetary policy for an economy. Examples are the Federal Reserve, the European Central Bank, the Bank of England and the Bank of Japan.' },
+  { term: 'Hawkish', def: 'A hawkish stance favors higher interest rates or tighter policy to fight inflation. Hawkish surprises tend to support a currency.' },
+  { term: 'Dovish', def: 'A dovish stance favors lower interest rates or looser policy to support growth. Dovish surprises tend to weigh on a currency.' },
+  { term: 'Forward guidance', def: 'Forward guidance is a central bank signaling the likely path of future policy. Markets often move more on guidance than on the rate decision itself.' },
+  { term: 'Quantitative easing', def: 'Quantitative easing is when a central bank buys bonds to add money to the financial system and lower longer term rates. It can weaken the currency over time.' },
+  { term: 'Quantitative tightening', def: 'Quantitative tightening is the reverse of easing, when a central bank lets bonds roll off or sells them to reduce liquidity. It tends to support a currency.' },
+  { term: 'Interest rate differential', def: 'The interest rate differential is the gap between the policy rates of two currencies in a pair. A widening gap in favor of one currency often supports it.' },
+  { term: 'Carry trade', def: 'A carry trade buys a currency with a high interest rate funded by a currency with a low rate, aiming to earn the difference. It can unwind quickly when risk appetite falls.' },
+  { term: 'Swap or rollover', def: 'A swap, also called rollover, is the interest charged or paid for holding a position past the daily cutoff. It depends on the interest rates of the two currencies.' },
+  { term: 'Safe haven', def: 'A safe haven is an asset that investors favor when markets are stressed. The US dollar, Japanese yen, Swiss franc and gold are common safe havens.' },
+  { term: 'Risk on and risk off', def: 'Risk on describes markets where investors favor higher yielding or growth assets such as AUD and NZD. Risk off describes a move into safe havens such as JPY, CHF and USD.' },
+  { term: 'Dollar index (DXY)', def: 'The dollar index tracks the US dollar against a basket of six major currencies, led by the euro. It shows whether the dollar is broadly strengthening or weakening.' },
+  { term: 'Market order', def: 'A market order buys or sells immediately at the best available price. It guarantees execution but not the exact price.' },
+  { term: 'Limit order', def: 'A limit order buys or sells only at a specified price or better. It controls the entry price but may not be filled if price never reaches it.' },
+  { term: 'Stop order', def: 'A stop order becomes a market order once price reaches a chosen level. Traders use it to enter on a breakout or to exit a losing trade.' },
+  { term: 'Trailing stop', def: 'A trailing stop is a stop loss that follows price by a set distance as the trade moves in your favor. It protects gains while letting winners run.' },
+  { term: 'Support and resistance', def: 'Support is a price area where buying tends to stop a decline and resistance is a price area where selling tends to stop a rise. Traders use them to place entries and stops.' },
+  { term: 'Breakout', def: 'A breakout is when price moves beyond a support or resistance level, often with a surge in momentum. News releases can trigger breakouts and false breakouts alike.' },
+  { term: 'Whipsaw', def: 'A whipsaw is a sharp move in one direction that quickly reverses. Whipsaws are common in the first minutes after a major release.' },
+  { term: 'Liquidity sweep', def: 'A liquidity sweep is a brief move through an obvious high or low that triggers clustered stop orders before price reverses. It is often seen around news events.' },
+  { term: 'Gap', def: 'A gap is a jump between one price and the next with no trading in between. In forex it most often appears at the weekly open after weekend news.' },
+  { term: 'Fundamental analysis', def: 'Fundamental analysis studies economic data, interest rates and central bank policy to judge a currency value. An economic calendar is its main planning tool.' },
+  { term: 'Technical analysis', def: 'Technical analysis studies price charts, patterns and indicators to find trade setups. Many traders combine it with fundamental analysis around news events.' },
+  { term: 'Scalping', def: 'Scalping is a style that aims for many small profits over very short holding times. Wide spreads and slippage around news can make it difficult.' },
+  { term: 'Day trading', def: 'Day trading opens and closes positions within the same day so nothing is held overnight. Day traders often plan their session around the daily calendar.' },
+  { term: 'Swing trading', def: 'Swing trading holds positions for days to weeks to capture larger moves. Swing traders follow scheduled events that can change the broader trend.' },
+  { term: 'Trading session', def: 'A trading session is a period when a major financial center is open. The four main sessions are Sydney, Tokyo, London and New York.' },
+  { term: 'Session overlap', def: 'A session overlap is when two major sessions are open at the same time. The London and New York overlap usually has the highest liquidity.' },
+  { term: 'Trade journal', def: 'A trade journal is a record of every trade with entry, exit, size, stop, target and notes. Reviewing it shows which setups actually work.' },
+  { term: 'Win rate', def: 'Win rate is the percentage of trades that finish in profit. It only tells part of the story, because the size of winners and losers matters as much.' },
+  { term: 'Profit factor', def: 'Profit factor is gross profit divided by gross loss. A value above 1 means winning trades earned more than losing trades lost.' },
+  { term: 'Expectancy', def: 'Expectancy is the average amount you expect to make per trade, combining win rate with average win and average loss. Positive expectancy is the goal of a trading plan.' },
+]
+
+export const termSlug = (term: string) =>
+  term
+    .toLowerCase()
+    .replace(/\(([^)]*)\)/g, '$1')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
