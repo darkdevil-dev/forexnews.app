@@ -1,12 +1,13 @@
-import { BADGES, type Badge } from '@/content/badges'
+import { ALL_BADGES, type FullBadge } from '@/content/badge-list'
 
-function BadgeItem({ badge }: { badge: Badge }) {
+function BadgeItem({ badge }: { badge: FullBadge }) {
   return (
     <a
       href={badge.href}
       target="_blank"
-      rel="noopener noreferrer"
+      rel={badge.rel ?? 'noopener noreferrer'}
       aria-label={badge.label}
+      {...badge.attrs}
       className="flex min-h-[46px] shrink-0 items-center justify-center rounded-[7px] bg-white px-3 py-1.5 text-[13px] font-semibold text-[#27203b] shadow-sm transition-transform hover:-translate-y-0.5"
     >
       {badge.img ? (
@@ -36,7 +37,7 @@ export function BadgeMarquee() {
         <div className="badge-track flex w-max gap-4 py-1">
           {[0, 1].map((copy) => (
             <div key={copy} className="flex shrink-0 gap-4" aria-hidden={copy === 1 ? true : undefined}>
-              {BADGES.map((b) => (
+              {ALL_BADGES.map((b) => (
                 <BadgeItem key={`${copy}-${b.href}`} badge={b} />
               ))}
             </div>

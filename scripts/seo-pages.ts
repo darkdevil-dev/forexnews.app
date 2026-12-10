@@ -5,6 +5,7 @@
  * Usage: bun run scripts/seo-pages.ts   (runs automatically after `bun run build`)
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { badgesBlockHtml } from '../src/content/badge-list'
 import { join } from 'node:path'
 import { POSTS } from '../src/content/blog'
 import { LEGAL_DOCS } from '../src/content/legal'
@@ -173,7 +174,7 @@ function render(template: string, page: Page): string {
   out = swap(out, /<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(page.description)}" />`)
   out = swap(out, /<meta name="twitter:title"[^>]*>/, `<meta name="twitter:title" content="${esc(page.title)}" />`)
   out = swap(out, /<meta name="twitter:description"[^>]*>/, `<meta name="twitter:description" content="${esc(page.description)}" />`)
-  out = out.replace('<!--prerender-->', `<div class="prerender">${page.html}</div>`)
+  out = out.replace('<!--prerender-->', `<div class="prerender">${page.html}${badgesBlockHtml()}</div>`)
   return out
 }
 

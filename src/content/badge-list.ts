@@ -1,0 +1,63 @@
+import { BADGES, type Badge } from './badges'
+
+/** A directory badge, with the exact link attributes the directory asked for. */
+export interface FullBadge extends Badge {
+  /** Value for the rel attribute. Defaults to "noopener noreferrer". */
+  rel?: string
+  /** Natural image size the directory published, used for the raw HTML badge block. */
+  width?: number
+  height?: number
+  /** Extra attributes the directory checks for, such as data-* markers. */
+  attrs?: Record<string, string>
+}
+
+/**
+ * Badges added by hand after the live-site sync (src/content/badges.ts is overwritten by `bun run badges:sync`,
+ * so these live in their own file).
+ */
+export const EXTRA_BADGES: FullBadge[] = [
+  { href: 'https://nicklaunches.com/', label: 'Featured on Nick Launches', img: 'https://nicklaunches.com/badges/featured-dark.png', rel: 'noopener', width: 244, height: 56 },
+  { href: 'https://uno.directory', label: 'Listed on uno directory' },
+  { href: 'https://www.showmysites.com', label: 'ShowMySites Badge', img: 'https://www.showmysites.com/static/backlink/name_logo.webp', rel: 'noopener', width: 200, height: 40 },
+  { href: 'https://www.aitoolzdir.com', label: 'AI Toolz Dir' },
+  { href: 'https://smollaunch.com', label: 'Featured on Smol Launch', img: 'https://smollaunch.com/badges/featured-dark.svg', rel: 'noopener', width: 250, height: 60 },
+  { href: 'https://tools.cafe', label: 'Listed on tools.cafe', img: 'https://tools.cafe/b/dark.svg', rel: 'noopener noreferrer', width: 220, height: 54 },
+  { href: 'https://aitoolcenter.com/', label: 'AI Tool Center' },
+  {
+    href: 'https://launchpadly.co/startup/forexnewsapp?ref=badge',
+    label: 'Launchpadly Startup Directory',
+    img: 'https://launchpadly.co/embed/badges/startup/forexnewsapp.svg?variant=listed-on',
+    rel: 'noopener noreferrer',
+    width: 260,
+    height: 48,
+    attrs: { 'data-launchpadly-badge': 'forexnewsapp', 'data-launchpadly-badge-variant': 'listed-on' },
+  },
+  {
+    href: 'https://frogdr.com/forexnews.app?utm_source=forexnews.app',
+    label: 'Monitor your Domain Rating with FrogDR',
+    img: 'https://frogdr.com/forexnews.app/badge-white.svg',
+    width: 250,
+    height: 54,
+  },
+  { href: 'https://www.seewhatnewai.com/', label: 'Listed on SeeWhatNewAI', rel: 'nofollow noopener' },
+]
+
+/** Every badge shown in the footer, synced ones first, then the hand-added ones. */
+export const ALL_BADGES: FullBadge[] = [...(BADGES as FullBadge[]), ...EXTRA_BADGES]
+
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
+
+/** Plain HTML for one badge, so directory checkers that do not run JavaScript still find the link. */
+export function badgeToHtml(b: FullBadge): string {
+  const extra = Object.entries(b.attrs ?? {})
+    .map(([k, v]) => ` ${k}="${esc(v)}"`)
+    .join('')
+  const size = b.width && b.height ? ` width="${b.width}" height="${b.height}"` : ''
+  const inner = b.img ? `<img src="${esc(b.img)}" alt="${esc(b.label)}"${size} />` : esc(b.label)
+  return `<a href="${esc(b.href)}" target="_blank" rel="${esc(b.rel ?? 'noopener noreferrer')}"${extra}>${inner}</a>`
+}
+
+/** The full static badge block for the raw HTML of every page. */
+export function badgesBlockHtml(): string {
+  return `<footer class="static-badges"><p>Featured in</p><div>${ALL_BADGES.map(badgeToHtml).join('')}</div></footer>`
+}
