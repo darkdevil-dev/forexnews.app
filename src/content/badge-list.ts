@@ -38,6 +38,14 @@ export const EXTRA_BADGES: FullBadge[] = [
     height: 55,
     imgStyle: 'height:55px;width:auto;',
   },
+  {
+    href: 'https://launchigniter.com/product/forexnews-app?ref=badge-forexnews-app',
+    label: 'Featured on LaunchIgniter',
+    img: 'https://launchigniter.com/api/badge/forexnews-app?theme=light',
+    rel: 'noopener noreferrer',
+    width: 212,
+    height: 55,
+  },
   { href: 'https://tooldirs.com', label: 'Featured on ToolDirs', img: 'https://tooldirs.com/badge/badge_dark.svg', rel: 'noopener noreferrer', width: 200, height: 54 },
   {
     href: 'https://launchpadly.co/startup/forexnewsapp?ref=badge',
