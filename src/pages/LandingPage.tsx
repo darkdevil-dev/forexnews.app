@@ -3,6 +3,7 @@ import { ChevronDown } from 'lucide-react'
 import { Markdown } from '@/components/Markdown'
 import { PositionSizeTool } from '@/components/tools/PositionSizeTool'
 import { RiskRewardTool } from '@/components/tools/RiskRewardTool'
+import { PipValueTool } from '@/components/tools/PipValueTool'
 import { Sessions } from '@/components/Sessions'
 import { getLanding } from '@/content/landing'
 import { Seo, breadcrumbs } from '@/lib/seo'
@@ -16,7 +17,9 @@ export function LandingPage({ slug }: { slug: string }) {
   const url = `${SITE.url}${path}`
 
   const main =
-    page.slug === 'about'
+    page.slug === 'download-forex-news-app'
+      ? { '@type': 'MobileApplication', name: 'Forex News: Economic Calendar', description: page.description, url: url, applicationCategory: 'FinanceApplication', operatingSystem: 'Android 8.0+', downloadUrl: 'https://play.google.com/store/apps/details?id=com.forexnews.app', installUrl: 'https://play.google.com/store/apps/details?id=com.forexnews.app', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, isPartOf: { '@id': `${SITE.url}/#website` } }
+      : page.slug === 'about'
       ? { '@type': 'AboutPage', name: page.title, description: page.description, url, isPartOf: { '@id': `${SITE.url}/#website` } }
       : page.tool
         ? { '@type': 'WebApplication', name: page.title, description: page.description, url, applicationCategory: 'FinanceApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, isPartOf: { '@id': `${SITE.url}/#website` } }
@@ -45,6 +48,7 @@ export function LandingPage({ slug }: { slug: string }) {
 
         {page.tool === 'position-size' && <PositionSizeTool />}
         {page.tool === 'risk-reward' && <RiskRewardTool />}
+        {page.tool === 'pip-value' && <PipValueTool />}
       </div>
 
       {page.tool === 'sessions' && (

@@ -55,6 +55,7 @@ export function Footer() {
             <p className={headCls}>Company</p>
             <ul className="space-y-2.5">
               <li><Link className={linkCls} to="/about/">About</Link></li>
+              <li><Link className={linkCls} to="/download-forex-news-app/">Download the app</Link></li>
               <li><Link className={linkCls} to="/blog/">Blog</Link></li>
               <li><Link className={linkCls} to="/contact/">Contact</Link></li>
               <li><Link className={linkCls} to="/#faq">FAQ</Link></li>
@@ -67,6 +68,7 @@ export function Footer() {
               <li><Link className={linkCls} to="/economic-calendar/">Economic calendar</Link></li>
               <li><Link className={linkCls} to="/position-size-calculator/">Position size calculator</Link></li>
               <li><Link className={linkCls} to="/risk-reward-calculator/">Risk to reward calculator</Link></li>
+              <li><Link className={linkCls} to="/pip-value-calculator/">Pip value calculator</Link></li>
               <li><Link className={linkCls} to="/forex-market-hours/">Forex market hours</Link></li>
               <li><Link className={linkCls} to="/forex-glossary/">Forex glossary</Link></li>
               <li>

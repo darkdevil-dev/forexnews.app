@@ -7,10 +7,10 @@ export interface Badge {
 export const BADGES: Badge[] = [
   { href: "https://twelve.tools", label: "Featured on Twelve Tools", img: "https://twelve.tools/badge0-white.svg" },
   { href: "https://dang.ai", label: "Verified on DANG!", img: "https://assets.dang.ai/badges/dang-verified-dark.png" },
-  { href: "https://toolpilot.ai", label: "Featured on ToolPilot", img: "https://www.toolpilot.ai/cdn/shop/files/f-b_690x151_crop_center.png" },
+  { href: "https://www.toolpilot.ai/", label: "Featured on ToolPilot", img: "https://www.toolpilot.ai/cdn/shop/files/f-b_690x151_crop_center.png" },
   { href: "https://neeed.directory/products/forexnews-app?utm_source=forexnews-app", label: "Featured on neeed.directory", img: "https://neeed.directory/badges/neeed-badge-light.svg" },
   { href: "https://yo.directory", label: "Featured on Yo.directory", img: "https://assets.yo.directory/badges/yo-directory-featured-dark.svg" },
-  { href: "https://startupfa.st", label: "Powered by Startup Fast", img: "https://startupfa.st/images/badges/powered-by-light.svg" },
+  { href: "https://www.startupfa.st/", label: "Powered by Startup Fast", img: "https://www.startupfa.st/images/badges/powered-by-light.svg" },
   { href: "https://www.scrolllaunch.com/products/forexnews-app?ref=badge", label: "Featured on ScrollLaunch", img: "https://www.scrolllaunch.com/api/badge/forexnews-app" },
   { href: "https://auraplusplus.com/projects/forexnews-app", label: "Featured on Aura++", img: "https://auraplusplus.com/images/badges/featured-on-light.svg" },
   { href: "https://startupfa.me/s/forex-news?utm_source=forexnews.app", label: "ForexNews.app - Featured on Startup Fame", img: "https://startupfa.me/badge?t=classic&theme=default" },

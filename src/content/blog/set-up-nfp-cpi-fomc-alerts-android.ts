@@ -173,7 +173,7 @@ Forex News is a free Android app with a live [economic calendar](/#features), re
 
 These are the official or primary pages behind the numbers in this guide. Check them for the latest dates and methodology.
 
-- [Android notification permission guide](https://developer.android.com/develop/ui/views/notifications/notification-permission): how notification permission works on Android 13 and later.
+- [Android notification permission guide](https://developer.android.com/develop/ui/compose/notifications/notification-permission): how notification permission works on Android 13 and later.
 - [Don't kill my app](https://dontkillmyapp.com): how phone makers limit background apps and how to fix it.
 - [Federal Reserve FOMC meeting calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm): confirm decision dates before you set alerts.
 - [US Bureau of Labor Statistics release schedule](https://www.bls.gov/schedule/news_release/): jobs and CPI release dates.

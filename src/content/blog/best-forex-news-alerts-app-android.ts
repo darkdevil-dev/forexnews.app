@@ -150,7 +150,7 @@ Comfort matters too. Forex News offers clean light themes and a true dark mode t
 Follow these steps to get value from the app on day one.
 
 1. **Install the app.** [Download Forex News from Google Play](https://play.google.com/store/apps/details?id=com.forexnews.app). It needs Android 8.0 or later.
-2. **Allow notifications.** On Android 13 and later you must allow notifications. If alerts arrive late, check the [Android notification permission guide](https://developer.android.com/develop/ui/views/notifications/notification-permission) and your phone's battery settings.
+2. **Allow notifications.** On Android 13 and later you must allow notifications. If alerts arrive late, check the [Android notification permission guide](https://developer.android.com/develop/ui/compose/notifications/notification-permission) and your phone's battery settings.
 3. **Pick your countries and impact.** Choose the currencies you trade and show high or medium impact events.
 4. **Turn on release alerts.** Enable automatic alerts, then add single event alarms for the biggest releases of the week.
 5. **Add price alerts.** Set crosses above and crosses below alerts at the levels in your trade plan.
@@ -182,7 +182,7 @@ If you want one place for the calendar, release alerts, price alerts, AI summari
 - [Google Play listing for Forex News](https://play.google.com/store/apps/details?id=com.forexnews.app): install and read the latest reviews.
 - [US Bureau of Labor Statistics release schedule](https://www.bls.gov/schedule/news_release/): official jobs and inflation dates.
 - [Federal Reserve FOMC calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm): official rate decision dates.
-- [Android notification permission guide](https://developer.android.com/develop/ui/views/notifications/notification-permission): how notification permission works.
+- [Android notification permission guide](https://developer.android.com/develop/ui/compose/notifications/notification-permission): how notification permission works.
 - [Don't kill my app](https://dontkillmyapp.com): why some phones delay background notifications.
 `,
 }

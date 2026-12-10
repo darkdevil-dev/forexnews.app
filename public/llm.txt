@@ -13,15 +13,21 @@ Forex News (https://forexnews.app/) is an Android app for currency traders who f
 
 ## Tools and reference
 
+- [Download the Forex News App for Android](https://forexnews.app/download-forex-news-app/): Download the Forex News app for Android. Live economic calendar, NFP, CPI and FOMC alerts, price alerts, calculators and a trade journal. Free on Google Play.
 - [Forex Economic Calendar for Android](https://forexnews.app/economic-calendar/): A forex economic calendar for Android with actual, forecast and previous values, impact levels, central bank decisions and alerts before NFP, CPI and FOMC.
 - [Forex Position Size Calculator](https://forexnews.app/position-size-calculator/): Free forex position size calculator. Enter your balance, risk percent and stop loss in pips to get the exact lot size, risk amount and units for any trade.
 - [Forex Risk to Reward Ratio Calculator](https://forexnews.app/risk-reward-calculator/): Free risk to reward calculator for forex. Enter entry, stop loss and take profit prices to see your ratio and the win rate you need to break even.
+- [Forex Pip Value Calculator](https://forexnews.app/pip-value-calculator/): Free forex pip value calculator. Find what one pip is worth for any lot size and account currency, with worked examples for EUR/USD, USD/JPY and cross pairs.
 - [Forex Market Hours and Trading Sessions](https://forexnews.app/forex-market-hours/): Live forex market hours map for the Sydney, Tokyo, London and New York sessions, with overlaps, typical UTC times and the best time to trade each pair.
 - [About Forex News](https://forexnews.app/about/): Forex News is an Android app with a live forex economic calendar, release and price alerts, AI summaries, a trade journal and calculators. Facts and FAQs.
 - [Forex glossary](https://forexnews.app/forex-glossary/): Definitions of 66 forex trading terms.
 
 ## Guides
 
+- [What Is Forex Trading? A Beginner Guide for 2027](https://forexnews.app/blog/what-is-forex-trading-beginners-guide/): What is forex trading and how does it work? Learn currency pairs, pips, lots, leverage, sessions and the news that moves prices, with risk rules for beginners.
+- [Forex News Today: How to Follow Market-Moving News Live](https://forexnews.app/blog/forex-news-today-how-to-follow/): Follow forex news today without the noise. See which releases move currencies, how to filter by impact and country, and how to set alerts before each release.
+- [FOMC Meeting Explained: What It Is and How It Moves Forex](https://forexnews.app/blog/fomc-meeting-explained-forex/): What is the FOMC meeting? Learn who sits on the committee, how often it meets, and how the statement, dot plot and press conference move the dollar.
+- [How to Set Gold (XAU/USD) Price Alerts on Android](https://forexnews.app/blog/gold-price-alert-xauusd-android/): Set gold price alerts on Android with Crosses Above and Crosses Below triggers. Pick smart XAU/USD levels, know what moves gold and avoid common alert mistakes.
 - [Best Forex Calendar & News Alert Apps for Android in 2027](https://forexnews.app/blog/best-forex-news-alerts-app-android/): Looking for the best forex calendar and news alert app for Android in 2027? See how Forex News covers alerts, AI summaries, calculators and a trade journal.
 - [Best Forex Economic Calendar Apps in 2027: An Honest Comparison](https://forexnews.app/blog/best-forex-economic-calendar-apps-2027/): Compare the best forex economic calendar apps for 2027: Forex Factory, Investing.com, FXStreet, TradingView, Myfxbook, MT5 and Forex News, plus how to choose.
 - [Best Forex News Apps and Sources in 2027](https://forexnews.app/blog/best-forex-news-apps-2027/): Find the best forex news apps and sources for 2027. Compare feeds, calendars and primary sources, and build a simple news stack that keeps you informed.
@@ -43,4 +49,4 @@ Forex News (https://forexnews.app/) is an Android app for currency traders who f
 
 - [Full text of guides and legal pages](https://forexnews.app/llms-full.txt): All guides and legal pages in one plain text file.
 - [Sitemap](https://forexnews.app/sitemap.xml): XML sitemap of every public page.
-- [Builder on X](https://x.com/BuildByAman/): Updates from the developer.
+- [Builder on X](https://x.com/BuildByAman): Updates from the developer.

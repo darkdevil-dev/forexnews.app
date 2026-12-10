@@ -109,7 +109,9 @@ const pages: Page[] = [
     description: p.description,
     priority: '0.8',
     ld: [
-      p.slug === 'about'
+      p.slug === 'download-forex-news-app'
+        ? { '@type': 'MobileApplication', name: 'Forex News: Economic Calendar', description: p.description, url: `${SITE.url}/${p.slug}/`, applicationCategory: 'FinanceApplication', operatingSystem: 'Android 8.0+', downloadUrl: 'https://play.google.com/store/apps/details?id=com.forexnews.app', installUrl: 'https://play.google.com/store/apps/details?id=com.forexnews.app', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, isPartOf: { '@id': `${SITE.url}/#website` } }
+        : p.slug === 'about'
         ? { '@type': 'AboutPage', name: p.title, description: p.description, url: `${SITE.url}/${p.slug}/`, isPartOf: { '@id': `${SITE.url}/#website` } }
         : p.tool
           ? { '@type': 'WebApplication', name: p.title, description: p.description, url: `${SITE.url}/${p.slug}/`, applicationCategory: 'FinanceApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, isPartOf: { '@id': `${SITE.url}/#website` } }
@@ -164,7 +166,7 @@ const pages: Page[] = [
       crumbs([{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog/' }, { name: p.title, path: `/blog/${p.slug}/` }]),
     ],
     priority: '0.7',
-    html: `<article><h1>${esc(p.title)}</h1><p>${esc(p.description)}</p><p><strong>The short answer:</strong> ${esc(p.shortAnswer)}</p>${markdownToHtml(p.body)}<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</article>${nav}`,
+    html: `<article><h1>${esc(p.title)}</h1><p>${esc(p.description)}</p><p>By Forex News team. Published <time datetime="${p.date}">${p.date}</time>.</p><p><strong>The short answer:</strong> ${esc(p.shortAnswer)}</p>${markdownToHtml(p.body)}<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</article>${nav}`,
   })),
   ...LEGAL_DOCS.map<Page>((d) => ({
     path: `/${d.slug}/`,
@@ -268,7 +270,8 @@ function render(template: string, page: Page): string {
   out = swap(out, /<meta\s+name="twitter:description"[^>]*>/, `<meta name="twitter:description" content="${esc(page.description)}" />`)
   out = swap(out, /<meta\s+property="og:image:alt"[^>]*>/, `<meta property="og:image:alt" content="${esc(page.title)}" />`)
   const ld = (page.ld ?? []).map((o) => `<script type="application/ld+json" data-seo-ld="true">${JSON.stringify({ '@context': 'https://schema.org', ...o })}</script>`).join('\n')
-  if (ld) out = out.replace('</head>', `${ld}\n  </head>`)
+  const dates = page.type === 'article' && page.lastmod ? `<meta property="article:published_time" content="${page.lastmod}" />\n    <meta property="article:modified_time" content="${page.lastmod}" />\n    ` : ''
+  if (ld || dates) out = out.replace('</head>', `${dates}${ld}\n  </head>`)
   out = out.replace('<!--prerender-->', `<div class="prerender">${page.html}${badgesBlockHtml()}</div>`)
   return out
 }

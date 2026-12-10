@@ -16,6 +16,11 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://forexnews.app/download-forex-news-app/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://forexnews.app/economic-calendar/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
@@ -27,6 +32,11 @@
   </url>
   <url>
     <loc>https://forexnews.app/risk-reward-calculator/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://forexnews.app/pip-value-calculator/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
   </url>
@@ -44,6 +54,26 @@
     <loc>https://forexnews.app/forex-glossary/</loc>
     <lastmod>2026-12-10</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://forexnews.app/blog/what-is-forex-trading-beginners-guide/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://forexnews.app/blog/forex-news-today-how-to-follow/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://forexnews.app/blog/fomc-meeting-explained-forex/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://forexnews.app/blog/gold-price-alert-xauusd-android/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://forexnews.app/blog/best-forex-news-alerts-app-android/</loc>

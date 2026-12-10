@@ -188,6 +188,6 @@ Forex News is a free Android app with a live [economic calendar](/#features), re
 
 These are the official or primary pages behind the numbers in this guide. Check them for the latest dates and methodology.
 
-- [BIS Triennial Central Bank Survey of FX turnover](https://www.bis.org/statistics/rpfx22.htm): how large and liquid the forex market is.
+- [BIS Triennial Central Bank Survey of FX turnover](https://www.bis.org/publications/triennial-central-bank-survey-foreign-exchange-and-over-the-counter-otc-derivatives-markets-2025): how large and liquid the forex market is.
 `,
 }

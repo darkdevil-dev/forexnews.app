@@ -11,7 +11,7 @@ export interface LandingPage {
   eyebrow: string
   intro: string
   /** Interactive widget shown under the intro. */
-  tool?: 'position-size' | 'risk-reward' | 'sessions'
+  tool?: 'position-size' | 'risk-reward' | 'sessions' | 'pip-value'
   keywords: string[]
   /** Markdown body. */
   body: string
