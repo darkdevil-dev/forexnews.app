@@ -22,6 +22,7 @@ export const EXTRA_BADGES: FullBadge[] = [
   { href: 'https://www.aitoolzdir.com', label: 'AI Toolz Dir' },
   { href: 'https://smollaunch.com', label: 'Featured on Smol Launch', img: 'https://smollaunch.com/badges/featured-dark.svg', rel: 'noopener', width: 250, height: 60 },
   { href: 'https://tools.cafe/p/forexnews-app', label: 'Listed on tools.cafe', img: 'https://tools.cafe/b/light.svg', rel: 'noopener', width: 180, height: 54 },
+  { href: 'https://firstlook.tools', label: 'Featured on First Look', img: 'https://firstlook.tools/badge/badge_dark.svg', rel: 'noopener noreferrer', width: 200, height: 54 },
   { href: 'https://aitoolcenter.com/', label: 'AI Tool Center' },
   {
     href: 'https://launchpadly.co/startup/forexnewsapp?ref=badge',
