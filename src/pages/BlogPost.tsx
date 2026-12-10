@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom'
 import { ArrowRight, ChevronDown, Zap } from 'lucide-react'
 import { Markdown, slugify } from '@/components/Markdown'
+import { pageTitle } from '@/content/seo-titles'
 import { Seo, breadcrumbs } from '@/lib/seo'
 import { SITE } from '@/lib/site'
 import { getPost, POSTS, readMinutes } from '@/content/blog'
@@ -20,7 +21,7 @@ export function BlogPost() {
   return (
     <article className="px-6 pb-20 pt-6 sm:px-10">
       <Seo
-        title={post.title.length + 13 <= 60 ? `${post.title} | Forex News` : post.title}
+        title={pageTitle(post.title, post.seoTitle)}
         description={post.description}
         path={path}
         type="article"

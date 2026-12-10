@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Markdown } from '@/components/Markdown'
+import { LEGAL_SEO_TITLES } from '@/content/seo-titles'
 import { Seo, breadcrumbs } from '@/lib/seo'
 import { getLegal, LEGAL_DOCS } from '@/content/legal'
 import { NotFound } from '@/pages/NotFound'
@@ -13,7 +14,7 @@ export function LegalPage({ slug }: { slug: string }) {
   return (
     <article className="px-6 pb-20 pt-6 sm:px-10">
       <Seo
-        title={`${doc.title} | Forex News`}
+        title={LEGAL_SEO_TITLES[doc.slug] ?? `${doc.title} | Forex News`}
         description={doc.description}
         path={path}
         jsonLd={[

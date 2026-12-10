@@ -3,6 +3,7 @@ import type { BlogPost } from './types'
 export const post: BlogPost = {
   slug: 'best-forex-economic-calendar-apps-2027',
   title: 'Best Forex Economic Calendar Apps in 2027: An Honest Comparison',
+  seoTitle: 'Best Forex Economic Calendar Apps in 2027 Compared',
   description:
     'Compare the best forex economic calendar apps for 2027: Forex Factory, Investing.com, FXStreet, TradingView, Myfxbook, MT5 and Forex News, plus how to choose.',
   kind: 'Comparison',

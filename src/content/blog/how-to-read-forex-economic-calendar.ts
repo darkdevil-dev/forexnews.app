@@ -3,6 +3,7 @@ import type { BlogPost } from './types'
 export const post: BlogPost = {
   slug: 'how-to-read-forex-economic-calendar',
   title: 'How to Read a Forex Economic Calendar (and Plan Your Week Around It)',
+  seoTitle: 'How to Read a Forex Economic Calendar (Plan Your Week)',
   description:
     'Learn what every column on a forex economic calendar means, how to judge impact levels and surprises, and how to build a weekly news plan in ten minutes.',
   kind: 'How-to',

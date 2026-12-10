@@ -23,7 +23,7 @@ export const BADGES: Badge[] = [
   { href: "https://acidtools.com/ai/forexnews", label: "Acid Tools", img: "https://acidtools.com/assets/images/badge.png" },
   { href: "https://www.betterlaunch.co/product/forexnews", label: "Better Launch", img: "https://www.betterlaunch.co/badge-find-dark.svg" },
   { href: "https://newtool.site/item/forexnewsapp?utm_source=forexnews.app", label: "Featured on NewTool.site", img: "https://newtool.site/badges/newtool-light.svg" },
-  { href: "https://ufind.best/products/forexnewsapp", label: "Featured on ufind.best", img: "https://ufind.best/badges/ufind-best-badge-light.svg" },
+  { href: "https://ufind.best", label: "Featured on ufind.best", img: "https://ufind.best/badges/ufind-best-badge-light.svg" },
   { href: "https://launchit.fast", label: "Launching soon on LaunchIt", img: "https://launchit.fast/img/launching.svg" },
   { href: "https://dododirectory.com", label: "Featured on DodoDirectory", img: "https://dododirectory.com/badge-light.png" },
   { href: "https://saasbison.com", label: "Featured on SaaSBison", img: "https://saasbison.com/badge.png" },

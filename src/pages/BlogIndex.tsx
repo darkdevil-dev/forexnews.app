@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
+import { BLOG_INDEX_TITLE } from '@/content/seo-titles'
 import { Seo, breadcrumbs } from '@/lib/seo'
 import { POSTS, readMinutes } from '@/content/blog'
 
@@ -14,7 +15,7 @@ export function BlogIndex() {
   return (
     <section className="px-6 pb-20 pt-6 sm:px-10">
       <Seo
-        title="Forex Guides: Economic Calendar, NFP, CPI and Risk | Forex News Blog"
+        title={BLOG_INDEX_TITLE}
         description="Practical forex guides on reading the economic calendar, setting NFP and CPI alerts, understanding nonfarm payrolls and CPI, and calculating position size."
         path="/blog/"
         keywords={['forex guides', 'economic calendar guide', 'NFP explained', 'CPI forex', 'forex position size formula']}

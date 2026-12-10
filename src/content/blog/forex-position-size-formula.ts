@@ -3,6 +3,7 @@ import type { BlogPost } from './types'
 export const post: BlogPost = {
   slug: 'forex-position-size-formula',
   title: 'How to Calculate Forex Position Size (Formula and Worked Examples)',
+  seoTitle: 'How to Calculate Forex Position Size (Formula + Examples)',
   description:
     'Use the forex position size formula step by step: risk amount, stop loss in pips, pip value and lot size, with EUR/USD and USD/JPY worked examples.',
   kind: 'How-to',

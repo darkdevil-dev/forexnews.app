@@ -8,6 +8,8 @@ export interface Faq {
 export interface BlogPost {
   slug: string
   title: string
+  /** Optional shorter browser title (60 characters or fewer). */
+  seoTitle?: string
   /** Meta description, 140 to 160 characters. */
   description: string
   kind: PostKind

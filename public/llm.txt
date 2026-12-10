@@ -24,7 +24,7 @@ Forex News (https://forexnews.app/) is an Android app for currency traders who f
 
 ## Legal
 
-- [Privacy Policy](https://forexnews.app/privacy/): How Forex News handles data: privacy practices and third-party advertising SDK disclosures (Google AdMob, Unity Ads, Unity LevelPlay, Meta Audience Network) for the Forex News Android app and website.
+- [Privacy Policy](https://forexnews.app/privacy/): How the Forex News Android app and website handle data, including advertising partners such as Google AdMob, Unity Ads and Meta Audience Network.
 - [Terms of Service](https://forexnews.app/terms/): Terms of Service for the Forex News Android app and forexnews.app website.
 - [Risk Disclaimer](https://forexnews.app/risk-disclaimer/): Risk disclaimer: Forex News is an economic calendar and calculation tool, not financial advice.
 - [Refund Policy](https://forexnews.app/refund-policy/): Official Refund Policy for the Forex News Android app and forexnews.app website.

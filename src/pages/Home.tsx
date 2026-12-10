@@ -5,7 +5,8 @@ import { Sessions } from '@/components/Sessions'
 import { Reviews } from '@/components/Reviews'
 import { Stats } from '@/components/Stats'
 import { BlogTeaser } from '@/components/BlogTeaser'
-import { Faq, FAQS } from '@/components/Faq'
+import { Faq } from '@/components/Faq'
+import { FAQS } from '@/content/faqs'
 import { Seo } from '@/lib/seo'
 
 export function Home() {
@@ -13,7 +14,7 @@ export function Home() {
     <>
       <Seo
         title="Forex News: Live Economic Calendar, Alerts and Trading Tools"
-        description="Follow NFP, CPI and central bank decisions with a live forex economic calendar, price alerts, AI trade verdicts, a trade journal and risk calculators for Android."
+        description="Live forex economic calendar for Android with NFP, CPI and FOMC alerts, price alerts, AI summaries, a trade journal and risk calculators."
         path="/"
         keywords={['forex news', 'economic calendar', 'forex calendar app', 'NFP', 'CPI', 'FOMC', 'price alerts', 'position size calculator']}
         jsonLd={[

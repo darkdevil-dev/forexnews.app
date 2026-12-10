@@ -6,6 +6,8 @@
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { badgesBlockHtml } from '../src/content/badge-list'
+import { FAQS } from '../src/content/faqs'
+import { BLOG_INDEX_TITLE, LEGAL_SEO_TITLES, pageTitle } from '../src/content/seo-titles'
 import { join } from 'node:path'
 import { POSTS } from '../src/content/blog'
 import { LEGAL_DOCS } from '../src/content/legal'
@@ -19,6 +21,8 @@ interface Page {
   html: string
   lastmod?: string
   priority: string
+  /** JSON-LD objects written into the static head. */
+  ld?: Record<string, unknown>[]
 }
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
@@ -51,22 +55,42 @@ function markdownToHtml(md: string): string {
     .join('\n')
 }
 
-const nav = `<nav><a href="/">Home</a> <a href="/blog/">Blog</a> <a href="/contact/">Contact</a> <a href="/privacy/">Privacy Policy</a> <a href="/terms/">Terms of Service</a> <a href="/risk-disclaimer/">Risk Disclaimer</a></nav>`
+const nav = `<footer><nav aria-label="Site pages"><ul><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Contact</a></li>${POSTS.map((p) => `<li><a href="/blog/${p.slug}/">${esc(p.title)}</a></li>`).join('')}${LEGAL_DOCS.map((d) => `<li><a href="/${d.slug}/">${esc(d.title)}</a></li>`).join('')}<li><a href="${SITE.play}">Forex News on Google Play</a></li><li><a href="${SITE.x}">Forex News builder on X</a></li></ul></nav></footer>`
+
+const crumbs = (items: { name: string; path: string }[]) => ({
+  '@type': 'BreadcrumbList',
+  itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, item: `${SITE.url}${it.path}` })),
+})
+
+const FEATURES: [string, string][] = [
+  ['Live economic calendar', 'Follow today, tomorrow and this week with actual, forecast and previous values, high, medium and low impact levels, and filters for the US, Euro Area, UK, Japan, China, Canada, Australia, Switzerland and 40+ more countries.'],
+  ['Release alerts', 'Automatic alarms for high and medium impact events in the countries you choose, a notification before the release and another when the actual number is out, plus an alarm for any single event such as NFP or the FOMC decision.'],
+  ['Price alerts', 'Set Crosses Above or Crosses Below triggers for pairs, gold (XAU/USD), silver, WTI crude oil and Bitcoin and get a push notification when the level trades.'],
+  ['AI summaries and trade verdicts', 'Open a major release to read a plain language summary of the numbers, the market impact and how markets reacted to similar events, with a Bullish, Bearish or Neutral bias and a confidence score.'],
+  ['Market sessions map', 'A 24 hour UTC map of the Sydney, Tokyo, London and New York sessions with opens, closes and overlap periods.'],
+  ['Trading calculators and trade journal', 'Position size and stop loss and risk to reward calculators, plus a journal that logs entries, exits, size, leverage, stop loss and take profit and tracks win rate, profit factor, best trade and net profit or loss.'],
+]
+
+const homeHtml = `<h1>Forex News: Economic Calendar</h1><p>${esc(SITE.tagline)}</p><p>Forex News is an Android app for traders who plan around NFP, CPI, FOMC and central bank decisions. It combines a live forex economic calendar, release and price alerts, AI summaries, a market session map, trading calculators and a trade journal in one app.</p><p><a href="${SITE.play}">Get Forex News on Google Play</a></p><h2>What Forex News does</h2><ul>${FEATURES.map(([t, d]) => `<li><h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join('')}</ul><h2>Ratings and downloads</h2><p>Forex News is rated 4.6 from 301 reviews on Google Play, has more than 5,000 downloads and is available in English, Spanish, French, German, Japanese and Arabic with light, dark and AMOLED themes.</p><h2>Frequently asked questions</h2>${FAQS.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}<h2>Forex guides</h2><ul>${POSTS.slice(0, 5).map((p) => `<li><a href="/blog/${p.slug}/">${esc(p.title)}</a>: ${esc(p.description)}</li>`).join('')}</ul>`
+
+const contactHtml = `<h1>Contact Forex News</h1><p>Email <a href="mailto:${SITE.email}">${SITE.email}</a> or use the contact form to reach the Forex News team. We read every message about the Android app, the economic calendar, alerts and calculators.</p><h2>What we can help with</h2><ul><li>General questions about how the app works</li><li>Bug reports and notification or alert issues</li><li>Questions about economic calendar data</li><li>Calculator feature requests and feedback</li><li>Privacy questions and data deletion requests, see the <a href="/delete-account/">delete account page</a></li><li>Partnerships and directory listings</li></ul><h2>Before you write</h2><p>Include your Android version, the app version and what you expected to happen so we can reply faster. Read the <a href="/privacy/">privacy policy</a> and the <a href="/risk-disclaimer/">risk disclaimer</a> for how data and trading content are handled. Forex News does not give financial advice.</p>`
+
 
 const pages: Page[] = [
   {
     path: '/',
     title: 'Forex News: Live Economic Calendar, Alerts and Trading Tools',
     description:
-      'Follow NFP, CPI and central bank decisions with a live forex economic calendar, price alerts, AI trade verdicts, a trade journal and risk calculators for Android.',
+      'Live forex economic calendar for Android with NFP, CPI and FOMC alerts, price alerts, AI summaries, a trade journal and risk calculators.',
     priority: '1.0',
-    html: `<h1>Forex News: Economic Calendar</h1><p>${esc(SITE.tagline)}</p><p>Follow NFP, CPI and central bank decisions with a live forex economic calendar, price alerts, AI trade verdicts, a trade journal, risk calculators and a market session map.</p><p><a href="${SITE.play}">Get Forex News on Google Play</a></p>${nav}`,
+    html: `${homeHtml}${nav}`,
   },
   {
     path: '/blog/',
-    title: 'Forex Guides: Economic Calendar, NFP, CPI and Risk | Forex News Blog',
+    title: BLOG_INDEX_TITLE,
     description: 'Practical forex guides on reading the economic calendar, setting NFP and CPI alerts, understanding nonfarm payrolls and CPI, and calculating position size.',
     priority: '0.8',
+    ld: [crumbs([{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog/' }])],
     html: `<h1>Get more out of every forex release.</h1><ul>${POSTS.map((p) => `<li><a href="/blog/${p.slug}/">${esc(p.title)}</a><p>${esc(p.description)}</p></li>`).join('')}</ul>${nav}`,
   },
   {
@@ -74,22 +98,44 @@ const pages: Page[] = [
     title: 'Contact Forex News | Support, Feedback and Partnerships',
     description: 'Contact the Forex News team for help with the Android app, economic calendar data, alerts, privacy requests, feedback or directory partnerships.',
     priority: '0.5',
-    html: `<h1>Contact Forex News</h1><p>Email <a href="mailto:${SITE.email}">${SITE.email}</a> for support.</p>${nav}`,
+    html: `${contactHtml}${nav}`,
+    ld: [crumbs([{ name: 'Home', path: '/' }, { name: 'Contact', path: '/contact/' }])],
   },
   ...POSTS.map<Page>((p) => ({
     path: `/blog/${p.slug}/`,
-    title: p.title.length + 13 <= 60 ? `${p.title} | Forex News` : p.title,
+    title: pageTitle(p.title, p.seoTitle),
     description: p.description,
     type: 'article',
     lastmod: p.date,
+    ld: [
+      {
+        '@type': 'Article',
+        headline: p.title,
+        description: p.description,
+        datePublished: p.date,
+        dateModified: p.date,
+        keywords: p.keywords.join(', '),
+        articleSection: p.tag,
+        image: `${SITE.url}/og-image.png`,
+        mainEntityOfPage: `${SITE.url}/blog/${p.slug}/`,
+        author: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+        publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url, logo: { '@type': 'ImageObject', url: `${SITE.url}/icon-512.png` } },
+      },
+      { '@type': 'FAQPage', mainEntity: p.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+      crumbs([{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog/' }, { name: p.title, path: `/blog/${p.slug}/` }]),
+    ],
     priority: '0.7',
     html: `<article><h1>${esc(p.title)}</h1><p>${esc(p.description)}</p><p><strong>The short answer:</strong> ${esc(p.shortAnswer)}</p>${markdownToHtml(p.body)}<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</article>${nav}`,
   })),
   ...LEGAL_DOCS.map<Page>((d) => ({
     path: `/${d.slug}/`,
-    title: `${d.title} | Forex News`,
+    title: LEGAL_SEO_TITLES[d.slug] ?? `${d.title} | Forex News`,
     description: d.description,
     priority: '0.3',
+    ld: [
+      { '@type': 'WebPage', name: d.title, description: d.description, url: `${SITE.url}/${d.slug}/`, isPartOf: { '@id': `${SITE.url}/#website` } },
+      crumbs([{ name: 'Home', path: '/' }, { name: d.title, path: `/${d.slug}/` }]),
+    ],
     html: `<article><h1>${esc(d.title)}</h1><p>${esc(d.intro)}</p>${markdownToHtml(d.body)}</article>${nav}`,
   })),
 ]
@@ -166,14 +212,17 @@ function render(template: string, page: Page): string {
   const url = `${SITE.url}${page.path}`
   let out = template
   out = swap(out, /<title>[\s\S]*?<\/title>/, `<title>${esc(page.title)}</title>`)
-  out = swap(out, /<meta name="description"[^>]*>/, `<meta name="description" content="${esc(page.description)}" />`)
-  out = swap(out, /<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${url}" />`)
-  out = swap(out, /<meta property="og:type"[^>]*>/, `<meta property="og:type" content="${page.type ?? 'website'}" />`)
-  out = swap(out, /<meta property="og:url"[^>]*>/, `<meta property="og:url" content="${url}" />`)
-  out = swap(out, /<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${esc(page.title)}" />`)
-  out = swap(out, /<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(page.description)}" />`)
-  out = swap(out, /<meta name="twitter:title"[^>]*>/, `<meta name="twitter:title" content="${esc(page.title)}" />`)
-  out = swap(out, /<meta name="twitter:description"[^>]*>/, `<meta name="twitter:description" content="${esc(page.description)}" />`)
+  out = swap(out, /<meta\s+name="description"[^>]*>/, `<meta name="description" content="${esc(page.description)}" />`)
+  out = swap(out, /<link\s+rel="canonical"[^>]*>/, `<link rel="canonical" href="${url}" />`)
+  out = swap(out, /<meta\s+property="og:type"[^>]*>/, `<meta property="og:type" content="${page.type ?? 'website'}" />`)
+  out = swap(out, /<meta\s+property="og:url"[^>]*>/, `<meta property="og:url" content="${url}" />`)
+  out = swap(out, /<meta\s+property="og:title"[^>]*>/, `<meta property="og:title" content="${esc(page.title)}" />`)
+  out = swap(out, /<meta\s+property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(page.description)}" />`)
+  out = swap(out, /<meta\s+name="twitter:title"[^>]*>/, `<meta name="twitter:title" content="${esc(page.title)}" />`)
+  out = swap(out, /<meta\s+name="twitter:description"[^>]*>/, `<meta name="twitter:description" content="${esc(page.description)}" />`)
+  out = swap(out, /<meta\s+property="og:image:alt"[^>]*>/, `<meta property="og:image:alt" content="${esc(page.title)}" />`)
+  const ld = (page.ld ?? []).map((o) => `<script type="application/ld+json" data-seo-ld="true">${JSON.stringify({ '@context': 'https://schema.org', ...o })}</script>`).join('\n')
+  if (ld) out = out.replace('</head>', `${ld}\n  </head>`)
   out = out.replace('<!--prerender-->', `<div class="prerender">${page.html}${badgesBlockHtml()}</div>`)
   return out
 }
@@ -202,8 +251,8 @@ if (existsSync(join(dist, 'index.html'))) {
   write(join(dist, 'llms.txt'), llmsTxt())
   write(join(dist, 'llm.txt'), llmsTxt())
   write(join(dist, 'llms-full.txt'), llmsFull())
-  // Unknown routes fall back to the app shell (the router renders its own 404).
-  write(join(dist, '404.html'), template)
+  // Unknown routes get a real 404 status from the host and this page (the router renders its own 404 view).
+  write(join(dist, '404.html'), template.replace(/<meta\s+name="robots"[^>]*>/, '<meta name="robots" content="noindex, nofollow" />').replace(/<title>[\s\S]*?<\/title>/, '<title>Page not found | Forex News</title>').replace(/<link\s+rel="canonical"[^>]*>/, ''))
   write(join(dist, '_redirects'), '/*    /index.html   200\n')
   console.log(`seo-pages: wrote ${pages.length} static pages, sitemap.xml, robots.txt, llms.txt and llms-full.txt to dist/`)
 } else {

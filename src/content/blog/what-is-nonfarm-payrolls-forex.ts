@@ -3,6 +3,7 @@ import type { BlogPost } from './types'
 export const post: BlogPost = {
   slug: 'what-is-nonfarm-payrolls-forex',
   title: 'What Is Nonfarm Payrolls (NFP) and How Does It Move the US Dollar?',
+  seoTitle: 'What Is Nonfarm Payrolls and How Does It Move the USD?',
   description:
     'Nonfarm payrolls explained: what the US jobs report measures, which numbers matter beyond the headline, how NFP moves the dollar and how to prepare.',
   kind: 'Explainer',
