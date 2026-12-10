@@ -27,7 +27,7 @@ export function BlogPost() {
         type="article"
         keywords={post.keywords}
         published={`${post.date}T00:00:00Z`}
-        modified={`${post.date}T00:00:00Z`}
+        modified={`${post.updated ?? post.date}T00:00:00Z`}
         jsonLd={[
           {
             '@type': 'BlogPosting',
@@ -36,7 +36,7 @@ export function BlogPost() {
             url,
             mainEntityOfPage: url,
             datePublished: post.date,
-            dateModified: post.date,
+            dateModified: post.updated ?? post.date,
             articleSection: post.kind,
             keywords: post.keywords.join(', '),
             inLanguage: 'en',
@@ -69,6 +69,11 @@ export function BlogPost() {
               <span className="text-sm font-semibold text-[#151723]">Forex News team</span>
             </span>
             <time dateTime={post.date} className="text-sm text-[#89879a]">{formatDate(post.date)}</time>
+            {post.updated && post.updated !== post.date && (
+              <span className="text-sm text-[#89879a]">
+                Updated <time dateTime={post.updated}>{formatDate(post.updated)}</time>
+              </span>
+            )}
             <span className="text-sm text-[#89879a]">{readMinutes(post.body)} min read</span>
           </div>
           <div className="mt-4 flex flex-wrap gap-2">

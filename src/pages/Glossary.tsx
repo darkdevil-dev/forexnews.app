@@ -11,7 +11,7 @@ export const GLOSSARY_DESCRIPTION = `Plain English definitions of ${GLOSSARY.len
 export function Glossary() {
   const path = '/forex-glossary/'
   return (
-    <article className="px-6 pb-20 pt-6 sm:px-10">
+    <section className="px-6 pb-20 pt-6 sm:px-10">
       <Seo
         title="Forex Glossary: Trading Terms and Definitions"
         description={GLOSSARY_DESCRIPTION}
@@ -89,6 +89,6 @@ export function Glossary() {
           </ul>
         </nav>
       </div>
-    </article>
+    </section>
   )
 }

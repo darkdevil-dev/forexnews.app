@@ -20,6 +20,8 @@ bun run dev
 Scripts:
 
 - `bun run build` builds the site, then writes one static HTML file per page (title, description, canonical, Open Graph, structured data and crawlable text), `sitemap.xml` and `robots.txt`.
+- When you edit a blog post's text, set its `updated` date in `src/content/blog/<slug>.ts` so search engines see a fresh modified date.
+- `bun run indexnow` tells Bing and other IndexNow engines about every URL in the sitemap (run it after a deploy).
 - `bun run seo:pages` regenerates `public/sitemap.xml`, `public/robots.txt`, `public/llms.txt` and `public/llms-full.txt`.
 - `bun run badges:sync` re-fetches the directory badges from forexnews.app into `src/content/badges.ts`.
 - `bun run check` runs lint and typecheck.

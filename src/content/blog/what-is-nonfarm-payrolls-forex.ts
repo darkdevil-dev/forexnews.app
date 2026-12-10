@@ -9,6 +9,7 @@ export const post: BlogPost = {
   kind: 'Explainer',
   tag: 'NFP',
   date: '2026-11-24',
+  updated: '2026-12-10',
   keywords: ['nonfarm payrolls', 'NFP explained', 'US jobs report', 'NFP forex', 'how NFP moves the dollar'],
   shortAnswer:
     'Nonfarm payrolls is the headline figure in the monthly US jobs report. It shows how many jobs the economy added outside farming. Forex traders watch it because it shapes expectations for Federal Reserve interest rates, and rate expectations are the biggest driver of the US dollar.',

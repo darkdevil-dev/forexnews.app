@@ -22,6 +22,8 @@ interface Page {
   type?: 'website' | 'article'
   html: string
   lastmod?: string
+  /** Original publish date for articles. */
+  published?: string
   priority: string
   /** JSON-LD objects written into the static head. */
   ld?: Record<string, unknown>[]
@@ -119,7 +121,7 @@ const pages: Page[] = [
       { '@type': 'FAQPage', mainEntity: p.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
       crumbs([{ name: 'Home', path: '/' }, { name: p.title, path: `/${p.slug}/` }]),
     ],
-    html: `<article><h1>${esc(p.title)}</h1><p>${esc(p.intro)}</p>${markdownToHtml(p.body)}<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</article>${nav}`,
+    html: `<section><h1>${esc(p.title)}</h1><p>${esc(p.intro)}</p>${markdownToHtml(p.body)}<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</section>${nav}`,
   })),
   {
     path: '/forex-glossary/',
@@ -137,24 +139,25 @@ const pages: Page[] = [
       },
       crumbs([{ name: 'Home', path: '/' }, { name: 'Forex glossary', path: '/forex-glossary/' }]),
     ],
-    html: `<article><h1>Forex Glossary: ${GLOSSARY.length} Trading Terms Explained</h1><p>Clear, short definitions of the terms you meet on the economic calendar and in your trading platform.</p><dl>${[...GLOSSARY]
+    html: `<section><h1>Forex Glossary: ${GLOSSARY.length} Trading Terms Explained</h1><p>Clear, short definitions of the terms you meet on the economic calendar and in your trading platform.</p><dl>${[...GLOSSARY]
       .sort((a, b) => a.term.localeCompare(b.term))
       .map((t) => `<dt id="${termSlug(t.term)}">${esc(t.term)}</dt><dd>${esc(t.def)}</dd>`)
-      .join('')}</dl></article>${nav}`,
+      .join('')}</dl></section>${nav}`,
   },
   ...POSTS.map<Page>((p) => ({
     path: `/blog/${p.slug}/`,
     title: pageTitle(p.title, p.seoTitle),
     description: p.description,
     type: 'article',
-    lastmod: p.date,
+    lastmod: p.updated ?? p.date,
+    published: p.date,
     ld: [
       {
         '@type': 'Article',
         headline: p.title,
         description: p.description,
         datePublished: p.date,
-        dateModified: p.date,
+        dateModified: p.updated ?? p.date,
         keywords: p.keywords.join(', '),
         articleSection: p.tag,
         image: `${SITE.url}/og-image.png`,
@@ -166,7 +169,7 @@ const pages: Page[] = [
       crumbs([{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog/' }, { name: p.title, path: `/blog/${p.slug}/` }]),
     ],
     priority: '0.7',
-    html: `<article><header><h1>${esc(p.title)}</h1><p>${esc(p.description)}</p><p>By Forex News team. Published <time datetime="${p.date}">${p.date}</time>.</p></header><p><strong>The short answer:</strong> ${esc(p.shortAnswer)}</p>${markdownToHtml(p.body)}<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</article>${nav}`,
+    html: `<article><header><h1>${esc(p.title)}</h1><p>${esc(p.description)}</p><p>By Forex News team. Published <time datetime="${p.date}">${p.date}</time>.${p.updated ? ` Updated <time datetime="${p.updated}">${p.updated}</time>.` : ''}</p></header><p><strong>The short answer:</strong> ${esc(p.shortAnswer)}</p>${markdownToHtml(p.body)}<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</article>${nav}`,
   })),
   ...LEGAL_DOCS.map<Page>((d) => ({
     path: `/${d.slug}/`,
@@ -177,7 +180,7 @@ const pages: Page[] = [
       { '@type': 'WebPage', name: d.title, description: d.description, url: `${SITE.url}/${d.slug}/`, isPartOf: { '@id': `${SITE.url}/#website` } },
       crumbs([{ name: 'Home', path: '/' }, { name: d.title, path: `/${d.slug}/` }]),
     ],
-    html: `<article><h1>${esc(d.title)}</h1><p>${esc(d.intro)}</p>${markdownToHtml(d.body)}</article>${nav}`,
+    html: `<section><h1>${esc(d.title)}</h1><p>${esc(d.intro)}</p>${markdownToHtml(d.body)}</section>${nav}`,
   })),
 ]
 
@@ -270,7 +273,9 @@ function render(template: string, page: Page): string {
   out = swap(out, /<meta\s+name="twitter:description"[^>]*>/, `<meta name="twitter:description" content="${esc(page.description)}" />`)
   out = swap(out, /<meta\s+property="og:image:alt"[^>]*>/, `<meta property="og:image:alt" content="${esc(page.title)}" />`)
   const ld = (page.ld ?? []).map((o) => `<script type="application/ld+json" data-seo-ld="true">${JSON.stringify({ '@context': 'https://schema.org', ...o })}</script>`).join('\n')
-  const dates = page.type === 'article' && page.lastmod ? `<meta property="article:published_time" content="${page.lastmod}" />\n    <meta property="article:modified_time" content="${page.lastmod}" />\n    ` : ''
+  const dates = page.type === 'article' && page.lastmod ? `<meta property="article:published_time" content="${page.published ?? page.lastmod}" />
+    <meta property="article:modified_time" content="${page.lastmod}" />
+    ` : ''
   if (ld || dates) out = out.replace('</head>', `${dates}${ld}\n  </head>`)
   out = out.replace('<!--prerender-->', `<div class="prerender"><main>${page.html}</main>${page.path === '/' ? badgesBlockHtml() : ''}</div>`)
   return out

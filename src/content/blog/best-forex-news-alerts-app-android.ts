@@ -8,6 +8,7 @@ export const post: BlogPost = {
   kind: 'Explainer',
   tag: 'Android app',
   date: '2026-12-09',
+  updated: '2026-12-10',
   keywords: [
     'best forex calendar app android 2027',
     'forex news alert app android',

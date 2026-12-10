@@ -15,8 +15,10 @@ export interface BlogPost {
   kind: PostKind
   /** Short topic label shown next to the kind, for example "Economic calendar". */
   tag: string
-  /** ISO date. */
+  /** ISO publish date. */
   date: string
+  /** ISO date of the last substantive edit. Update it whenever the body changes. */
+  updated?: string
   keywords: string[]
   /** One or two sentence direct answer shown in a highlighted box under the headline. */
   shortAnswer: string

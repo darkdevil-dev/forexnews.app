@@ -26,7 +26,7 @@ export function LandingPage({ slug }: { slug: string }) {
         : { '@type': 'WebPage', name: page.title, description: page.description, url, isPartOf: { '@id': `${SITE.url}/#website` } }
 
   return (
-    <article className="px-6 pb-20 pt-6 sm:px-10">
+    <section className="px-6 pb-20 pt-6 sm:px-10">
       <Seo
         title={page.seoTitle}
         description={page.description}
@@ -98,6 +98,6 @@ export function LandingPage({ slug }: { slug: string }) {
           </ul>
         </nav>
       </div>
-    </article>
+    </section>
   )
 }
