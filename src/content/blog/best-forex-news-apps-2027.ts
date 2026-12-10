@@ -8,7 +8,7 @@ export const post: BlogPost = {
   kind: 'Comparison',
   tag: 'News apps',
   date: '2026-12-08',
-  updated: '2026-12-10',
+  updated: '2026-12-10T07:30:00Z',
   keywords: ['best forex news app 2027', 'forex news sources', 'best forex news app', 'forex news feed', 'forex news alerts'],
   shortAnswer:
     'No single app covers everything. A good forex news setup has three layers: an economic calendar with alerts for scheduled data, a headline feed for breaking news, and primary sources such as central bank sites for the facts. Choose one tool for each layer instead of one app for all.',

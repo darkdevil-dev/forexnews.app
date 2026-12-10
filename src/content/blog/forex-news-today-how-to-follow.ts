@@ -8,6 +8,7 @@ export const post: BlogPost = {
   kind: 'How-to',
   tag: 'Forex news',
   date: '2026-12-10',
+  updated: '2026-12-10T07:30:00Z',
   keywords: ['forex news today', 'forex news live', 'forex market news', 'high impact forex news', 'forex news calendar today', 'forex news alerts', 'economic news today'],
   shortAnswer:
     'To follow forex news today, open an economic calendar, filter it to the countries you trade and to high impact events, note the time of each release in your own time zone, and turn on alerts before and after the release. Treat headlines as context and the calendar as your schedule.',

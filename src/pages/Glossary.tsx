@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { GLOSSARY, termSlug } from '@/content/glossary'
 import { Seo, breadcrumbs } from '@/lib/seo'
 import { SITE } from '@/lib/site'
+import { articleNode, PAGE_UPDATED } from '@/content/landing/dates'
 
 const sorted = [...GLOSSARY].sort((a, b) => a.term.localeCompare(b.term))
 const letters = Array.from(new Set(sorted.map((t) => t.term[0].toUpperCase())))
@@ -24,6 +25,7 @@ export function Glossary() {
             url: `${SITE.url}${path}`,
             hasDefinedTerm: sorted.map((t) => ({ '@type': 'DefinedTerm', name: t.term, description: t.def, url: `${SITE.url}${path}#${termSlug(t.term)}`, inDefinedTermSet: `${SITE.url}${path}` })),
           },
+          articleNode({ title: 'Forex glossary', description: GLOSSARY_DESCRIPTION, url: `${SITE.url}${path}`, site: SITE.url }),
           breadcrumbs([{ name: 'Home', path: '/' }, { name: 'Forex glossary', path }]),
         ]}
       />
@@ -35,6 +37,9 @@ export function Glossary() {
         <h1 className="font-englebert mt-3 text-4xl font-medium leading-[1.05] tracking-tight text-[#151723] sm:text-5xl">Forex Glossary: {GLOSSARY.length} Trading Terms Explained</h1>
         <p className="font-poppins mt-4 text-lg leading-relaxed text-[#596072]">
           Clear, short definitions of the terms you meet on the economic calendar and in your trading platform. The Forex News app includes the same dictionary on your phone.
+        </p>
+        <p className="mt-3 text-sm font-medium text-[#89879a]">
+          Last updated <time dateTime={PAGE_UPDATED}>December 10, 2026</time>
         </p>
 
         <nav aria-label="Jump to letter" className="mt-8 flex flex-wrap gap-2">

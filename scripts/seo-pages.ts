@@ -9,6 +9,7 @@ import { badgesBlockHtml } from '../src/content/badge-list'
 import { FAQS } from '../src/content/faqs'
 import { GLOSSARY, termSlug } from '../src/content/glossary'
 import { LANDING_PAGES } from '../src/content/landing'
+import { articleNode, PAGE_UPDATED } from '../src/content/landing/dates'
 import { BLOG_INDEX_TITLE, LEGAL_SEO_TITLES, pageTitle } from '../src/content/seo-titles'
 import { join } from 'node:path'
 import { POSTS } from '../src/content/blog'
@@ -59,7 +60,7 @@ function markdownToHtml(md: string): string {
     .join('\n')
 }
 
-const nav = `<footer><nav aria-label="Site pages"><ul><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Contact</a></li><li><a href="/forex-glossary/">Forex glossary</a></li>${LANDING_PAGES.map((p) => `<li><a href="/${p.slug}/">${esc(p.title)}</a></li>`).join('')}${POSTS.map((p) => `<li><a href="/blog/${p.slug}/">${esc(p.title)}</a></li>`).join('')}${LEGAL_DOCS.map((d) => `<li><a href="/${d.slug}/">${esc(d.title)}</a></li>`).join('')}<li><a href="${SITE.play}">Forex News on Google Play</a></li><li><a href="${SITE.x}">Forex News builder on X</a></li><li><a href="${SITE.elsewhere.linkedin}">How to trade around NFP, CPI and FOMC (LinkedIn)</a></li><li><a href="${SITE.elsewhere.medium}">7 forex economic calendars worth bookmarking (Medium)</a></li></ul></nav></footer>`
+const nav = `<footer><nav aria-label="Site pages"><ul><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Contact</a></li><li><a href="/forex-glossary/">Forex glossary</a></li>${LANDING_PAGES.map((p) => `<li><a href="/${p.slug}/">${esc(p.title)}</a></li>`).join('')}${POSTS.map((p) => `<li><a href="/blog/${p.slug}/">${esc(p.title)}</a></li>`).join('')}${LEGAL_DOCS.map((d) => `<li><a href="/${d.slug}/">${esc(d.title)}</a></li>`).join('')}<li><a href="${SITE.play}">Forex News on Google Play</a></li><li><a href="${SITE.x}">Forex News builder on X</a></li></ul></nav></footer>`
 
 const crumbs = (items: { name: string; path: string }[]) => ({
   '@type': 'BreadcrumbList',
@@ -118,10 +119,11 @@ const pages: Page[] = [
         : p.tool
           ? { '@type': 'WebApplication', name: p.title, description: p.description, url: `${SITE.url}/${p.slug}/`, applicationCategory: 'FinanceApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, isPartOf: { '@id': `${SITE.url}/#website` } }
           : { '@type': 'WebPage', name: p.title, description: p.description, url: `${SITE.url}/${p.slug}/`, isPartOf: { '@id': `${SITE.url}/#website` } },
+      articleNode({ title: p.title, description: p.description, url: `${SITE.url}/${p.slug}/`, site: SITE.url }),
       { '@type': 'FAQPage', mainEntity: p.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
       crumbs([{ name: 'Home', path: '/' }, { name: p.title, path: `/${p.slug}/` }]),
     ],
-    html: `<section><h1>${esc(p.title)}</h1><p>${esc(p.intro)}</p>${markdownToHtml(p.body)}<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</section>${nav}`,
+    html: `<section><h1>${esc(p.title)}</h1><p>${esc(p.intro)}</p><p>Last updated <time datetime="${PAGE_UPDATED}">2026-12-10</time></p>${markdownToHtml(p.body)}<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</section>${nav}`,
   })),
   {
     path: '/forex-glossary/',
@@ -137,9 +139,10 @@ const pages: Page[] = [
           .sort((a, b) => a.term.localeCompare(b.term))
           .map((t) => ({ '@type': 'DefinedTerm', name: t.term, description: t.def, url: `${SITE.url}/forex-glossary/#${termSlug(t.term)}`, inDefinedTermSet: `${SITE.url}/forex-glossary/` })),
       },
+      articleNode({ title: 'Forex glossary', description: `Plain English definitions of ${GLOSSARY.length} forex trading terms.`, url: `${SITE.url}/forex-glossary/`, site: SITE.url }),
       crumbs([{ name: 'Home', path: '/' }, { name: 'Forex glossary', path: '/forex-glossary/' }]),
     ],
-    html: `<section><h1>Forex Glossary: ${GLOSSARY.length} Trading Terms Explained</h1><p>Clear, short definitions of the terms you meet on the economic calendar and in your trading platform.</p><dl>${[...GLOSSARY]
+    html: `<section><h1>Forex Glossary: ${GLOSSARY.length} Trading Terms Explained</h1><p>Clear, short definitions of the terms you meet on the economic calendar and in your trading platform.</p><p>Last updated <time datetime="${PAGE_UPDATED}">2026-12-10</time></p><dl>${[...GLOSSARY]
       .sort((a, b) => a.term.localeCompare(b.term))
       .map((t) => `<dt id="${termSlug(t.term)}">${esc(t.term)}</dt><dd>${esc(t.def)}</dd>`)
       .join('')}</dl></section>${nav}`,
@@ -169,7 +172,7 @@ const pages: Page[] = [
       crumbs([{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog/' }, { name: p.title, path: `/blog/${p.slug}/` }]),
     ],
     priority: '0.7',
-    html: `<article><header><h1>${esc(p.title)}</h1><p>${esc(p.description)}</p><p>By Forex News team. Published <time datetime="${p.date}">${p.date}</time>.${p.updated ? ` Updated <time datetime="${p.updated}">${p.updated}</time>.` : ''}</p></header><p><strong>The short answer:</strong> ${esc(p.shortAnswer)}</p>${markdownToHtml(p.body)}<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</article>${nav}`,
+    html: `<article><header><h1>${esc(p.title)}</h1><p>${esc(p.description)}</p><p>By Forex News team. Published <time datetime="${p.date}">${p.date}</time>.${p.updated ? ` Updated <time datetime="${p.updated}">${p.updated.slice(0, 10)}</time>.` : ''}</p></header><p><strong>The short answer:</strong> ${esc(p.shortAnswer)}</p>${markdownToHtml(p.body)}<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</article>${nav}`,
   })),
   ...LEGAL_DOCS.map<Page>((d) => ({
     path: `/${d.slug}/`,

@@ -8,6 +8,7 @@ export const post: BlogPost = {
   kind: 'How-to',
   tag: 'Gold and alerts',
   date: '2026-12-10',
+  updated: '2026-12-10T07:30:00Z',
   keywords: ['gold price alert', 'XAU/USD alert', 'gold alert app android', 'gold price notification', 'set gold alert', 'gold trading news', 'what moves gold'],
   shortAnswer:
     'To set a gold price alert, choose XAU/USD, pick the level you care about, and choose Crosses Above or Crosses Below so your phone notifies you when the price trades through it. Pick levels from real support and resistance, and pair them with release alerts for NFP, CPI and the FOMC.',

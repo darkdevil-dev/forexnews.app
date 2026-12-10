@@ -9,7 +9,7 @@ export const post: BlogPost = {
   kind: 'Comparison',
   tag: 'Calendar apps',
   date: '2026-12-08',
-  updated: '2026-12-10',
+  updated: '2026-12-10T07:30:00Z',
   keywords: ['best forex economic calendar app 2027', 'best economic calendar app', 'forex calendar app', 'Forex Factory alternative', 'economic calendar alerts'],
   shortAnswer:
     'There is no single best forex economic calendar. Forex Factory suits fast scanning, Investing.com suits multi-market users, FXStreet adds context, TradingView puts events on your charts, and Forex News is built for Android alerts. Pick the one that fits how you trade, and test its alerts before relying on them.',

@@ -8,6 +8,7 @@ import { Sessions } from '@/components/Sessions'
 import { getLanding } from '@/content/landing'
 import { Seo, breadcrumbs } from '@/lib/seo'
 import { SITE } from '@/lib/site'
+import { articleNode, PAGE_UPDATED } from '@/content/landing/dates'
 import { NotFound } from '@/pages/NotFound'
 
 export function LandingPage({ slug }: { slug: string }) {
@@ -34,6 +35,7 @@ export function LandingPage({ slug }: { slug: string }) {
         keywords={page.keywords}
         jsonLd={[
           main,
+          articleNode({ title: page.title, description: page.description, url, site: SITE.url }),
           { '@type': 'FAQPage', mainEntity: page.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
           breadcrumbs([{ name: 'Home', path: '/' }, { name: page.title, path }]),
         ]}
@@ -45,6 +47,9 @@ export function LandingPage({ slug }: { slug: string }) {
         <p className="mt-5 text-xs font-bold uppercase tracking-[0.18em] text-[#4f326c]">{page.eyebrow}</p>
         <h1 className="font-englebert mt-3 text-4xl font-medium leading-[1.05] tracking-tight text-[#151723] sm:text-5xl">{page.title}</h1>
         <p className="font-poppins mt-4 text-lg leading-relaxed text-[#596072]">{page.intro}</p>
+        <p className="mt-3 text-sm font-medium text-[#89879a]">
+          Last updated <time dateTime={PAGE_UPDATED}>December 10, 2026</time>
+        </p>
 
         {page.tool === 'position-size' && <PositionSizeTool />}
         {page.tool === 'risk-reward' && <RiskRewardTool />}

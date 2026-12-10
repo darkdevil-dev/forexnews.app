@@ -8,6 +8,7 @@ export const post: BlogPost = {
   kind: 'Explainer',
   tag: 'Central banks',
   date: '2026-12-10',
+  updated: '2026-12-10T07:30:00Z',
   keywords: ['FOMC meeting', 'FOMC meaning', 'FOMC forex', 'Fed interest rate decision', 'FOMC statement', 'dot plot', 'FOMC minutes', 'hawkish dovish'],
   shortAnswer:
     'The FOMC is the Federal Reserve committee that sets the US policy interest rate. It meets eight times a year, publishes a statement and a rate decision, and the chair holds a press conference. Forex prices move on the surprise in the decision, the wording of the statement and the guidance about future rates.',

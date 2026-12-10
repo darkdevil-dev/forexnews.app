@@ -6,7 +6,7 @@ import { SITE } from '@/lib/site'
 import { POSTS, readMinutes } from '@/content/blog'
 
 export const formatDate = (iso: string) =>
-  new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
+  new Date(`${iso.slice(0, 10)}T00:00:00Z`).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
 
 export function KindBadge({ kind }: { kind: string }) {
   return <span className="rounded-full bg-[#9b8cff]/20 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.12em] text-[#4f326c]">{kind}</span>
