@@ -59,7 +59,7 @@ function markdownToHtml(md: string): string {
     .join('\n')
 }
 
-const nav = `<footer><nav aria-label="Site pages"><ul><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Contact</a></li><li><a href="/forex-glossary/">Forex glossary</a></li>${LANDING_PAGES.map((p) => `<li><a href="/${p.slug}/">${esc(p.title)}</a></li>`).join('')}${POSTS.map((p) => `<li><a href="/blog/${p.slug}/">${esc(p.title)}</a></li>`).join('')}${LEGAL_DOCS.map((d) => `<li><a href="/${d.slug}/">${esc(d.title)}</a></li>`).join('')}<li><a href="${SITE.play}">Forex News on Google Play</a></li><li><a href="${SITE.x}">Forex News builder on X</a></li></ul></nav></footer>`
+const nav = `<footer><nav aria-label="Site pages"><ul><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li><a href="/contact/">Contact</a></li><li><a href="/forex-glossary/">Forex glossary</a></li>${LANDING_PAGES.map((p) => `<li><a href="/${p.slug}/">${esc(p.title)}</a></li>`).join('')}${POSTS.map((p) => `<li><a href="/blog/${p.slug}/">${esc(p.title)}</a></li>`).join('')}${LEGAL_DOCS.map((d) => `<li><a href="/${d.slug}/">${esc(d.title)}</a></li>`).join('')}<li><a href="${SITE.play}">Forex News on Google Play</a></li><li><a href="${SITE.x}">Forex News builder on X</a></li><li><a href="${SITE.elsewhere.linkedin}">How to trade around NFP, CPI and FOMC (LinkedIn)</a></li><li><a href="${SITE.elsewhere.medium}">7 forex economic calendars worth bookmarking (Medium)</a></li></ul></nav></footer>`
 
 const crumbs = (items: { name: string; path: string }[]) => ({
   '@type': 'BreadcrumbList',
@@ -95,7 +95,7 @@ const pages: Page[] = [
     description: 'Practical forex guides on reading the economic calendar, setting NFP and CPI alerts, understanding nonfarm payrolls and CPI, and calculating position size.',
     priority: '0.8',
     ld: [crumbs([{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog/' }])],
-    html: `<h1>Get more out of every forex release.</h1><ul>${POSTS.map((p) => `<li><a href="/blog/${p.slug}/">${esc(p.title)}</a><p>${esc(p.description)}</p></li>`).join('')}</ul>${nav}`,
+    html: `<h1>Get more out of every forex release.</h1><p>Also published on <a href="${SITE.elsewhere.linkedin}">LinkedIn</a>, <a href="${SITE.elsewhere.medium}">Medium</a> and <a href="${SITE.elsewhere.xPost}">X</a>.</p><ul>${POSTS.map((p) => `<li><a href="/blog/${p.slug}/">${esc(p.title)}</a><p>${esc(p.description)}</p></li>`).join('')}</ul>${nav}`,
   },
   {
     path: '/contact/',

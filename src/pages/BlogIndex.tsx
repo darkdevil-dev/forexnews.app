@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import { BLOG_INDEX_TITLE } from '@/content/seo-titles'
 import { Seo, breadcrumbs } from '@/lib/seo'
+import { SITE } from '@/lib/site'
 import { POSTS, readMinutes } from '@/content/blog'
 
 export const formatDate = (iso: string) =>
@@ -34,6 +35,22 @@ export function BlogIndex() {
         <h1 className="font-englebert mt-3 max-w-3xl text-4xl font-medium leading-[1.05] tracking-tight text-[#151723] sm:text-6xl">Get more out of every forex release.</h1>
         <p className="font-poppins mt-4 max-w-2xl text-lg leading-relaxed text-[#596072]">
           Practical guides to the economic calendar, alerts and risk, written by the team behind Forex News.
+        </p>
+
+        <p className="font-poppins mt-4 max-w-2xl text-sm leading-relaxed text-[#596072]">
+          Also published on{' '}
+          <a href={SITE.elsewhere.linkedin} target="_blank" rel="noopener" className="font-semibold text-[#4f326c] underline underline-offset-2">
+            LinkedIn
+          </a>
+          ,{' '}
+          <a href={SITE.elsewhere.medium} target="_blank" rel="noopener" className="font-semibold text-[#4f326c] underline underline-offset-2">
+            Medium
+          </a>{' '}
+          and{' '}
+          <a href={SITE.elsewhere.xPost} target="_blank" rel="noopener" className="font-semibold text-[#4f326c] underline underline-offset-2">
+            X
+          </a>
+          .
         </p>
 
         <div className="mt-12 grid gap-4 md:grid-cols-2">

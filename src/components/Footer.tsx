@@ -59,6 +59,16 @@ export function Footer() {
               <li><Link className={linkCls} to="/blog/">Blog</Link></li>
               <li><Link className={linkCls} to="/contact/">Contact</Link></li>
               <li><Link className={linkCls} to="/forex-faq/">Forex FAQ</Link></li>
+              <li>
+                <a className={linkCls} href={SITE.elsewhere.linkedin} target="_blank" rel="noopener">
+                  LinkedIn article
+                </a>
+              </li>
+              <li>
+                <a className={linkCls} href={SITE.elsewhere.medium} target="_blank" rel="noopener">
+                  Medium
+                </a>
+              </li>
             </ul>
           </nav>
 

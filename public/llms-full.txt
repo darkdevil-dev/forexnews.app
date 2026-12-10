@@ -911,6 +911,10 @@ The best forex economic calendar in 2027 is the one you will actually open befor
 
 Whichever you choose, pair it with a plan: filter to the events that matter, set alerts, and size every trade from your risk limit using the [position size formula](/blog/forex-position-size-formula/). Trading carries a high risk of loss, so read our [Risk Disclaimer](/risk-disclaimer/) first.
 
+## Read more on other platforms
+
+A shorter version of this list is on Medium: [7 forex economic calendars worth bookmarking](https://medium.com/@0xaman/7-forex-economic-calendars-worth-bookmarking-ce5357b39e2c).
+
 ## Try it in the Forex News app
 
 Forex News is a free Android app with a live [economic calendar](/#features), release and price alerts, a [position size calculator](/#calculators), a live [market session map](/#sessions), AI summaries and a trade journal. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.forexnews.app), read what traders say in the [reviews](/#reviews), or [contact us](/contact/) with feedback.
@@ -1245,6 +1249,10 @@ The Forex News app brings the pieces together on Android: a live economic calend
 
 Reading an economic calendar is not complicated once you know the pattern: check the time and currency, judge the impact, compare actual with forecast and previous, and think about interest rates. Filter ruthlessly, plan your week in ten minutes and decide in advance what you will do. The calendar will not tell you where price goes, but it will make sure you are never surprised by when it moves.
 
+## Read more on other platforms
+
+For a quick list of calendars to bookmark, see our article [7 forex economic calendars worth bookmarking](https://medium.com/@0xaman/7-forex-economic-calendars-worth-bookmarking-ce5357b39e2c) on Medium.
+
 ## Try it in the Forex News app
 
 Forex News is a free Android app with a live [economic calendar](/#features), release and price alerts, a [position size calculator](/#calculators), a live [market session map](/#sessions), AI summaries and a trade journal. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.forexnews.app), read what traders say in the [reviews](/#reviews), or [contact us](/contact/) with feedback.
@@ -1417,6 +1425,10 @@ You will receive a handful of alerts a week, and each one will matter.
 Good alerts are specific, timed and quiet. Allow notifications, pick the countries and impact levels that match your pairs, choose a lead time that gives you room to act, add single event alarms for NFP, CPI and FOMC, and fix battery settings so Android delivers on time. Add price alerts for the levels you have already planned, and let your phone do the remembering.
 
 Remember that alerts help you prepare, not predict. Always size your trades with a [position size formula](/blog/forex-position-size-formula/) and read the [Risk Disclaimer](/risk-disclaimer/) before you trade.
+
+## Read more on other platforms
+
+We also wrote a shorter version of this routine on [LinkedIn](https://www.linkedin.com/pulse/how-trade-around-nfp-cpi-fomc-without-staring-your-screen-aman-kumar-js4of) and shared a summary on [X](https://x.com/BuildByAman/status/2130919205814120685).
 
 ## Try it in the Forex News app
 
@@ -2495,7 +2507,7 @@ Forex News is a live forex economic calendar and news app for Android. It tracks
 - **Languages:** English, Spanish, French, German, Japanese and Arabic.
 - **Themes:** light, dark and a true dark mode for AMOLED screens.
 - **Pricing:** free to download with ads, and optional in-app purchases.
-- **Developer:** Amanblaze. Updates and news are on [X](https://x.com/BuildByAman).
+- **Developer:** Amanblaze. Updates and news are on [X](https://x.com/BuildByAman). Longer write-ups are on [LinkedIn](https://www.linkedin.com/pulse/how-trade-around-nfp-cpi-fomc-without-staring-your-screen-aman-kumar-js4of) and [Medium](https://medium.com/@0xaman/7-forex-economic-calendars-worth-bookmarking-ce5357b39e2c).
 - **Website:** forexnews.app.
 
 ## What the app includes

@@ -161,6 +161,10 @@ The Forex News app brings the pieces together on Android: a live economic calend
 
 Reading an economic calendar is not complicated once you know the pattern: check the time and currency, judge the impact, compare actual with forecast and previous, and think about interest rates. Filter ruthlessly, plan your week in ten minutes and decide in advance what you will do. The calendar will not tell you where price goes, but it will make sure you are never surprised by when it moves.
 
+## Read more on other platforms
+
+For a quick list of calendars to bookmark, see our article [7 forex economic calendars worth bookmarking](https://medium.com/@0xaman/7-forex-economic-calendars-worth-bookmarking-ce5357b39e2c) on Medium.
+
 ## Try it in the Forex News app
 
 Forex News is a free Android app with a live [economic calendar](/#features), release and price alerts, a [position size calculator](/#calculators), a live [market session map](/#sessions), AI summaries and a trade journal. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.forexnews.app), read what traders say in the [reviews](/#reviews), or [contact us](/contact/) with feedback.

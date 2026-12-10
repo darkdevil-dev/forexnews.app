@@ -166,6 +166,10 @@ Good alerts are specific, timed and quiet. Allow notifications, pick the countri
 
 Remember that alerts help you prepare, not predict. Always size your trades with a [position size formula](/blog/forex-position-size-formula/) and read the [Risk Disclaimer](/risk-disclaimer/) before you trade.
 
+## Read more on other platforms
+
+We also wrote a shorter version of this routine on [LinkedIn](https://www.linkedin.com/pulse/how-trade-around-nfp-cpi-fomc-without-staring-your-screen-aman-kumar-js4of) and shared a summary on [X](https://x.com/BuildByAman/status/2130919205814120685).
+
 ## Try it in the Forex News app
 
 Forex News is a free Android app with a live [economic calendar](/#features), release and price alerts, a [position size calculator](/#calculators), a live [market session map](/#sessions), AI summaries and a trade journal. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.forexnews.app), read what traders say in the [reviews](/#reviews), or [contact us](/contact/) with feedback.

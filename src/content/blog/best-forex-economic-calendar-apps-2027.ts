@@ -164,6 +164,10 @@ The best forex economic calendar in 2027 is the one you will actually open befor
 
 Whichever you choose, pair it with a plan: filter to the events that matter, set alerts, and size every trade from your risk limit using the [position size formula](/blog/forex-position-size-formula/). Trading carries a high risk of loss, so read our [Risk Disclaimer](/risk-disclaimer/) first.
 
+## Read more on other platforms
+
+A shorter version of this list is on Medium: [7 forex economic calendars worth bookmarking](https://medium.com/@0xaman/7-forex-economic-calendars-worth-bookmarking-ce5357b39e2c).
+
 ## Try it in the Forex News app
 
 Forex News is a free Android app with a live [economic calendar](/#features), release and price alerts, a [position size calculator](/#calculators), a live [market session map](/#sessions), AI summaries and a trade journal. [Get it on Google Play](https://play.google.com/store/apps/details?id=com.forexnews.app), read what traders say in the [reviews](/#reviews), or [contact us](/contact/) with feedback.

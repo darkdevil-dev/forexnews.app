@@ -20,7 +20,7 @@ Forex News is a live forex economic calendar and news app for Android. It tracks
 - **Languages:** English, Spanish, French, German, Japanese and Arabic.
 - **Themes:** light, dark and a true dark mode for AMOLED screens.
 - **Pricing:** free to download with ads, and optional in-app purchases.
-- **Developer:** Amanblaze. Updates and news are on [X](https://x.com/BuildByAman).
+- **Developer:** Amanblaze. Updates and news are on [X](https://x.com/BuildByAman). Longer write-ups are on [LinkedIn](https://www.linkedin.com/pulse/how-trade-around-nfp-cpi-fomc-without-staring-your-screen-aman-kumar-js4of) and [Medium](https://medium.com/@0xaman/7-forex-economic-calendars-worth-bookmarking-ce5357b39e2c).
 - **Website:** forexnews.app.
 
 ## What the app includes
