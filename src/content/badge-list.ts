@@ -29,6 +29,8 @@ export const EXTRA_BADGES: FullBadge[] = [
   { href: 'https://firstlook.tools', label: 'Featured on First Look', img: 'https://firstlook.tools/badge/badge_dark.svg', rel: 'noopener noreferrer', width: 200, height: 54 },
   { href: 'https://aitoolcenter.com/', label: 'AI Tool Center' },
   { href: 'https://aitop10.tools/', label: 'AiTop10 Tools' },
+  { href: 'https://launchstag.com', label: 'Featured on Launchstag', img: 'https://launchstag.com/badge-dark.svg', rel: 'noopener', width: 198, height: 62 },
+  { href: 'https://tooldirs.com', label: 'Featured on ToolDirs', img: 'https://tooldirs.com/badge/badge_dark.svg', rel: 'noopener noreferrer', width: 200, height: 54 },
   {
     href: 'https://launchpadly.co/startup/forexnewsapp?ref=badge',
     label: 'Launchpadly Startup Directory',
