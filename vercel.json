@@ -7,19 +7,6 @@
   "trailingSlash": true,
   "headers": [
     {
-      "source": "/covers/(.*)",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex"
-        },
-        {
-          "key": "Content-Disposition",
-          "value": "attachment"
-        }
-      ]
-    },
-    {
       "source": "/assets/(.*)",
       "headers": [
         {
