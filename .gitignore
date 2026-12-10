@@ -23,3 +23,6 @@ out/
 
 # Foundry dependencies
 /lib/
+
+# Personal drafts, not part of the site
+/docs/x-article.md
