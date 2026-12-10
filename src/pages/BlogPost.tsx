@@ -40,7 +40,7 @@ export function BlogPost() {
             articleSection: post.kind,
             keywords: post.keywords.join(', '),
             inLanguage: 'en',
-            image: `${SITE.url}/og-card-v2.png`,
+            image: `${SITE.url}/og-card-v3.png`,
             author: { '@type': 'Organization', name: SITE.name, url: SITE.url },
             publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: `${SITE.url}/icon-512.png` } },
           },
