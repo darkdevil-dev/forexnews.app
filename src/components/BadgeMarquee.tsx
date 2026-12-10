@@ -1,9 +1,10 @@
+import { useLocation } from 'react-router-dom'
 import { ALL_BADGES, type FullBadge } from '@/content/badge-list'
 
-function BadgeItem({ badge }: { badge: FullBadge }) {
+function BadgeItem({ badge, home }: { badge: FullBadge; home: boolean }) {
   return (
     <a
-      href={badge.href}
+      href={home ? (badge.homeHref ?? badge.href) : badge.href}
       target="_blank"
       rel={badge.rel ?? 'noopener noreferrer'}
       aria-label={badge.label}
@@ -21,6 +22,7 @@ function BadgeItem({ badge }: { badge: FullBadge }) {
 
 /** One horizontal row of directory badges that scrolls continuously from right to left. */
 export function BadgeMarquee() {
+  const home = useLocation().pathname === '/'
   return (
     <div className="mx-auto w-full max-w-6xl px-6 sm:px-8">
       <div className="mb-4 flex items-center gap-3">
@@ -38,7 +40,7 @@ export function BadgeMarquee() {
           {[0, 1].map((copy) => (
             <div key={copy} className="flex shrink-0 gap-4" aria-hidden={copy === 1 ? true : undefined}>
               {ALL_BADGES.map((b) => (
-                <BadgeItem key={`${copy}-${b.href}`} badge={b} />
+                <BadgeItem key={`${copy}-${b.href}`} badge={b} home={home} />
               ))}
             </div>
           ))}

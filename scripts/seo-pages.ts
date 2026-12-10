@@ -166,7 +166,7 @@ const pages: Page[] = [
       crumbs([{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog/' }, { name: p.title, path: `/blog/${p.slug}/` }]),
     ],
     priority: '0.7',
-    html: `<article><h1>${esc(p.title)}</h1><p>${esc(p.description)}</p><p>By Forex News team. Published <time datetime="${p.date}">${p.date}</time>.</p><p><strong>The short answer:</strong> ${esc(p.shortAnswer)}</p>${markdownToHtml(p.body)}<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</article>${nav}`,
+    html: `<article><header><h1>${esc(p.title)}</h1><p>${esc(p.description)}</p><p>By Forex News team. Published <time datetime="${p.date}">${p.date}</time>.</p></header><p><strong>The short answer:</strong> ${esc(p.shortAnswer)}</p>${markdownToHtml(p.body)}<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</article>${nav}`,
   })),
   ...LEGAL_DOCS.map<Page>((d) => ({
     path: `/${d.slug}/`,
@@ -272,7 +272,7 @@ function render(template: string, page: Page): string {
   const ld = (page.ld ?? []).map((o) => `<script type="application/ld+json" data-seo-ld="true">${JSON.stringify({ '@context': 'https://schema.org', ...o })}</script>`).join('\n')
   const dates = page.type === 'article' && page.lastmod ? `<meta property="article:published_time" content="${page.lastmod}" />\n    <meta property="article:modified_time" content="${page.lastmod}" />\n    ` : ''
   if (ld || dates) out = out.replace('</head>', `${dates}${ld}\n  </head>`)
-  out = out.replace('<!--prerender-->', `<div class="prerender">${page.html}${badgesBlockHtml()}</div>`)
+  out = out.replace('<!--prerender-->', `<div class="prerender"><main>${page.html}</main>${page.path === '/' ? badgesBlockHtml() : ''}</div>`)
   return out
 }
 

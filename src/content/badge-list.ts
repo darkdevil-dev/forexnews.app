@@ -11,6 +11,8 @@ export interface FullBadge extends Badge {
   attrs?: Record<string, string>
   /** Inline style written on the img tag in the raw HTML block. */
   imgStyle?: string
+  /** Listing page that is not live yet. Only the homepage links to it, every other page links to `href`. */
+  homeHref?: string
 }
 
 /**
@@ -46,18 +48,34 @@ export const EXTRA_BADGES: FullBadge[] = [
 ]
 
 /** Every badge shown in the footer, synced ones first, then the hand-added ones. */
-export const ALL_BADGES: FullBadge[] = [...(BADGES as FullBadge[]), ...EXTRA_BADGES]
+/**
+ * Directory listing pages that return 404 until the directory publishes them. A broken link on every page hurts the
+ * site audit, so the homepage keeps the listing link (directories verify the badge there) and the other pages link
+ * to the directory's front page instead. Remove an entry once its listing is live.
+ */
+const PENDING_LISTINGS: Record<string, string> = {
+  'https://tools.cafe/p/forexnews-app': 'https://tools.cafe',
+  'https://ufind.best/products/forexnewsapp': 'https://ufind.best',
+}
+
+const withPending = (b: FullBadge): FullBadge => {
+  const safe = PENDING_LISTINGS[b.href]
+  return safe ? { ...b, href: safe, homeHref: b.href } : b
+}
+
+export const ALL_BADGES: FullBadge[] = [...(BADGES as FullBadge[]), ...EXTRA_BADGES].map(withPending)
 
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
 
 /** Plain HTML for one badge, so directory checkers that do not run JavaScript still find the link. */
 export function badgeToHtml(b: FullBadge): string {
+  const href = b.homeHref ?? b.href
   const extra = Object.entries(b.attrs ?? {})
     .map(([k, v]) => ` ${k}="${esc(v)}"`)
     .join('')
   const size = b.width && b.height ? ` width="${b.width}" height="${b.height}"` : ''
   const inner = b.img ? `<img src="${esc(b.img)}" alt="${esc(b.label)}"${size}${b.imgStyle ? ` style="${esc(b.imgStyle)}"` : ''} />` : esc(b.label)
-  return `<a href="${esc(b.href)}" target="_blank" rel="${esc(b.rel ?? 'noopener noreferrer')}"${extra}>${inner}</a>`
+  return `<a href="${esc(href)}" target="_blank" rel="${esc(b.rel ?? 'noopener noreferrer')}"${extra}>${inner}</a>`
 }
 
 /** The full static badge block for the raw HTML of every page. */
