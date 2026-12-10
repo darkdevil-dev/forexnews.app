@@ -15,7 +15,7 @@ export interface SeoProps {
   jsonLd?: Record<string, unknown>[]
 }
 
-const DEFAULT_IMAGE = `${SITE.url}/og-image.png`
+const DEFAULT_IMAGE = `${SITE.url}/og-card-v2.png`
 
 function setMeta(attr: 'name' | 'property', key: string, content: string) {
   let el = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`)
@@ -63,7 +63,7 @@ export function Seo({ title, description, path, type = 'website', image = DEFAUL
     setMeta('name', 'twitter:card', 'summary_large_image')
     setMeta('name', 'twitter:title', title)
     setMeta('name', 'twitter:description', description)
-    setMeta('name', 'twitter:image', image === DEFAULT_IMAGE ? `${SITE.url}/twitter-image.png` : image)
+    setMeta('name', 'twitter:image', image === DEFAULT_IMAGE ? `${SITE.url}/twitter-card-v2.png` : image)
 
     document.head.querySelectorAll('script[data-seo-ld]').forEach((n) => n.remove())
     const items = JSON.parse(ldKey) as Record<string, unknown>[]

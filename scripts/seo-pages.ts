@@ -160,7 +160,7 @@ const pages: Page[] = [
         dateModified: p.updated ?? p.date,
         keywords: p.keywords.join(', '),
         articleSection: p.tag,
-        image: `${SITE.url}/og-image.png`,
+        image: `${SITE.url}/og-card-v2.png`,
         mainEntityOfPage: `${SITE.url}/blog/${p.slug}/`,
         author: { '@type': 'Organization', name: SITE.name, url: SITE.url },
         publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url, logo: { '@type': 'ImageObject', url: `${SITE.url}/icon-512.png` } },
