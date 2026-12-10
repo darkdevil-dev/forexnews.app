@@ -9,6 +9,8 @@ export interface FullBadge extends Badge {
   height?: number
   /** Extra attributes the directory checks for, such as data-* markers. */
   attrs?: Record<string, string>
+  /** Inline style written on the img tag in the raw HTML block. */
+  imgStyle?: string
 }
 
 /**
@@ -40,7 +42,7 @@ export const EXTRA_BADGES: FullBadge[] = [
     width: 250,
     height: 54,
   },
-  { href: 'https://www.seewhatnewai.com/', label: 'Listed on SeeWhatNewAI', rel: 'nofollow noopener' },
+  { href: 'https://www.seewhatnewai.com/', label: 'Listed on SeeWhatNewAI', img: 'https://www.seewhatnewai.com/badges/listed-light.svg', rel: 'nofollow noopener', width: 224, height: 64, imgStyle: 'max-width:100%;height:auto;' },
 ]
 
 /** Every badge shown in the footer, synced ones first, then the hand-added ones. */
@@ -54,7 +56,7 @@ export function badgeToHtml(b: FullBadge): string {
     .map(([k, v]) => ` ${k}="${esc(v)}"`)
     .join('')
   const size = b.width && b.height ? ` width="${b.width}" height="${b.height}"` : ''
-  const inner = b.img ? `<img src="${esc(b.img)}" alt="${esc(b.label)}"${size} />` : esc(b.label)
+  const inner = b.img ? `<img src="${esc(b.img)}" alt="${esc(b.label)}"${size}${b.imgStyle ? ` style="${esc(b.imgStyle)}"` : ''} />` : esc(b.label)
   return `<a href="${esc(b.href)}" target="_blank" rel="${esc(b.rel ?? 'noopener noreferrer')}"${extra}>${inner}</a>`
 }
 
