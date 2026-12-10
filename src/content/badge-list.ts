@@ -30,6 +30,14 @@ export const EXTRA_BADGES: FullBadge[] = [
   { href: 'https://aitoolcenter.com/', label: 'AI Tool Center' },
   { href: 'https://aitop10.tools/', label: 'AiTop10 Tools' },
   { href: 'https://launchstag.com', label: 'Featured on Launchstag', img: 'https://launchstag.com/badge-dark.svg', rel: 'noopener', width: 198, height: 62 },
+  {
+    href: 'https://startupbase.io/products/forex-news?utm_source=startupbase&utm_medium=badge&utm_campaign=launch-badge-dark',
+    label: 'Launched on StartupBase',
+    img: 'https://statics.startupbase.io/site/badges/launched-on-sb-dark.svg',
+    rel: 'noopener noreferrer',
+    height: 55,
+    imgStyle: 'height:55px;width:auto;',
+  },
   { href: 'https://tooldirs.com', label: 'Featured on ToolDirs', img: 'https://tooldirs.com/badge/badge_dark.svg', rel: 'noopener noreferrer', width: 200, height: 54 },
   {
     href: 'https://launchpadly.co/startup/forexnewsapp?ref=badge',
@@ -76,7 +84,7 @@ export function badgeToHtml(b: FullBadge): string {
   const extra = Object.entries(b.attrs ?? {})
     .map(([k, v]) => ` ${k}="${esc(v)}"`)
     .join('')
-  const size = b.width && b.height ? ` width="${b.width}" height="${b.height}"` : ''
+  const size = b.width && b.height ? ` width="${b.width}" height="${b.height}"` : b.height ? ` height="${b.height}"` : ''
   const inner = b.img ? `<img src="${esc(b.img)}" alt="${esc(b.label)}"${size}${b.imgStyle ? ` style="${esc(b.imgStyle)}"` : ''} />` : esc(b.label)
   return `<a href="${esc(href)}" target="_blank" rel="${esc(b.rel ?? 'noopener noreferrer')}"${extra}>${inner}</a>`
 }
