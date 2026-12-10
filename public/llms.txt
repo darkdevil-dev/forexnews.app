@@ -14,6 +14,7 @@ Forex News (https://forexnews.app/) is an Android app for currency traders who f
 ## Tools and reference
 
 - [Download the Forex News App for Android](https://forexnews.app/download-forex-news-app/): Download the Forex News app for Android. Live economic calendar, NFP, CPI and FOMC alerts, price alerts, calculators and a trade journal. Free on Google Play.
+- [Forex Questions Answered: 35 Quick Answers for Traders](https://forexnews.app/forex-faq/): Short, clear answers to common forex questions: pips, lots, spreads, NFP, CPI, FOMC, position size, risk to reward, market sessions and price alerts.
 - [Forex Economic Calendar for Android](https://forexnews.app/economic-calendar/): A forex economic calendar for Android with actual, forecast and previous values, impact levels, central bank decisions and alerts before NFP, CPI and FOMC.
 - [Forex Position Size Calculator](https://forexnews.app/position-size-calculator/): Free forex position size calculator. Enter your balance, risk percent and stop loss in pips to get the exact lot size, risk amount and units for any trade.
 - [Forex Risk to Reward Ratio Calculator](https://forexnews.app/risk-reward-calculator/): Free risk to reward calculator for forex. Enter entry, stop loss and take profit prices to see your ratio and the win rate you need to break even.

@@ -58,7 +58,7 @@ export function Footer() {
               <li><Link className={linkCls} to="/download-forex-news-app/">Download the app</Link></li>
               <li><Link className={linkCls} to="/blog/">Blog</Link></li>
               <li><Link className={linkCls} to="/contact/">Contact</Link></li>
-              <li><Link className={linkCls} to="/#faq">FAQ</Link></li>
+              <li><Link className={linkCls} to="/forex-faq/">Forex FAQ</Link></li>
             </ul>
           </nav>
 

@@ -1,6 +1,6 @@
 # Forex News
 
-The website for Forex News: Economic Calendar (forexnews.app). It has a landing page for the Android app, an About page, an economic calendar page, free tools (position size calculator, risk to reward calculator, live forex market hours map), a forex glossary of 66 terms, a blog with eight how-to guides, explainers and comparisons, legal pages (Privacy Policy, Terms of Service, Risk Disclaimer, Refund Policy, Delete account and data), a contact page, and an auto-scrolling row of directory badges in the footer.
+The website for Forex News: Economic Calendar (forexnews.app). It has a landing page for the Android app, an About page, an economic calendar page, free tools (position size calculator, risk to reward calculator, live forex market hours map), a forex glossary of 66 terms, a forex FAQ with 35 short answers, a blog with eight how-to guides, explainers and comparisons, legal pages (Privacy Policy, Terms of Service, Risk Disclaimer, Refund Policy, Delete account and data), a contact page, and an auto-scrolling row of directory badges in the footer.
 
 Built with [Arc Studio](https://studio.arc.io)
 

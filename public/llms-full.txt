@@ -2021,6 +2021,125 @@ No. It is a calendar, alert, calculator and journal app. You place trades with y
 
 ---
 
+# Forex Questions Answered: 35 Quick Answers for Traders
+
+URL: https://forexnews.app/forex-faq/
+
+Short, direct answers to the questions traders ask most about forex basics, the economic calendar, risk and the Forex News app. Each answer is written to stand on its own.
+
+## How to use this page
+
+The questions below cover forex basics, the economic calendar, risk and position size, and the Forex News app. Every question has a self-contained answer of a few sentences. For deeper explanations, follow the links to the [forex glossary](/forex-glossary/), the [economic calendar page](/economic-calendar/), the [position size calculator](/position-size-calculator/) and the [guides on the blog](/blog/). Trading carries risk, and nothing here is financial advice.
+
+## Frequently asked questions
+
+**What is forex trading?**
+Forex trading is buying one currency and selling another at the same time to profit from changes in their exchange rate. It happens in the global foreign exchange market, which runs 24 hours a day on weekdays. Trades are quoted in pairs such as EUR/USD, and most retail traders use leverage, which increases both profit and loss.
+
+**What is a currency pair?**
+A currency pair shows the price of one currency in terms of another. In EUR/USD the euro is the base currency and the US dollar is the quote currency, so a price of 1.1000 means one euro costs 1.10 dollars. Buying the pair means buying the base and selling the quote.
+
+**What is a pip in forex?**
+A pip is the standard unit used to measure a price move. For most pairs it is the fourth decimal place, 0.0001. For pairs quoted in Japanese yen it is the second decimal place, 0.01. A move of EUR/USD from 1.1000 to 1.1025 is 25 pips.
+
+**What is a lot in forex?**
+A lot is the size of a trade. One standard lot is 100,000 units of the base currency, a mini lot is 10,000 and a micro lot is 1,000. Lot size together with the pip value decides how much money each pip move is worth on your account.
+
+**What is the spread?**
+The spread is the difference between the buy price (ask) and the sell price (bid) of a pair. It is a trading cost you pay when you open a position. Spreads are usually smallest on major pairs during busy sessions and widen during news releases and when liquidity is thin.
+
+**What is leverage and is it dangerous?**
+Leverage lets you control a position larger than your deposit, for example 1:30 means a position worth 30 times your margin. It magnifies profits and losses equally, so it can wipe out an account quickly. Beginners usually do better with low effective leverage and a fixed risk per trade.
+
+**What is a stop loss?**
+A stop loss is an order that closes a trade automatically when price reaches a level you choose, limiting the loss on that trade. It should be placed where your trade idea is proven wrong, and your position size should then be calculated from that distance.
+
+**What are the major forex pairs?**
+The major pairs all include the US dollar and are the most traded: EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD and NZD/USD. They usually have the tightest spreads and the deepest liquidity, which makes them a common starting point.
+
+**Is forex trading risky?**
+Yes. Leveraged forex trading carries a high risk of loss and many retail traders lose money. Only trade with money you can afford to lose, use a stop loss on every trade, risk a small percentage per trade and practice on a demo account first. Nothing on this site is financial advice.
+
+**What is an economic calendar?**
+An economic calendar is a schedule of data releases and central bank events that can move currencies. Each entry shows the time, country, event name, expected impact and the previous, forecast and actual values. Traders use it to plan around volatile moments.
+
+**What do actual, forecast and previous mean on a calendar?**
+Previous is the last reported value, forecast is what analysts expect and actual is the number just released. Markets usually react to the surprise, which is the gap between actual and forecast, not to the number alone.
+
+**What does high impact news mean?**
+High impact news is a release that has historically moved prices a lot, such as nonfarm payrolls, CPI, GDP and central bank rate decisions. Calendars mark them with the highest impact level, often shown in red. Spreads widen and prices can jump around these events.
+
+**What is NFP in forex?**
+NFP stands for nonfarm payrolls, the monthly US report of how many jobs were added outside farming. It is published by the Bureau of Labor Statistics, usually on the first Friday of the month at 8:30 a.m. Eastern time, and often causes sharp moves in the US dollar.
+
+**What is CPI and why does it matter for forex?**
+CPI, the Consumer Price Index, measures how fast consumer prices rise. Central banks use inflation to decide interest rates, so CPI changes expectations about rates and moves currencies. Traders often watch core CPI, which excludes food and energy.
+
+**What is the FOMC?**
+The FOMC is the Federal Open Market Committee, the group inside the US Federal Reserve that sets the federal funds rate target. It meets eight times a year. The statement is released at 2:00 p.m. Eastern time and the chair holds a press conference 30 minutes later.
+
+**What does hawkish and dovish mean?**
+Hawkish means a central bank leans toward higher interest rates or tighter policy to fight inflation, which usually supports its currency. Dovish means it leans toward lower rates or looser policy to support growth, which usually weakens its currency.
+
+**How do I follow forex news in my own time zone?**
+Use a calendar that converts event times to your local time zone automatically, then filter by the currencies and impact levels you trade. Forex News does this on Android and also lets you choose any other time zone.
+
+**Should I trade during high impact news?**
+It is a personal choice. Volatility is high, spreads widen and stop losses can slip, so many traders reduce size, stay flat or wait a few minutes for the first spike to settle. Whatever you do, decide before the release and test the plan on a demo account.
+
+**How do I calculate position size in forex?**
+Divide the money you are willing to lose by the stop loss distance in pips times the pip value per lot. The money at risk is account balance times risk percent. For example, 1% of a 10,000 dollar account is 100 dollars, and with a 25 pip stop at 10 dollars per pip the size is 0.40 lots.
+
+**How much should I risk per trade?**
+Many traders keep risk between 0.5% and 2% of the account on each trade. The smaller the percentage, the more losses in a row you can survive, so the percentage matters more than any single trade. Choose a number you can follow every time.
+
+**What is a good risk to reward ratio?**
+There is no single best ratio. A ratio of 1:2 means you aim to win twice what you risk, so you break even if you win about one trade in three, before costs. Higher ratios need fewer wins but usually win less often, so test the combination with your own results.
+
+**What is the break even win rate?**
+The break even win rate is the share of trades you must win to cover your losses at a given risk to reward ratio. It equals 1 divided by 1 plus the ratio. At 1:1 it is 50%, at 1:2 it is about 33% and at 1:3 it is 25%, before spreads and commissions.
+
+**What is drawdown?**
+Drawdown is the fall in your account from a peak to a later low, shown as a percentage. A larger drawdown needs a larger gain to recover, so a 50% loss needs a 100% gain. Keeping risk per trade small is the main way to limit drawdown.
+
+**What is the value of a pip?**
+On pairs quoted in US dollars, one pip on a standard lot is worth 10 dollars, 1 dollar on a mini lot and 0.10 dollars on a micro lot. On other pairs the value depends on the quote currency and its exchange rate to your account currency, so use a pip value calculator.
+
+**Why keep a trade journal?**
+A journal records your entries, exits, size, reasons and results so you can find patterns in your behavior. Tracking win rate, profit factor and average win and loss shows what really works. Traders who review a journal often find mistakes that charts alone do not show.
+
+**What is profit factor?**
+Profit factor is gross profit divided by gross loss over a set of trades. A value above 1 means the trades made money overall, and below 1 means they lost. It should be read alongside the number of trades, because a few lucky trades can inflate it.
+
+**What is the best way to get alerts before NFP, CPI and FOMC?**
+Use a calendar app that can alarm you before high impact events in the countries you trade. Forex News on Android sends a notification before the release and another when the actual number is out, and lets you add an alarm to a single event such as NFP or the FOMC decision.
+
+**Is there a forex economic calendar app for Android?**
+Yes. Forex News: Economic Calendar is a free Android app on Google Play with a live calendar, release alerts, price alerts, AI summaries, a market session map, trading calculators and a trade journal. It needs Android 8.0 or higher and contains ads and optional in-app purchases.
+
+**How do I set a gold price alert?**
+Open a price alert in your app, choose XAU/USD, pick Crosses Above or Crosses Below and enter the level. Forex News supports gold, silver, EUR/USD, WTI crude oil, Bitcoin and other instruments, and sends a push notification when the level trades. Choose levels from recent highs, lows and round numbers.
+
+**When are the best times to trade forex?**
+Liquidity is highest when the London and New York sessions overlap, roughly 13:00 to 17:00 UTC, and spreads are usually tighter then. The Tokyo and London overlap is shorter, and the Sydney and Tokyo sessions suit yen and Australian dollar pairs. Exact UTC hours shift with daylight saving.
+
+**What are the forex trading sessions?**
+The four sessions are Sydney, Tokyo, London and New York. Typical hours in UTC are Sydney 22:00 to 07:00, Tokyo 00:00 to 09:00, London 08:00 to 17:00 and New York 13:00 to 22:00. The market is open continuously from Sunday evening to Friday evening New York time.
+
+**Does Forex News give trade signals or financial advice?**
+No. Forex News provides a calendar, alerts, calculators and educational content. AI summaries and verdicts explain data and market bias but are not personal advice, and data comes from third parties and can be delayed or revised, so confirm important numbers with the official source.
+
+**Is Forex News free?**
+The app is free to download and use, with ads and optional in-app purchases. Google Play lists the purchases in India from 99 to 999 rupees per item, and prices vary by region. The calculators and guides on forexnews.app are free to use in your browser.
+
+**How do I delete my Forex News data?**
+Use the delete account page on forexnews.app, fill in the form with the email used to sign in and choose what to delete, or email the support address shown on the contact page. Include your device model if you want push notification data removed too.
+
+**Which languages and themes does the app support?**
+Forex News is available in English, Spanish, French, German, Japanese and Arabic, with light, dark and AMOLED themes. It also offers a home screen widget that shows the next economic events and follows your impact filter.
+
+---
+
 # Forex Economic Calendar for Android
 
 URL: https://forexnews.app/economic-calendar/
