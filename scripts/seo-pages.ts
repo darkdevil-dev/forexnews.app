@@ -9,12 +9,18 @@ import { badgesBlockHtml } from '../src/content/badge-list'
 import { FAQS } from '../src/content/faqs'
 import { GLOSSARY, termSlug } from '../src/content/glossary'
 import { LANDING_PAGES } from '../src/content/landing'
+import { LANDING_SLUGS, LEGAL_SLUGS } from '../src/content/route-slugs'
 import { articleNode, PAGE_UPDATED } from '../src/content/landing/dates'
 import { BLOG_INDEX_TITLE, LEGAL_SEO_TITLES, pageTitle } from '../src/content/seo-titles'
 import { join } from 'node:path'
 import { POSTS } from '../src/content/blog'
 import { LEGAL_DOCS } from '../src/content/legal'
 import { SITE } from '../src/lib/site'
+
+const sameSet = (a: readonly string[], b: readonly string[]) => a.length === b.length && a.every((x) => b.includes(x))
+if (!sameSet(LANDING_SLUGS, LANDING_PAGES.map((p) => p.slug)) || !sameSet(LEGAL_SLUGS, LEGAL_DOCS.map((d) => d.slug))) {
+  throw new Error('src/content/route-slugs.ts is out of date: update LANDING_SLUGS and LEGAL_SLUGS to match src/content/landing and src/content/legal')
+}
 
 interface Page {
   path: string

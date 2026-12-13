@@ -1,14 +1,17 @@
+import { lazy, Suspense } from 'react'
+import { LazyOnVisible } from '@/components/LazyOnVisible'
 import { Hero } from '@/components/Hero'
 import { Capabilities } from '@/components/Capabilities'
 import { CalculatorPreview } from '@/components/CalculatorPreview'
 import { Sessions } from '@/components/Sessions'
 import { Reviews } from '@/components/Reviews'
 import { Stats } from '@/components/Stats'
-import { BlogTeaser } from '@/components/BlogTeaser'
 import { ToolsStrip } from '@/components/ToolsStrip'
 import { Faq } from '@/components/Faq'
 import { FAQS } from '@/content/faqs'
 import { Seo } from '@/lib/seo'
+
+const BlogTeaser = lazy(() => import('@/components/BlogTeaser').then((m) => ({ default: m.BlogTeaser })))
 
 export function Home() {
   return (
@@ -33,7 +36,11 @@ export function Home() {
         <Reviews />
         <Stats />
         <ToolsStrip />
-        <BlogTeaser />
+        <LazyOnVisible>
+          <Suspense fallback={<div className="min-h-[420px]" />}>
+            <BlogTeaser />
+          </Suspense>
+        </LazyOnVisible>
       </div>
       <Faq />
     </>

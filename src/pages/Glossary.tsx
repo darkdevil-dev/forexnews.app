@@ -30,7 +30,7 @@ export function Glossary() {
         ]}
       />
       <div className="mx-auto max-w-3xl">
-        <nav aria-label="Breadcrumb" className="text-sm font-medium text-[#89879a]">
+        <nav aria-label="Breadcrumb" className="text-sm font-medium text-[#5f5d76]">
           <Link to="/" className="hover:text-[#4f326c]">Home</Link> <span aria-hidden="true">/</span> <span className="text-[#4f326c]">Forex glossary</span>
         </nav>
         <p className="mt-5 text-xs font-bold uppercase tracking-[0.18em] text-[#4f326c]">Forex dictionary</p>
@@ -38,7 +38,7 @@ export function Glossary() {
         <p className="font-poppins mt-4 text-lg leading-relaxed text-[#596072]">
           Clear, short definitions of the terms you meet on the economic calendar and in your trading platform. The Forex News app includes the same dictionary on your phone.
         </p>
-        <p className="mt-3 text-sm font-medium text-[#89879a]">
+        <p className="mt-3 text-sm font-medium text-[#5f5d76]">
           Last updated <time dateTime={PAGE_UPDATED}>December 10, 2026</time>
         </p>
 
@@ -77,7 +77,7 @@ export function Glossary() {
         </aside>
 
         <nav className="mt-12" aria-label="Keep going">
-          <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-[#89879a]">Keep going</p>
+          <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-[#5f5d76]">Keep going</p>
           <ul className="flex flex-wrap gap-2">
             {[
               { label: 'Forex economic calendar', to: '/economic-calendar/' },

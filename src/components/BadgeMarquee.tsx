@@ -26,7 +26,7 @@ export function BadgeMarquee() {
   return (
     <div className="mx-auto w-full max-w-6xl px-6 sm:px-8">
       <div className="mb-4 flex items-center gap-3">
-        <h2 className="text-[11px] font-semibold uppercase tracking-[0.14em] text-white/45">Featured in</h2>
+        <h2 className="text-[11px] font-semibold uppercase tracking-[0.14em] text-white/75">Featured in</h2>
         <span className="h-px flex-1 bg-white/10" aria-hidden="true" />
       </div>
       <div

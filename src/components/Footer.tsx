@@ -3,8 +3,8 @@ import { SITE } from '@/lib/site'
 import { Logo } from '@/components/Logo'
 import { BadgeMarquee } from '@/components/BadgeMarquee'
 
-const linkCls = 'text-[13px] text-white/55 transition-colors hover:text-white/90'
-const headCls = 'mb-4 text-[11px] font-semibold uppercase tracking-[0.14em] text-white/35'
+const linkCls = 'text-[13px] text-white/75 transition-colors hover:text-white/90'
+const headCls = 'mb-4 text-[11px] font-semibold uppercase tracking-[0.14em] text-white/75'
 
 const XIcon = ({ className = 'h-[18px] w-[18px]' }: { className?: string }) => (
   <svg viewBox="0 0 24 24" aria-hidden="true" className={className} fill="currentColor">
@@ -34,11 +34,11 @@ export function Footer() {
               <Link to="/" aria-label="Forex News home">
                 <Logo />
               </Link>
-              <p className="mt-2 text-center text-xs leading-relaxed text-white/45 md:text-left">{SITE.tagline}</p>
+              <p className="mt-2 text-center text-xs leading-relaxed text-white/75 md:text-left">{SITE.tagline}</p>
               <a href={`mailto:${SITE.email}`} className={`${linkCls} mt-1`}>
                 {SITE.email}
               </a>
-              <p className="mt-1 text-center text-xs leading-relaxed text-white/35">© 2026 {SITE.name}. All rights reserved.</p>
+              <p className="mt-1 text-center text-xs leading-relaxed text-white/75">© 2026 {SITE.name}. All rights reserved.</p>
               <a
                 href={SITE.x}
                 target="_blank"
@@ -99,7 +99,7 @@ export function Footer() {
           </nav>
         </div>
 
-        <p className="mt-10 text-center text-[11px] leading-relaxed text-white/30">
+        <p className="mt-10 text-center text-[11px] leading-relaxed text-white/75">
           Forex News provides information and analysis for education only. It is not financial advice. Trading carries risk.
         </p>
       </div>

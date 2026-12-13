@@ -63,7 +63,7 @@ export function BlogIndex() {
               <div className="flex flex-wrap items-center gap-2">
                 <KindBadge kind={p.kind} />
                 <span className="rounded-full border border-[#151723]/10 px-3 py-1 text-[11px] font-semibold text-[#596072]">{p.tag}</span>
-                <span className="text-xs font-semibold text-[#89879a]">{p.kind} · {readMinutes(p.body)} min read</span>
+                <span className="text-xs font-semibold text-[#5f5d76]">{p.kind} · {readMinutes(p.body)} min read</span>
               </div>
               <h2 className="font-sora mt-4 text-2xl font-semibold leading-snug tracking-[-0.025em] text-[#151723] sm:text-[1.75rem]">{p.title}</h2>
               <p className="font-poppins mt-3 text-[15px] leading-7 text-[#596072]">{p.description}</p>

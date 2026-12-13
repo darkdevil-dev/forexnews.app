@@ -61,7 +61,7 @@ export function Sessions() {
           className="mx-auto mt-10 max-w-5xl rounded-[12px] border border-white/80 bg-white/85 p-5 shadow-[0_14px_36px_rgba(21,23,35,0.06)] sm:p-8"
         >
           <div className="mb-5 flex items-center justify-between">
-            <p className="text-xs font-semibold uppercase tracking-widest text-gray-400">Current time (UTC)</p>
+            <p className="text-xs font-semibold uppercase tracking-widest text-gray-600">Current time (UTC)</p>
             <p className="font-poppins text-xl font-bold tabular-nums text-[#151723]">
               {hh}:{mm}
             </p>
@@ -91,7 +91,7 @@ export function Sessions() {
                         />
                       ))}
                     </div>
-                    <span className="hidden w-16 shrink-0 text-right text-xs font-medium tabular-nums text-gray-400 sm:block">
+                    <span className="hidden w-16 shrink-0 text-right text-xs font-medium tabular-nums text-gray-600 sm:block">
                       {String(s.start).padStart(2, '0')}-{String(s.end).padStart(2, '0')}
                     </span>
                   </div>
@@ -106,12 +106,12 @@ export function Sessions() {
             </div>
           </div>
 
-          <div className="ml-24 mt-3 flex justify-between pr-0 text-[10px] font-medium tabular-nums text-gray-400 sm:ml-28 sm:mr-[4.75rem]">
+          <div className="ml-24 mt-3 flex justify-between pr-0 text-[10px] font-medium tabular-nums text-gray-600 sm:ml-28 sm:mr-[4.75rem]">
             {['00', '06', '12', '18', '24'].map((t) => (
               <span key={t}>{t}</span>
             ))}
           </div>
-          <p className="mt-4 text-xs text-gray-400">Session hours are typical UTC windows and shift with daylight saving.</p>
+          <p className="mt-4 text-xs text-gray-600">Session hours are typical UTC windows and shift with daylight saving.</p>
         </motion.div>
       </div>
     </section>

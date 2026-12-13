@@ -7,7 +7,7 @@ const PIP_VALUE_PER_LOT = 10 // USD per pip per standard lot, USD-quoted pairs s
 function Field({ label, suffix, value, onChange }: { label: string; suffix: string; value: string; onChange: (v: string) => void }) {
   return (
     <label className="relative z-0 flex flex-col justify-between rounded-[12px] border border-gray-200 bg-[#f8f9fa] p-4 md:rounded-[24px] md:p-5 lg:p-6">
-      <span className="flex items-center gap-1.5 text-[10px] font-semibold text-gray-500 sm:text-xs lg:gap-2 lg:text-sm">
+      <span className="flex items-center gap-1.5 text-[10px] font-semibold text-gray-600 sm:text-xs lg:gap-2 lg:text-sm">
         <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 shadow-[0_0_8px_rgba(16,185,129,0.5)] lg:h-2 lg:w-2" /> {label}
       </span>
       <span className="mt-2 flex h-[48px] items-center rounded-full border border-gray-200 bg-white px-4 sm:h-[46px] lg:mt-3 lg:h-[60px] lg:px-6">
@@ -18,7 +18,7 @@ function Field({ label, suffix, value, onChange }: { label: string; suffix: stri
           onChange={(e) => onChange(e.target.value.replace(/[^0-9.]/g, ''))}
           className="w-full bg-transparent text-[16px] font-medium tabular-nums text-gray-800 outline-none sm:text-[20px] lg:text-[26px]"
         />
-        <span className="ml-2 shrink-0 text-xs font-bold text-gray-400 lg:text-sm">{suffix}</span>
+        <span className="ml-2 shrink-0 text-xs font-bold text-gray-600 lg:text-sm">{suffix}</span>
       </span>
     </label>
   )
@@ -77,7 +77,7 @@ export function CalculatorPreview() {
                 key={s.label}
                 className="flex flex-1 flex-col items-center rounded-[6px] border border-gray-100 bg-white p-4 shadow-[0_8px_30px_rgba(0,0,0,0.04)] lg:items-start lg:p-8"
               >
-                <p className="mb-1 text-center text-[10px] font-semibold uppercase tracking-widest text-gray-400 sm:mb-2 sm:text-xs lg:text-left">{s.label}</p>
+                <p className="mb-1 text-center text-[10px] font-semibold uppercase tracking-widest text-gray-600 sm:mb-2 sm:text-xs lg:text-left">{s.label}</p>
                 <span className={`font-poppins text-xl font-bold sm:text-3xl ${s.color}`}>{s.value}</span>
               </div>
             ))}
@@ -105,9 +105,9 @@ export function CalculatorPreview() {
               <div className="rounded-[12px] border border-[#9b8cff]/40 bg-[#9b8cff]/10 p-4 md:rounded-[24px] lg:p-6">
                 <p className="text-[10px] font-semibold uppercase tracking-widest text-[#4f326c] sm:text-xs">Suggested position size</p>
                 <p className="font-poppins mt-1 text-3xl font-bold tabular-nums text-[#151723] lg:text-5xl">
-                  {valid ? lots.toFixed(2) : '--'} <span className="text-base font-semibold text-gray-500 lg:text-xl">lots</span>
+                  {valid ? lots.toFixed(2) : '--'} <span className="text-base font-semibold text-gray-600 lg:text-xl">lots</span>
                 </p>
-                <p className="mt-2 text-xs text-gray-500">
+                <p className="mt-2 text-xs text-gray-600">
                   Risking {valid ? `$${riskAmount.toFixed(2)}` : '--'}. Assumes $10 per pip per standard lot (USD-quoted pairs such as EUR/USD).
                 </p>
               </div>

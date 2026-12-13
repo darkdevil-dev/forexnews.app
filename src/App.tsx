@@ -1,17 +1,17 @@
-import { useEffect } from 'react'
+import { lazy, Suspense, useEffect } from 'react'
 import { BrowserRouter, Outlet, Route, Routes, useLocation } from 'react-router-dom'
 import { Header } from '@/components/Header'
 import { Footer } from '@/components/Footer'
 import { Home } from '@/pages/Home'
-import { BlogIndex } from '@/pages/BlogIndex'
-import { BlogPost } from '@/pages/BlogPost'
-import { Contact } from '@/pages/Contact'
-import { LegalPage } from '@/pages/LegalPage'
-import { NotFound } from '@/pages/NotFound'
-import { LandingPage } from '@/pages/LandingPage'
-import { Glossary } from '@/pages/Glossary'
-import { LEGAL_DOCS } from '@/content/legal'
-import { LANDING_PAGES } from '@/content/landing'
+import { LANDING_SLUGS, LEGAL_SLUGS } from '@/content/route-slugs'
+
+const BlogIndex = lazy(() => import('@/pages/BlogIndex').then((m) => ({ default: m.BlogIndex })))
+const BlogPost = lazy(() => import('@/pages/BlogPost').then((m) => ({ default: m.BlogPost })))
+const Contact = lazy(() => import('@/pages/Contact').then((m) => ({ default: m.Contact })))
+const LegalPage = lazy(() => import('@/pages/LegalPage').then((m) => ({ default: m.LegalPage })))
+const LandingPage = lazy(() => import('@/pages/LandingPage').then((m) => ({ default: m.LandingPage })))
+const Glossary = lazy(() => import('@/pages/Glossary').then((m) => ({ default: m.Glossary })))
+const NotFound = lazy(() => import('@/pages/NotFound').then((m) => ({ default: m.NotFound })))
 
 /** Scrolls to a #hash target after navigation, or to the top of the page. */
 function ScrollManager() {
@@ -33,7 +33,9 @@ function Layout() {
       <ScrollManager />
       <Header />
       <main className="flex-1 bg-[#f1f2f4] [&:has(>section.relative:first-child)]:bg-white">
-        <Outlet />
+        <Suspense fallback={<div className="min-h-[70vh]" aria-busy="true" />}>
+          <Outlet />
+        </Suspense>
       </main>
       <Footer />
     </div>
@@ -50,11 +52,11 @@ export default function App() {
           <Route path="blog/:slug" element={<BlogPost />} />
           <Route path="contact" element={<Contact />} />
           <Route path="forex-glossary" element={<Glossary />} />
-          {LANDING_PAGES.map((p) => (
-            <Route key={p.slug} path={p.slug} element={<LandingPage slug={p.slug} />} />
+          {LANDING_SLUGS.map((slug) => (
+            <Route key={slug} path={slug} element={<LandingPage slug={slug} />} />
           ))}
-          {LEGAL_DOCS.map((d) => (
-            <Route key={d.slug} path={d.slug} element={<LegalPage slug={d.slug} />} />
+          {LEGAL_SLUGS.map((slug) => (
+            <Route key={slug} path={slug} element={<LegalPage slug={slug} />} />
           ))}
           <Route path="*" element={<NotFound />} />
         </Route>

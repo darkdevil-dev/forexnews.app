@@ -16,7 +16,7 @@ export function HeroCard({ className = '' }: { className?: string }) {
         <div className="mx-auto mt-[17%] h-[7%] w-[78%] rounded-full bg-gray-200" />
         <div className="mx-[5%] mt-[7%] flex text-center text-[clamp(7px,1.45vw,11px)] font-bold uppercase tracking-wide">
           <span className="flex-1 border-b-[3px] border-[#1b1b2a] pb-[3%] text-[#1b1b2a]">Calendar</span>
-          <span className="flex-1 border-b-[3px] border-gray-200 pb-[3%] text-gray-400">Alerts</span>
+          <span className="flex-1 border-b-[3px] border-gray-200 pb-[3%] text-gray-600">Alerts</span>
         </div>
         <ul className="mx-[5%] mt-[5%] space-y-[4.5%]">
           {ROWS.map((r) => (
@@ -30,14 +30,14 @@ export function HeroCard({ className = '' }: { className?: string }) {
                 <span className="block text-[clamp(9px,1.9vw,14px)] font-extrabold text-[#0e0e18]">{r.event}</span>
                 <span className="mt-[6%] block h-[clamp(5px,1vw,8px)] w-[52%] rounded-full bg-gray-200/80" />
               </span>
-              <span className="flex items-center gap-1 text-[clamp(8px,1.7vw,13px)] font-semibold text-gray-500">
+              <span className="flex items-center gap-1 text-[clamp(8px,1.7vw,13px)] font-semibold text-gray-600">
                 <i className={`size-[clamp(5px,1vw,8px)] rounded-full ${r.dot}`} />
                 {r.impact}
               </span>
             </li>
           ))}
         </ul>
-        <p className="mt-[5%] flex items-center justify-center gap-1 text-[clamp(8px,1.8vw,13px)] font-semibold text-gray-500">
+        <p className="mt-[5%] flex items-center justify-center gap-1 text-[clamp(8px,1.8vw,13px)] font-semibold text-gray-600">
           More events <ChevronDown className="size-[clamp(8px,1.6vw,12px)]" aria-hidden="true" />
         </p>
       </div>
@@ -50,7 +50,7 @@ export function HeroCard({ className = '' }: { className?: string }) {
         className="absolute left-[2.5%] top-[3.5%] flex items-center gap-[3%] whitespace-nowrap rounded-[2em] border border-sky-300/80 bg-white/95 px-[3.5%] py-[1.9%] text-[clamp(8px,1.95vw,15px)] shadow-[0_10px_30px_rgba(60,120,230,0.18)]"
       >
         <Bell className="size-[1.9em] text-[#1a6bff]" strokeWidth={2.2} aria-hidden="true" />
-        <span className="font-medium text-gray-500">Alert set</span>
+        <span className="font-medium text-gray-600">Alert set</span>
         <span className="font-extrabold text-[#0e0e18]">NFP, 15 min before</span>
       </motion.div>
 
@@ -62,7 +62,7 @@ export function HeroCard({ className = '' }: { className?: string }) {
         className="absolute bottom-[8%] right-[0.5%] flex items-center gap-[3%] whitespace-nowrap rounded-[2em] border border-emerald-300/80 bg-white/95 px-[3.5%] py-[2.3%] text-[clamp(8px,1.95vw,15px)] shadow-[0_10px_30px_rgba(16,185,129,0.2)]"
       >
         <BadgeCheck className="size-[2.2em] text-emerald-500" strokeWidth={2.2} aria-hidden="true" />
-        <span className="font-medium text-gray-500">Released</span>
+        <span className="font-medium text-gray-600">Released</span>
         <span className="font-extrabold text-[#0e0e18]">CPI data is out</span>
       </motion.div>
     </div>

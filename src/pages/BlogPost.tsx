@@ -52,7 +52,7 @@ export function BlogPost() {
         ]}
       />
       <div className="mx-auto max-w-3xl">
-        <nav aria-label="Breadcrumb" className="flex min-h-[44px] flex-wrap items-center gap-2 text-sm font-semibold text-[#89879a]">
+        <nav aria-label="Breadcrumb" className="flex min-h-[44px] flex-wrap items-center gap-2 text-sm font-semibold text-[#5f5d76]">
           <Link to="/" className="hover:text-[#4f326c]">Home</Link>
           <span aria-hidden="true">/</span>
           <Link to="/blog/" className="hover:text-[#4f326c]">Blog</Link>
@@ -68,13 +68,13 @@ export function BlogPost() {
               <img src="/icon-192.png" alt="" width={32} height={32} className="size-8 rounded-full" />
               <span className="text-sm font-semibold text-[#151723]">Forex News team</span>
             </span>
-            <time dateTime={post.date} className="text-sm text-[#89879a]">{formatDate(post.date)}</time>
+            <time dateTime={post.date} className="text-sm text-[#5f5d76]">{formatDate(post.date)}</time>
             {post.updated && post.updated.slice(0, 10) !== post.date && (
-              <span className="text-sm text-[#89879a]">
+              <span className="text-sm text-[#5f5d76]">
                 Updated <time dateTime={post.updated}>{formatDate(post.updated)}</time>
               </span>
             )}
-            <span className="text-sm text-[#89879a]">{readMinutes(post.body)} min read</span>
+            <span className="text-sm text-[#5f5d76]">{readMinutes(post.body)} min read</span>
           </div>
           <div className="mt-4 flex flex-wrap gap-2">
             <KindBadge kind={post.kind} />
@@ -83,12 +83,12 @@ export function BlogPost() {
         </header>
 
         <nav aria-label="Table of contents" className="mt-8 rounded-[12px] border border-white/80 bg-white/70 p-5 sm:p-6">
-          <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#89879a]">In this guide</p>
+          <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#5f5d76]">In this guide</p>
           <ol className="mt-3 grid gap-x-8 gap-y-1 text-sm sm:grid-cols-2">
             {toc.map((t, i) => (
               <li key={t}>
                 <a href={`#${slugify(t)}`} className="flex min-h-[32px] items-center gap-2 font-medium text-[#4f326c] hover:text-[#6446d5]">
-                  <span className="text-[#89879a]">{i + 1}.</span>
+                  <span className="text-[#5f5d76]">{i + 1}.</span>
                   {t}
                 </a>
               </li>
@@ -114,7 +114,7 @@ export function BlogPost() {
               <details key={f.q} className="group rounded-[10px] border border-white/80 bg-white/85 shadow-sm">
                 <summary className="font-sora flex min-h-[56px] cursor-pointer list-none items-center justify-between gap-4 px-5 py-3 text-base font-semibold text-[#151723]">
                   {f.q}
-                  <ChevronDown size={20} className="shrink-0 text-[#89879a] transition-transform group-open:rotate-180" aria-hidden="true" />
+                  <ChevronDown size={20} className="shrink-0 text-[#5f5d76] transition-transform group-open:rotate-180" aria-hidden="true" />
                 </summary>
                 <p className="font-poppins px-5 pb-5 text-[15px] leading-7 text-[#596072]">{f.a}</p>
               </details>
@@ -130,7 +130,7 @@ export function BlogPost() {
           </a>
         </aside>
 
-        <p className="font-poppins mt-6 text-xs leading-relaxed text-[#89879a]">
+        <p className="font-poppins mt-6 text-xs leading-relaxed text-[#5f5d76]">
           This guide is for education only and is not financial advice. Trading leveraged products involves a high risk of loss. Read the <Link to="/risk-disclaimer/" className="underline">Risk Disclaimer</Link>.
         </p>
 

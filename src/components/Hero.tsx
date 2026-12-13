@@ -28,10 +28,10 @@ function ForexFor() {
       <p className="font-chango flex h-12 flex-none items-center text-[clamp(0.86rem,1.55vw,1.55rem)] font-normal leading-none text-[#1b1b2a]">
         Forex News For
       </p>
-      <div className="relative flex h-12 min-w-max flex-none items-center overflow-visible" aria-label="Forex News focus areas">
+      <div className="relative flex h-12 min-w-max flex-none items-center overflow-visible" role="group" aria-label="Forex News focus areas">
         <span
           key={FOCUS[index]}
-          className="font-chango word-enter flex h-12 items-center whitespace-nowrap text-[clamp(1.15rem,3vw,1.85rem)] leading-none text-[#9b8cff]"
+          className="font-chango word-enter flex h-12 items-center whitespace-nowrap text-[clamp(1.15rem,3vw,1.85rem)] leading-none text-[#7a5cf0]"
         >
           {FOCUS[index]}
         </span>

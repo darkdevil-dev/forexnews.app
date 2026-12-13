@@ -13,9 +13,9 @@ export function NumberField({ label, suffix, value, onChange, hint }: { label: s
           className="w-full bg-transparent text-base font-medium tabular-nums text-gray-800 outline-none"
           aria-label={label}
         />
-        {suffix && <span className="ml-2 shrink-0 text-xs font-bold text-gray-400">{suffix}</span>}
+        {suffix && <span className="ml-2 shrink-0 text-xs font-bold text-gray-600">{suffix}</span>}
       </span>
-      {hint && <span className="text-xs text-[#89879a]">{hint}</span>}
+      {hint && <span className="text-xs text-[#5f5d76]">{hint}</span>}
     </label>
   )
 }

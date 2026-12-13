@@ -30,7 +30,7 @@ export function PositionSizeTool() {
         <ResultCard label="Units" value={valid ? fmt(lots * 100000, 0) : '--'} sub="Base currency units" />
         <ResultCard label="Money at risk" value={valid ? `$${fmt(riskAmount)}` : '--'} sub="If the stop loss is hit" />
       </div>
-      {!valid && <p className="mt-3 text-sm text-[#89879a]">Enter values above zero in every field to see the result.</p>}
+      {!valid && <p className="mt-3 text-sm text-[#5f5d76]">Enter values above zero in every field to see the result.</p>}
     </ToolShell>
   )
 }

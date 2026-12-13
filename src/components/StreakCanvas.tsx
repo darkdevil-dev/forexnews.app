@@ -138,10 +138,19 @@ export function StreakCanvas({ className }: { className?: string }) {
       draw(0)
     }
 
+    // Draw at a lower frame rate on small screens and pause while the hero is off screen to keep the main thread free.
+    const gap = window.innerWidth < 768 ? 45 : 0
+    const state = { last: 0, visible: true }
     const tick = (now: number) => {
-      draw((((now - start) / 1000) % 10) / 10)
       loop.id = requestAnimationFrame(tick)
+      if (!state.visible || now - state.last < gap) return
+      state.last = now
+      draw((((now - start) / 1000) % 10) / 10)
     }
+    const io = new IntersectionObserver((entries) => {
+      state.visible = entries.some((e) => e.isIntersecting)
+    })
+    io.observe(canvas)
 
     const observer = new ResizeObserver(resize)
     observer.observe(canvas)
@@ -149,6 +158,7 @@ export function StreakCanvas({ className }: { className?: string }) {
     if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) loop.id = requestAnimationFrame(tick)
 
     return () => {
+      io.disconnect()
       cancelAnimationFrame(loop.id)
       observer.disconnect()
     }

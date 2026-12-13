@@ -41,13 +41,13 @@ export function LandingPage({ slug }: { slug: string }) {
         ]}
       />
       <div className="mx-auto max-w-3xl">
-        <nav aria-label="Breadcrumb" className="text-sm font-medium text-[#89879a]">
+        <nav aria-label="Breadcrumb" className="text-sm font-medium text-[#5f5d76]">
           <Link to="/" className="hover:text-[#4f326c]">Home</Link> <span aria-hidden="true">/</span> <span className="text-[#4f326c]">{page.title}</span>
         </nav>
         <p className="mt-5 text-xs font-bold uppercase tracking-[0.18em] text-[#4f326c]">{page.eyebrow}</p>
         <h1 className="font-englebert mt-3 text-4xl font-medium leading-[1.05] tracking-tight text-[#151723] sm:text-5xl">{page.title}</h1>
         <p className="font-poppins mt-4 text-lg leading-relaxed text-[#596072]">{page.intro}</p>
-        <p className="mt-3 text-sm font-medium text-[#89879a]">
+        <p className="mt-3 text-sm font-medium text-[#5f5d76]">
           Last updated <time dateTime={PAGE_UPDATED}>December 10, 2026</time>
         </p>
 
@@ -74,7 +74,7 @@ export function LandingPage({ slug }: { slug: string }) {
               <details key={f.q} className="group rounded-[10px] border border-white/80 bg-white/85 shadow-sm">
                 <summary className="font-sora flex min-h-[56px] cursor-pointer list-none items-center justify-between gap-4 px-5 py-3 text-base font-semibold text-[#151723]">
                   {f.q}
-                  <ChevronDown size={20} className="shrink-0 text-[#89879a] transition-transform group-open:rotate-180" aria-hidden="true" />
+                  <ChevronDown size={20} className="shrink-0 text-[#5f5d76] transition-transform group-open:rotate-180" aria-hidden="true" />
                 </summary>
                 <p className="font-poppins px-5 pb-5 text-[15px] leading-7 text-[#596072]">{f.a}</p>
               </details>
@@ -91,7 +91,7 @@ export function LandingPage({ slug }: { slug: string }) {
         </aside>
 
         <nav className="mt-12" aria-label="Keep going">
-          <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-[#89879a]">Keep going</p>
+          <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-[#5f5d76]">Keep going</p>
           <ul className="flex flex-wrap gap-2">
             {page.related.map((r) => (
               <li key={r.to}>

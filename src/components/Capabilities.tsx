@@ -132,7 +132,7 @@ export function Capabilities() {
                   <span className="grid size-11 place-items-center rounded-xl bg-[linear-gradient(135deg,#182680,#6f3867,#9b8cff)] text-white shadow-[0_8px_16px_rgba(79,50,108,0.24)]">
                     <p.icon size={20} aria-hidden="true" />
                   </span>
-                  <span className="text-xs font-bold tracking-[0.16em] text-[#89879a]">{String(i + 1).padStart(2, '0')}</span>
+                  <span className="text-xs font-bold tracking-[0.16em] text-[#5f5d76]">{String(i + 1).padStart(2, '0')}</span>
                 </div>
                 <h3 className="font-sora mt-7 text-xl font-semibold tracking-[-0.025em] text-[#151723]">{p.title}</h3>
                 <p className="mt-2 text-sm leading-6 text-[#596072]">{p.body}</p>

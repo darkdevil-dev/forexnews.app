@@ -20,7 +20,7 @@ export function Faq() {
           <h2 className="font-englebert mb-4 text-[3rem] font-medium leading-none tracking-tight text-gray-900 sm:text-[4rem] lg:text-[4.5rem]">
             Frequently Asked Questions
           </h2>
-          <p className="font-poppins mx-auto max-w-2xl text-lg text-gray-500 sm:text-xl">
+          <p className="font-poppins mx-auto max-w-2xl text-lg text-gray-600 sm:text-xl">
             Everything you need to know about Forex News.
           </p>
         </motion.div>
@@ -47,7 +47,7 @@ export function Faq() {
                   <ChevronDown
                     size={22}
                     aria-hidden="true"
-                    className={`shrink-0 text-gray-400 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`}
+                    className={`shrink-0 text-gray-600 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`}
                   />
                 </button>
                 <AnimatePresence initial={false}>

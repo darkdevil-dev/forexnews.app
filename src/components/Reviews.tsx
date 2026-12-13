@@ -47,7 +47,7 @@ export function Reviews() {
               transition={{ duration: 0.5, delay: i * 0.08 }}
               className="flex flex-col rounded-[8px] border border-white/80 bg-white/80 p-6 shadow-[0_14px_36px_rgba(21,23,35,0.06)]"
             >
-              <div className="flex gap-0.5 text-[#9b8cff]" aria-label="5 out of 5 stars">
+              <div className="flex gap-0.5 text-[#9b8cff]" role="img" aria-label="5 out of 5 stars">
                 {Array.from({ length: 5 }).map((_, s) => (
                   <Star key={s} size={16} fill="currentColor" aria-hidden="true" />
                 ))}
@@ -55,7 +55,7 @@ export function Reviews() {
               <blockquote className="font-poppins mt-4 flex-1 text-sm leading-6 text-[#596072]">{r.body}</blockquote>
               <figcaption className="mt-5">
                 <p className="font-sora text-sm font-semibold text-[#151723]">{r.name}</p>
-                <p className="text-xs text-gray-400">{r.date}</p>
+                <p className="text-xs text-gray-600">{r.date}</p>
               </figcaption>
             </motion.figure>
           ))}

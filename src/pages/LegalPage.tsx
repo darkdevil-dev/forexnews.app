@@ -26,7 +26,7 @@ export function LegalPage({ slug }: { slug: string }) {
         <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#4f326c]">Legal</p>
         <h1 className="font-englebert mt-3 text-4xl font-medium leading-[1.05] tracking-tight text-[#151723] sm:text-5xl">{doc.title}</h1>
         <p className="font-poppins mt-4 text-lg leading-relaxed text-[#596072]">{doc.intro}</p>
-        {doc.updated && <p className="mt-3 text-sm font-medium text-[#89879a]">Last updated {doc.updated}</p>}
+        {doc.updated && <p className="mt-3 text-sm font-medium text-[#5f5d76]">Last updated {doc.updated}</p>}
 
         <div className="mt-10 rounded-[12px] border border-white/80 bg-white/85 p-6 shadow-[0_14px_36px_rgba(21,23,35,0.06)] sm:p-10">
           <Markdown source={doc.body} />
@@ -35,7 +35,7 @@ export function LegalPage({ slug }: { slug: string }) {
         {doc.slug === 'delete-account' && <DeleteAccountForm />}
 
         <nav className="mt-10" aria-label="Other legal pages">
-          <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-[#89879a]">More legal information</p>
+          <p className="mb-3 text-xs font-bold uppercase tracking-[0.16em] text-[#5f5d76]">More legal information</p>
           <ul className="flex flex-wrap gap-2">
             {LEGAL_DOCS.filter((d) => d.slug !== doc.slug).map((d) => (
               <li key={d.slug}>

@@ -31,7 +31,7 @@ export function PipValueTool() {
             <option value="0.0001">0.0001 (most pairs, such as EUR/USD)</option>
             <option value="0.01">0.01 (pairs with JPY, such as USD/JPY)</option>
           </select>
-          <span className="text-xs text-[#89879a]">Check the pip size your broker uses for the pair.</span>
+          <span className="text-xs text-[#5f5d76]">Check the pip size your broker uses for the pair.</span>
         </label>
         <label className="flex flex-col gap-2 sm:col-span-2">
           <span className="text-sm font-semibold text-[#25253d]">Your account currency compared with the pair</span>
