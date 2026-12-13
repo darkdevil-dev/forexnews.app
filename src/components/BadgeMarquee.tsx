@@ -1,13 +1,14 @@
 import { useLocation } from 'react-router-dom'
 import { ALL_BADGES, type FullBadge } from '@/content/badge-list'
 
-function BadgeItem({ badge, home }: { badge: FullBadge; home: boolean }) {
+function BadgeItem({ badge, home, hidden }: { badge: FullBadge; home: boolean; hidden?: boolean }) {
   return (
     <a
       href={home ? (badge.homeHref ?? badge.href) : badge.href}
       target="_blank"
       rel={badge.rel ?? 'noopener noreferrer'}
       aria-label={badge.label}
+      tabIndex={hidden ? -1 : undefined}
       {...badge.attrs}
       className="flex min-h-[46px] shrink-0 items-center justify-center rounded-[7px] bg-white px-3 py-1.5 text-[13px] font-semibold text-[#27203b] shadow-sm transition-transform hover:-translate-y-0.5"
     >
@@ -40,7 +41,7 @@ export function BadgeMarquee() {
           {[0, 1].map((copy) => (
             <div key={copy} className="flex shrink-0 gap-4" aria-hidden={copy === 1 ? true : undefined}>
               {ALL_BADGES.map((b) => (
-                <BadgeItem key={`${copy}-${b.href}`} badge={b} home={home} />
+                <BadgeItem key={`${copy}-${b.href}`} badge={b} home={home} hidden={copy === 1} />
               ))}
             </div>
           ))}

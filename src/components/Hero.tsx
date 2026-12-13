@@ -83,7 +83,7 @@ export function Hero() {
 
       <div className="relative z-10 flex flex-1 flex-col items-center justify-start px-6 pb-10 pt-6 sm:px-10 sm:pb-20 sm:pt-14">
         <motion.div
-          initial={{ opacity: 0, y: 22 }}
+          initial={{ opacity: 1, y: 22 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.65, delay: 0.1, ease: [0.25, 0.1, 0.25, 1] }}
           className="relative z-10 mx-auto mb-6 max-w-5xl text-center sm:mb-16 lg:mb-10"
@@ -99,7 +99,7 @@ export function Hero() {
 
         <div className="relative z-10 mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-4 lg:grid-cols-2 lg:gap-16">
           <motion.div
-            initial={{ opacity: 0, x: -20 }}
+            initial={{ opacity: 1, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
             className="flex flex-col items-center text-center lg:items-start lg:text-left"
@@ -113,7 +113,7 @@ export function Hero() {
             </h2>
 
             <motion.div
-              initial={{ opacity: 0, y: 14 }}
+              initial={{ opacity: 1, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.3 }}
               className="-mt-1 mb-2 flex w-full items-center justify-center md:hidden"
@@ -122,7 +122,7 @@ export function Hero() {
             </motion.div>
 
             <motion.div
-              initial={{ opacity: 0, y: 15 }}
+              initial={{ opacity: 1, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 0.4 }}
               className="flex w-full items-center justify-center pt-2 sm:pt-8 lg:justify-start"
@@ -141,7 +141,7 @@ export function Hero() {
           </motion.div>
 
           <motion.div
-            initial={{ opacity: 0, x: 20 }}
+            initial={{ opacity: 1, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
             className="relative hidden h-[380px] w-full items-center justify-center lg:flex lg:h-[550px]"
