@@ -84,6 +84,7 @@ export const EXTRA_BADGES: FullBadge[] = [
 const PENDING_LISTINGS: Record<string, string> = {
   'https://tools.cafe/p/forexnews-app': 'https://tools.cafe',
   'https://ufind.best/products/forexnewsapp': 'https://ufind.best',
+  'https://www.codehype.ai/product/forexnews-app?utm_source=codehype_badge': 'https://www.codehype.ai',
 }
 
 const withPending = (b: FullBadge): FullBadge => {
