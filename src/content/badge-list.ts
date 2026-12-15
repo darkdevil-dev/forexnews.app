@@ -46,6 +46,15 @@ export const EXTRA_BADGES: FullBadge[] = [
     width: 212,
     height: 55,
   },
+  {
+    href: 'https://www.codehype.ai/product/forexnews-app?utm_source=codehype_badge',
+    label: 'Featured on CodeHype',
+    img: 'https://www.codehype.ai/badges/forexnews-app.svg?variant=find-us&v=20',
+    rel: 'noopener noreferrer',
+    width: 180,
+    height: 65,
+    imgStyle: 'display:inline-block;border:0;width:100%;max-width:180px;height:auto;max-height:65px;',
+  },
   { href: 'https://tooldirs.com', label: 'Featured on ToolDirs', img: 'https://tooldirs.com/badge/badge_dark.svg', rel: 'noopener noreferrer', width: 200, height: 54 },
   {
     href: 'https://launchpadly.co/startup/forexnewsapp?ref=badge',
