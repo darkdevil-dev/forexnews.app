@@ -109,6 +109,7 @@ export const EXTRA_BADGES: FullBadge[] = [
   { href: 'https://www.listbulb.com/tools/forexnews', label: 'Featured on ListBulb', img: 'https://www.listbulb.com/featured-on-listbulb-light.svg', rel: 'noopener', height: 240 },
   { href: 'https://www.submithunt.com', label: 'Featured on Submit Hunt', img: 'https://www.submithunt.com/badge-light.svg', rel: 'noopener', width: 220, height: 48 },
   { href: 'https://shipstry.com/', label: 'Featured on Shipstry', img: 'https://shipstry.com/badges/featured.svg', rel: 'noopener noreferrer', width: 220, height: 52 },
+  { href: 'https://productfame.com/', label: 'Featured on ProductFame', img: 'https://productfame.com/badges/featured-light.svg', rel: 'noopener noreferrer', width: 245, height: 54 },
   { href: 'https://tooldirs.com', label: 'Featured on ToolDirs', img: 'https://tooldirs.com/badge/badge_dark.svg', rel: 'noopener noreferrer', width: 200, height: 54 },
   {
     href: 'https://launchpadly.co/startup/forexnewsapp?ref=badge',
