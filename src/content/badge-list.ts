@@ -55,6 +55,13 @@ export const EXTRA_BADGES: FullBadge[] = [
     height: 65,
     imgStyle: 'display:inline-block;border:0;width:100%;max-width:180px;height:auto;max-height:65px;',
   },
+  {
+    href: 'https://agentlocker.ai/agent/forexnews-app',
+    label: 'Listed on AgentLocker',
+    img: 'https://agentlocker.ai/static/img/badges/agentlocker-badge-dark.png',
+    rel: 'noopener',
+    imgStyle: 'width: 220px; height: auto;',
+  },
   { href: 'https://tooldirs.com', label: 'Featured on ToolDirs', img: 'https://tooldirs.com/badge/badge_dark.svg', rel: 'noopener noreferrer', width: 200, height: 54 },
   {
     href: 'https://launchpadly.co/startup/forexnewsapp?ref=badge',
