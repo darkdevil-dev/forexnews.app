@@ -194,11 +194,23 @@ const pages: Page[] = [
   })),
 ]
 
-const today = new Date().toISOString().slice(0, 10)
+// Stable lastmod values: a sitemap date that changes on every build tells Google nothing, so each page uses the date its content last changed.
+const LATEST_POST = [...POSTS.map((p) => (p.updated ?? p.date).slice(0, 10))].sort().reverse()[0] ?? PAGE_UPDATED.slice(0, 10)
+const legalDate = (updated: string): string => {
+  const d = new Date(`${updated} UTC`)
+  return Number.isNaN(d.getTime()) ? PAGE_UPDATED.slice(0, 10) : d.toISOString().slice(0, 10)
+}
+const lastmodFor = (p: Page): string => {
+  if (p.lastmod) return p.lastmod.slice(0, 10)
+  if (p.path === '/' || p.path === '/blog/') return LATEST_POST
+  const legal = LEGAL_DOCS.find((d) => `/${d.slug}/` === p.path)
+  if (legal) return legalDate(legal.updated)
+  return PAGE_UPDATED.slice(0, 10)
+}
 
 function sitemap(): string {
   const urls = pages
-    .map((p) => `  <url>\n    <loc>${SITE.url}${p.path}</loc>\n    <lastmod>${p.lastmod ?? today}</lastmod>\n    <priority>${p.priority}</priority>\n  </url>`)
+    .map((p) => `  <url>\n    <loc>${SITE.url}${p.path}</loc>\n    <lastmod>${lastmodFor(p)}</lastmod>\n    <priority>${p.priority}</priority>\n  </url>`)
     .join('\n')
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`
 }
