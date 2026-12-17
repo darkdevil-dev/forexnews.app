@@ -81,6 +81,13 @@ export const EXTRA_BADGES: FullBadge[] = [
   },
   // The badge image URL IndieLaunch gave returns 404, so this is a text link until a working image URL is available.
   { href: 'https://indielaunch.site', label: 'Listed on Indie Launch', rel: 'noopener' },
+  {
+    href: 'https://prolaunch.net',
+    label: 'Pro Launch Featured Badge (light theme)',
+    img: 'https://prolaunch.net/images/badges/featured-light.svg',
+    attrs: { title: 'Pro Launch Featured Badge' },
+    imgStyle: 'width: 240px; height: auto;',
+  },
   { href: 'https://tooldirs.com', label: 'Featured on ToolDirs', img: 'https://tooldirs.com/badge/badge_dark.svg', rel: 'noopener noreferrer', width: 200, height: 54 },
   {
     href: 'https://launchpadly.co/startup/forexnewsapp?ref=badge',
