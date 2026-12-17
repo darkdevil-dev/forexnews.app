@@ -79,7 +79,8 @@ export const EXTRA_BADGES: FullBadge[] = [
     width: 176,
     height: 56,
   },
-  { href: 'https://indielaunch.site', label: 'Listed on Indie Launch', img: 'https://indielaunch.site/badge-listed-light.svg', width: 200, height: 52 },
+  // The badge image URL IndieLaunch gave returns 404, so this is a text link until a working image URL is available.
+  { href: 'https://indielaunch.site', label: 'Listed on Indie Launch', rel: 'noopener' },
   { href: 'https://tooldirs.com', label: 'Featured on ToolDirs', img: 'https://tooldirs.com/badge/badge_dark.svg', rel: 'noopener noreferrer', width: 200, height: 54 },
   {
     href: 'https://launchpadly.co/startup/forexnewsapp?ref=badge',
