@@ -2,6 +2,209 @@
 
 > Live economic calendar, market insights and alerts for Android.
 
+# NFP Report Calendar: When Nonfarm Payrolls Are Released and How to Track It
+
+URL: https://forexnews.app/blog/nfp-report-calendar/
+Published: 2026-12-17
+Type: Explainer, NFP
+
+Key takeaway: The US nonfarm payrolls report is normally published at 8:30 a.m. Eastern on the first Friday of the month, and the official release dates come from the Bureau of Labor Statistics schedule, so add each one to your economic calendar and alerts.
+
+Short answer: NFP is usually released at 8:30 a.m. Eastern on the first Friday of each month. Holidays and survey timing can move it, so always confirm the date in the official Bureau of Labor Statistics schedule or in your economic calendar.
+
+## When is the NFP report released?
+
+The nonfarm payrolls report is part of the monthly Employment Situation report from the US Bureau of Labor Statistics (BLS). It is normally published at **8:30 a.m. Eastern Time on the first Friday of the month**. In your own time zone that can be mid afternoon in Europe, evening in India or the middle of the night on the US west coast, so convert the time once and set an alert instead of relying on memory.
+
+The first Friday rule is a habit, not a law. When the first Friday falls very early in the month, or on a holiday, the BLS can publish the report on a different day. The reference week for the survey also affects the timing. Because of this, the only reliable source is the official release schedule. You can open it on the [BLS release calendar](https://www.bls.gov/schedule/news_release/) and check the Employment Situation entry for each month.
+
+## How the NFP calendar works
+
+An NFP calendar is simply a list of the scheduled release dates and times for the report, together with the numbers that go with each one. A good economic calendar shows four things for every release.
+
+- **The date and time** in your time zone.
+- **The previous value,** which is the last published figure after revisions.
+- **The forecast,** which is the consensus expectation of economists.
+- **The actual value,** which appears the moment the report is published.
+
+Traders follow the gap between forecast and actual, because a surprise tends to move the US dollar and related markets more than the raw number does. Our guide to [reading a forex economic calendar](/blog/how-to-read-forex-economic-calendar/) explains how to read these columns step by step.
+
+## What to check in every NFP report
+
+The headline payroll number gets the attention, but the same release contains several figures that can change the market reaction.
+
+1. **Headline payrolls.** The change in the number of jobs compared with the previous month.
+2. **Unemployment rate.** A small move can matter if it is unexpected.
+3. **Average hourly earnings.** Wage growth is watched as a clue to inflation and to future interest rate decisions.
+4. **Revisions.** The two previous months are revised, and a large revision can outweigh the new figure.
+5. **Participation rate.** It shows whether people are entering or leaving the labor market.
+
+For a full walk through of these numbers, read [what nonfarm payrolls are and how they move the US dollar](/blog/what-is-nonfarm-payrolls-forex/).
+
+## Why NFP day needs a plan
+
+NFP is one of the most volatile scheduled events of the month. Spreads can widen, prices can jump in both directions within seconds and stop losses can fill far from the price you set. Many traders handle the day in one of three ways.
+
+- **Stay flat** until the first reaction has passed.
+- **Reduce size** and use wider, planned stops.
+- **Wait for the retracement** after the first spike rather than chasing it.
+
+None of these is a recommendation. The point is to decide before the release, not during it. Size any trade from your stop distance with the [position size calculator](/position-size-calculator/), and keep the risk per trade small.
+
+## How to track NFP dates and set an alert
+
+There are two practical ways to avoid missing the report.
+
+**Use an economic calendar with filters.** Filter to the United States and to high impact events, so NFP, CPI and the Federal Reserve decision stand out from the noise. The [economic calendar page](/economic-calendar/) explains how to read each column.
+
+**Set an alert before the release.** In the [Forex News app](/download-forex-news-app/) you can switch on automatic alarms for high impact events and add an alarm to a single event such as NFP, so you get a notification before the release and another when the actual number is out. Our guide to [setting up NFP, CPI and FOMC alerts on Android](/blog/set-up-nfp-cpi-fomc-alerts-android/) shows the steps and the Android settings that can delay notifications.
+
+## NFP and the rest of the month
+
+NFP is not the only release that matters. Inflation data, central bank decisions and retail sales often interact with it, because the Federal Reserve looks at both jobs and prices. Read [how the FOMC meeting works](/blog/fomc-meeting-explained-forex/) and the [headline versus core CPI guide](/blog/headline-cpi-vs-core-cpi-forex/) to see how the pieces fit together.
+
+## A simple NFP routine
+
+A short routine removes most of the stress around the release.
+
+1. **A week before:** confirm the date and time in the official schedule and in your calendar.
+2. **The day before:** check the forecast and the previous value, and note the levels you care about.
+3. **An hour before:** decide whether you will trade, reduce size or stay flat, and write it down.
+4. **At the release:** read the headline, the unemployment rate, wages and revisions before reacting.
+5. **After the move:** record what happened and what you did in your [trade journal](/#features).
+
+## Common NFP mistakes
+
+- **Trading the first tick.** The first move can reverse once the details are digested.
+- **Ignoring revisions.** A large revision to earlier months can change the story.
+- **Using full size.** Volatility is higher, so the same stop distance needs a smaller position.
+- **Forgetting the time zone.** Daylight saving changes can shift the local release time for some countries.
+- **Checking only the headline.** Wages and the unemployment rate often drive the interest rate view.
+
+## Sources and further reading
+
+- [BLS release calendar](https://www.bls.gov/schedule/news_release/): the official schedule of release dates.
+- [BLS Employment Situation report](https://www.bls.gov/news.release/empsit.nr0.htm): the latest published report and tables.
+- [Federal Reserve FOMC calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm): meeting dates that interact with jobs data.
+
+This article is for education only and is not financial advice. Trading leveraged products carries a high risk of loss.
+
+## Frequently asked questions
+
+**What time is the NFP report released?**
+NFP is normally released at 8:30 a.m. Eastern Time. Convert that time to your own time zone, and remember that daylight saving changes can shift the local time by an hour for some countries.
+
+**Is NFP always released on the first Friday?**
+Usually, but not always. Holidays and the timing of the survey can move the date, so confirm each date in the official BLS release schedule or in your economic calendar.
+
+**What does NFP stand for?**
+NFP stands for nonfarm payrolls. It is the monthly change in the number of paid US jobs, excluding farm workers and a few other groups, published in the BLS Employment Situation report.
+
+**Which currencies does NFP move?**
+The US dollar reacts most directly, so pairs such as EUR/USD, GBP/USD and USD/JPY often move. Gold and US stock indexes can react too.
+
+**How can I get a notification before NFP?**
+Use an economic calendar app that supports release alerts. In Forex News you can turn on automatic alarms for high impact events or add an alarm to the NFP event, and you also get a notification when the actual number is out.
+
+---
+
+# ECB Rate Decision Calendar: Meeting Schedule, Press Conference and EUR Impact
+
+URL: https://forexnews.app/blog/ecb-rate-decision-calendar/
+Published: 2026-12-17
+Type: Explainer, Central banks
+
+Key takeaway: The European Central Bank announces its interest rate decision after each monetary policy meeting, followed by a press conference, and EUR pairs often move on the difference between the decision and guidance and what markets expected.
+
+Short answer: The ECB holds about eight monetary policy meetings a year. The rate decision is published first and a press conference follows shortly after. Confirm each date and time in the official ECB calendar or your economic calendar.
+
+## How often does the ECB decide on interest rates?
+
+The European Central Bank (ECB) sets monetary policy for the euro area. Its Governing Council holds a monetary policy meeting about **eight times a year**, so the rate decisions arrive roughly every six weeks rather than every month. Between those meetings the ECB can still publish other items, such as speeches, economic bulletins and accounts of past meetings, and these can also move the euro.
+
+The exact dates are published in advance on the ECB website. Always use the official calendar or your economic calendar for the dates, because they can differ from the pattern you remember. The official [ECB monetary policy decisions page](https://www.ecb.europa.eu/mopo/decisions/html/index.en.html) lists every decision once it is made.
+
+## What happens on decision day
+
+On a rate decision day the sequence is normally the same.
+
+1. **The decision.** The ECB publishes a short statement with its new interest rates and any changes to its other policy tools. This usually arrives in the early afternoon Central European Time.
+2. **The press conference.** Shortly after, the ECB President holds a press conference. The Q and A can change the market view of the decision, so many traders wait for it.
+3. **The aftermath.** In the following hours and days, markets reprice expectations for future meetings.
+
+Check the exact times in your own time zone, since the local clock time shifts with daylight saving and with where you live.
+
+## The rates that matter
+
+The ECB sets three key interest rates. The **deposit facility rate** is the one markets watch most closely, because it is the rate that currently steers short term money market rates. The other two are the main refinancing operations rate and the marginal lending facility rate. When a headline says that the ECB raised or cut rates, it is usually describing a move in these rates together.
+
+## Why the decision moves EUR pairs
+
+A rate decision moves the euro when it differs from what the market expected, or when the guidance changes the expected path of rates.
+
+- **A hawkish surprise** suggests rates will stay higher for longer. That can support the euro against other currencies.
+- **A dovish surprise** suggests cuts are closer. That can weigh on the euro.
+- **No surprise** often leads to a smaller move, with the press conference deciding the direction.
+
+The same logic applies to the Federal Reserve, and the gap between the two central banks is a major driver of EUR/USD. See [how the FOMC meeting works](/blog/fomc-meeting-explained-forex/) for the US side, and the glossary entries for [hawkish and dovish](/forex-glossary/) for the vocabulary.
+
+## Other ECB events to track
+
+- **Staff projections.** The ECB publishes economic projections several times a year, and these feed the debate about future rates.
+- **The account of the meeting.** A few weeks after each meeting the ECB publishes an account, which can reveal how divided the Council was.
+- **Euro area data.** Inflation, growth and purchasing manager surveys change the odds of future decisions. The [headline versus core CPI guide](/blog/headline-cpi-vs-core-cpi-forex/) explains how inflation numbers are read.
+
+## How to put the ECB on your calendar
+
+Open an [economic calendar](/economic-calendar/), filter to the euro area and to high impact events, and the ECB decision and press conference will stand out. In the [Forex News app](/download-forex-news-app/) you can turn on alarms for high impact events in the countries you choose and add an alarm to a single event such as the ECB rate decision. Our guide to [reading a forex economic calendar](/blog/how-to-read-forex-economic-calendar/) explains the columns, and the guide to [setting up release alerts on Android](/blog/set-up-nfp-cpi-fomc-alerts-android/) shows the steps.
+
+## Trading around the decision
+
+Decision days bring wider spreads and fast moves, so plan before the release. Some traders stay flat until the press conference ends, some reduce size, and some trade only after the first reaction settles. Size any trade from your stop distance with the [position size calculator](/position-size-calculator/) and keep risk small.
+
+## A simple routine for ECB days
+
+1. **Before the meeting:** confirm the date and time and note the current rates.
+2. **Check expectations:** see what the market expects for the decision and for the guidance.
+3. **Decide your plan:** stay flat, reduce size or wait for the press conference.
+4. **Read the statement and the press conference,** not only the headline rate.
+5. **Journal the day:** write down what you did and what you would change.
+
+## Common mistakes on ECB days
+
+- **Assuming a rate cut always weakens the euro.** If the cut was expected, the guidance decides the move.
+- **Trading only the decision.** The press conference often matters as much.
+- **Ignoring the US side.** EUR/USD also depends on what the Federal Reserve is expected to do.
+- **Using full size.** Spreads widen and prices jump, so smaller positions are safer.
+- **Skipping the time zone check.** Daylight saving changes can shift the local time of the announcement.
+
+## Sources and further reading
+
+- [ECB monetary policy decisions](https://www.ecb.europa.eu/mopo/decisions/html/index.en.html): every rate decision and press release.
+- [Federal Reserve FOMC calendar](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm): the US counterpart for comparison.
+- [Bank of England MPC dates](https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates): another central bank that moves the major pairs.
+
+This article is for education only and is not financial advice. Trading leveraged products carries a high risk of loss.
+
+## Frequently asked questions
+
+**How many times a year does the ECB meet on interest rates?**
+The ECB holds about eight monetary policy meetings a year, roughly every six weeks. Check the official ECB calendar for the exact dates.
+
+**What time is the ECB rate decision?**
+The decision is normally published in the early afternoon Central European Time, with a press conference shortly after. Convert both times to your own time zone and confirm them in your economic calendar.
+
+**Which ECB interest rate matters most?**
+Markets watch the deposit facility rate most closely, because it currently steers short term money market rates. The main refinancing and marginal lending rates are the other two key rates.
+
+**Why does the ECB press conference matter?**
+The press conference explains the reasoning and gives guidance on future decisions. The tone can change the market reaction to the rate decision itself.
+
+**How do I get an alert for the ECB decision?**
+Use an economic calendar with release alerts. In Forex News you can turn on alarms for high impact euro area events or add an alarm to the ECB decision, and you get a notification before the release.
+
+---
+
 # What Is Forex Trading? A Beginner Guide for 2027
 
 URL: https://forexnews.app/blog/what-is-forex-trading-beginners-guide/

@@ -84,6 +84,26 @@
       ],
       "destination": "https://forexnews.app/$1",
       "permanent": true
+    },
+    {
+      "source": "/blog/how-to-trade-forex-news-economic-calendar",
+      "destination": "/blog/how-to-read-forex-economic-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-trade-forex-news-economic-calendar/",
+      "destination": "/blog/how-to-read-forex-economic-calendar/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/major-forex-currency-pairs-economic-indicators",
+      "destination": "/blog/what-is-forex-trading-beginners-guide/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/major-forex-currency-pairs-economic-indicators/",
+      "destination": "/blog/what-is-forex-trading-beginners-guide/",
+      "permanent": true
     }
   ]
 }

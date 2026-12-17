@@ -17,8 +17,8 @@ export function Home() {
   return (
     <>
       <Seo
-        title="Forex News: Live Economic Calendar, Alerts and Trading Tools"
-        description="Live forex economic calendar for Android with NFP, CPI and FOMC alerts, price alerts, AI summaries, a trade journal and risk calculators."
+        title="Forex News App for Android: Economic Calendar and Alerts"
+        description="Forex News app for Android: live economic calendar with NFP, CPI and FOMC alerts, price alerts, AI summaries, a trade journal and risk calculators."
         path="/"
         keywords={['forex news', 'economic calendar', 'forex calendar app', 'NFP', 'CPI', 'FOMC', 'price alerts', 'position size calculator']}
         jsonLd={[

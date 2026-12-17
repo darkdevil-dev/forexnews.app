@@ -82,7 +82,7 @@ const FEATURES: [string, string][] = [
   ['Trading calculators and trade journal', 'Position size and stop loss and risk to reward calculators, plus a journal that logs entries, exits, size, leverage, stop loss and take profit and tracks win rate, profit factor, best trade and net profit or loss.'],
 ]
 
-const homeHtml = `<h1>Forex News: Economic Calendar</h1><p>${esc(SITE.tagline)}</p><p>Forex News is an Android app for traders who plan around NFP, CPI, FOMC and central bank decisions. It combines a live forex economic calendar, release and price alerts, AI summaries, a market session map, trading calculators and a trade journal in one app.</p><p><a href="${SITE.play}">Get Forex News on Google Play</a></p><h2>What Forex News does</h2><ul>${FEATURES.map(([t, d]) => `<li><h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join('')}</ul><h2>Ratings and downloads</h2><p>Forex News is rated 4.6 from 301 reviews on Google Play, has more than 5,000 downloads and is available in English, Spanish, French, German, Japanese and Arabic with light, dark and AMOLED themes.</p><h2>Frequently asked questions</h2>${FAQS.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}<h2>Forex guides</h2><ul>${POSTS.slice(0, 5).map((p) => `<li><a href="/blog/${p.slug}/">${esc(p.title)}</a>: ${esc(p.description)}</li>`).join('')}</ul>`
+const homeHtml = `<h1>Forex News App: Economic Calendar and Alerts for Android</h1><p>${esc(SITE.tagline)}</p><p>Forex News is an Android app for traders who plan around NFP, CPI, FOMC and central bank decisions. It combines a live forex economic calendar, release and price alerts, AI summaries, a market session map, trading calculators and a trade journal in one app.</p><p><a href="${SITE.play}">Get Forex News on Google Play</a></p><h2>What Forex News does</h2><ul>${FEATURES.map(([t, d]) => `<li><h3>${esc(t)}</h3><p>${esc(d)}</p></li>`).join('')}</ul><h2>Ratings and downloads</h2><p>Forex News is rated 4.6 from 301 reviews on Google Play, has more than 5,000 downloads and is available in English, Spanish, French, German, Japanese and Arabic with light, dark and AMOLED themes.</p><h2>Frequently asked questions</h2>${FAQS.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}<h2>Forex guides</h2><ul>${POSTS.slice(0, 5).map((p) => `<li><a href="/blog/${p.slug}/">${esc(p.title)}</a>: ${esc(p.description)}</li>`).join('')}</ul>`
 
 const contactHtml = `<h1>Contact Forex News</h1><p>Email <a href="mailto:${SITE.email}">${SITE.email}</a> or use the contact form to reach the Forex News team. We read every message about the Android app, the economic calendar, alerts and calculators.</p><h2>What we can help with</h2><ul><li>General questions about how the app works</li><li>Bug reports and notification or alert issues</li><li>Questions about economic calendar data</li><li>Calculator feature requests and feedback</li><li>Privacy questions and data deletion requests, see the <a href="/delete-account/">delete account page</a></li><li>Partnerships and directory listings</li></ul><h2>Before you write</h2><p>Include your Android version, the app version and what you expected to happen so we can reply faster. Read the <a href="/privacy/">privacy policy</a> and the <a href="/risk-disclaimer/">risk disclaimer</a> for how data and trading content are handled. Forex News does not give financial advice.</p>`
 
@@ -90,9 +90,9 @@ const contactHtml = `<h1>Contact Forex News</h1><p>Email <a href="mailto:${SITE.
 const pages: Page[] = [
   {
     path: '/',
-    title: 'Forex News: Live Economic Calendar, Alerts and Trading Tools',
+    title: 'Forex News App for Android: Economic Calendar and Alerts',
     description:
-      'Live forex economic calendar for Android with NFP, CPI and FOMC alerts, price alerts, AI summaries, a trade journal and risk calculators.',
+      'Forex News app for Android: live economic calendar with NFP, CPI and FOMC alerts, price alerts, AI summaries, a trade journal and risk calculators.',
     priority: '1.0',
     html: `${homeHtml}${nav}`,
   },

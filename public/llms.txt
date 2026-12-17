@@ -25,6 +25,8 @@ Forex News (https://forexnews.app/) is an Android app for currency traders who f
 
 ## Guides
 
+- [NFP Report Calendar: When Nonfarm Payrolls Are Released and How to Track It](https://forexnews.app/blog/nfp-report-calendar/): Find out when the US nonfarm payrolls report is released, how the NFP calendar works, what to check in each report and how to set an NFP alert on Android.
+- [ECB Rate Decision Calendar: Meeting Schedule, Press Conference and EUR Impact](https://forexnews.app/blog/ecb-rate-decision-calendar/): How the ECB rate decision calendar works: how often the ECB meets, when the decision and press conference are published and how to track it for EUR pairs.
 - [What Is Forex Trading? A Beginner Guide for 2027](https://forexnews.app/blog/what-is-forex-trading-beginners-guide/): What is forex trading and how does it work? Learn currency pairs, pips, lots, leverage, sessions and the news that moves prices, with risk rules for beginners.
 - [Forex News Today: How to Follow Market-Moving News Live](https://forexnews.app/blog/forex-news-today-how-to-follow/): Follow forex news today without the noise. See which releases move currencies, how to filter by impact and country, and how to set alerts before each release.
 - [FOMC Meeting Explained: What It Is and How It Moves Forex](https://forexnews.app/blog/fomc-meeting-explained-forex/): What is the FOMC meeting? Learn who sits on the committee, how often it meets, and how the statement, dot plot and press conference move the dollar.
