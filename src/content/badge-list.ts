@@ -96,6 +96,14 @@ export const EXTRA_BADGES: FullBadge[] = [
     width: 220,
     height: 48,
   },
+  {
+    href: 'https://huzzler.so/products/2Fa4Ccb0Er/forexnews-app?utm_source=huzzler_product_website&utm_medium=badge&utm_campaign=free_listing',
+    label: 'Huzzler Embed Badge',
+    img: 'https://huzzler.so/assets/images/embeddable-badges/featured-light.png',
+    rel: 'noopener noreferrer',
+    width: 159,
+    height: 55,
+  },
   { href: 'https://tooldirs.com', label: 'Featured on ToolDirs', img: 'https://tooldirs.com/badge/badge_dark.svg', rel: 'noopener noreferrer', width: 200, height: 54 },
   {
     href: 'https://launchpadly.co/startup/forexnewsapp?ref=badge',
