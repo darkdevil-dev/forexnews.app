@@ -104,6 +104,36 @@
       "source": "/blog/major-forex-currency-pairs-economic-indicators/",
       "destination": "/blog/what-is-forex-trading-beginners-guide/",
       "permanent": true
+    },
+    {
+      "source": "/blog/forex-position-size-calculator-risk-management-guide",
+      "destination": "/blog/forex-position-size-formula/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/forex-position-size-calculator-risk-management-guide/",
+      "destination": "/blog/forex-position-size-formula/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/investing-com-myfxbook-vs-forex-news-app-2027",
+      "destination": "/blog/best-forex-economic-calendar-apps-2027/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/investing-com-myfxbook-vs-forex-news-app-2027/",
+      "destination": "/blog/best-forex-economic-calendar-apps-2027/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/forex-factory-vs-forex-news-app-comparison-2027",
+      "destination": "/blog/best-forex-economic-calendar-apps-2027/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/forex-factory-vs-forex-news-app-comparison-2027/",
+      "destination": "/blog/best-forex-economic-calendar-apps-2027/",
+      "permanent": true
     }
   ]
 }
