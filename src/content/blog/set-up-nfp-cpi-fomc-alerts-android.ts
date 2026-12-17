@@ -8,8 +8,9 @@ export const post: BlogPost = {
   kind: 'How-to',
   tag: 'Alerts',
   date: '2026-11-30',
-  updated: '2026-12-10T07:30:00Z',
+  updated: '2026-12-17T08:00:00Z',
   keywords: ['NFP alert', 'CPI alert', 'FOMC alert', 'forex alerts Android', 'economic calendar notifications', 'price alerts'],
+  takeaway: "Set automatic release alerts for high impact events in your countries, add single event alarms for NFP, CPI and the FOMC decision, and check Android notification and battery settings so alerts are not delayed.",
   shortAnswer:
     'Allow notifications for the app, choose the countries and impact levels you trade, pick a lead time such as 15 minutes, and add single event alarms for releases like NFP or an FOMC decision. Then turn off battery restrictions for the app so Android delivers alerts on time.',
   faqs: [

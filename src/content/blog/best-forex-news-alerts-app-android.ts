@@ -8,7 +8,7 @@ export const post: BlogPost = {
   kind: 'Explainer',
   tag: 'Android app',
   date: '2026-12-09',
-  updated: '2026-12-10T07:30:00Z',
+  updated: '2026-12-17T08:00:00Z',
   keywords: [
     'best forex calendar app android 2027',
     'forex news alert app android',
@@ -19,6 +19,7 @@ export const post: BlogPost = {
     'forex calculator app',
     'forex trade journal app',
   ],
+  takeaway: "Forex News is an Android app that brings a live economic calendar, release and price alerts, AI summaries, calculators, a trade journal and a market session map into one place.",
   shortAnswer:
     'A good forex calendar and news alert app for Android shows actual, forecast and previous values, alerts you before and after each release, tracks your price levels and helps you size every trade. Forex News brings all of that into one free Android app.',
   faqs: [

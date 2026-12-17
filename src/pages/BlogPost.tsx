@@ -39,6 +39,7 @@ export function BlogPost() {
             dateModified: post.updated ?? post.date,
             articleSection: post.kind,
             keywords: post.keywords.join(', '),
+            abstract: post.takeaway,
             inLanguage: 'en',
             image: `${SITE.url}/og-card-v3.png`,
             author: { '@type': 'Organization', name: SITE.name, url: SITE.url },
@@ -62,6 +63,12 @@ export function BlogPost() {
 
         <header className="mt-4">
           <h1 className="font-englebert text-4xl font-medium leading-[1.08] tracking-tight text-[#151723] sm:text-5xl">{post.title}</h1>
+          <aside className="mt-5 rounded-[12px] border border-[#9b8cff]/40 bg-[#9b8cff]/10 p-5 sm:p-6" aria-label="Key takeaway">
+            <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-[#4f326c]">
+              <Zap size={14} aria-hidden="true" /> Key takeaway
+            </p>
+            <p className="font-poppins mt-2 text-[16px] leading-7 text-[#25253d]">{post.takeaway}</p>
+          </aside>
           <p className="font-poppins mt-4 text-lg leading-relaxed text-[#596072]">{post.description}</p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <span className="flex items-center gap-2">
@@ -95,13 +102,6 @@ export function BlogPost() {
             ))}
           </ol>
         </nav>
-
-        <aside className="mt-6 rounded-[12px] border border-[#9b8cff]/40 bg-[#9b8cff]/10 p-5 sm:p-6" aria-label="The short answer">
-          <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.16em] text-[#4f326c]">
-            <Zap size={14} aria-hidden="true" /> The short answer
-          </p>
-          <p className="font-poppins mt-2 text-[16px] leading-7 text-[#25253d]">{post.shortAnswer}</p>
-        </aside>
 
         <div className="mt-8 rounded-[12px] border border-white/80 bg-white/85 p-6 shadow-[0_14px_36px_rgba(21,23,35,0.06)] sm:p-10">
           <Markdown source={post.body} />

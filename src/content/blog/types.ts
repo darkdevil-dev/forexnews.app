@@ -20,6 +20,8 @@ export interface BlogPost {
   /** ISO date of the last substantive edit. Update it whenever the body changes. */
   updated?: string
   keywords: string[]
+  /** One sentence main answer, shown in the Key takeaway box directly under the headline. */
+  takeaway: string
   /** One or two sentence direct answer shown in a highlighted box under the headline. */
   shortAnswer: string
   /** Markdown body. Supports ##, ###, lists, tables, > callouts, bold and links. */

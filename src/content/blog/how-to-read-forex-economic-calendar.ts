@@ -9,8 +9,9 @@ export const post: BlogPost = {
   kind: 'How-to',
   tag: 'Economic calendar',
   date: '2026-12-05',
-  updated: '2026-12-10T07:30:00Z',
+  updated: '2026-12-17T08:00:00Z',
   keywords: ['how to read economic calendar', 'forex calendar', 'impact levels', 'actual forecast previous', 'forex news plan'],
+  takeaway: "Read a forex economic calendar by filtering to the currencies and impact levels you trade, then comparing each release's actual value with its forecast, because the surprise rather than the number itself moves price.",
   shortAnswer:
     'A forex economic calendar lists scheduled data releases by time and currency. For each one, compare the actual number with the forecast and the previous value, check the impact level, and decide ahead of time whether to trade it, avoid it, or reduce risk around it.',
   faqs: [

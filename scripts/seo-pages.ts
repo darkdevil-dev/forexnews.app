@@ -168,6 +168,7 @@ const pages: Page[] = [
         datePublished: p.date,
         dateModified: p.updated ?? p.date,
         keywords: p.keywords.join(', '),
+        abstract: p.takeaway,
         articleSection: p.tag,
         image: `${SITE.url}/og-card-v3.png`,
         mainEntityOfPage: `${SITE.url}/blog/${p.slug}/`,
@@ -178,7 +179,7 @@ const pages: Page[] = [
       crumbs([{ name: 'Home', path: '/' }, { name: 'Blog', path: '/blog/' }, { name: p.title, path: `/blog/${p.slug}/` }]),
     ],
     priority: '0.7',
-    html: `<article><header><h1>${esc(p.title)}</h1><p>${esc(p.description)}</p><p>By Forex News team. Published <time datetime="${p.date}">${p.date}</time>.${p.updated ? ` Updated <time datetime="${p.updated}">${p.updated.slice(0, 10)}</time>.` : ''}</p></header><p><strong>The short answer:</strong> ${esc(p.shortAnswer)}</p>${markdownToHtml(p.body)}<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</article>${nav}`,
+    html: `<article><header><h1>${esc(p.title)}</h1><aside aria-label="Key takeaway"><p><strong>Key takeaway:</strong> ${esc(p.takeaway)}</p></aside><p>${esc(p.description)}</p><p>By Forex News team. Published <time datetime="${p.date}">${p.date}</time>.${p.updated ? ` Updated <time datetime="${p.updated}">${p.updated.slice(0, 10)}</time>.` : ''}</p></header>${markdownToHtml(p.body)}<h2>Frequently asked questions</h2>${p.faqs.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</article>${nav}`,
   })),
   ...LEGAL_DOCS.map<Page>((d) => ({
     path: `/${d.slug}/`,
@@ -256,7 +257,7 @@ function llmsTxt(): string {
 
 function llmsFull(): string {
   const docs = [
-    ...POSTS.map((p) => `# ${p.title}\n\nURL: ${SITE.url}/blog/${p.slug}/\nPublished: ${p.date}\nType: ${p.kind}, ${p.tag}\n\nShort answer: ${p.shortAnswer}\n\n${withEmail(p.body).trim()}\n\n## Frequently asked questions\n\n${p.faqs.map((f) => `**${f.q}**\n${f.a}`).join('\n\n')}`),
+    ...POSTS.map((p) => `# ${p.title}\n\nURL: ${SITE.url}/blog/${p.slug}/\nPublished: ${p.date}\nType: ${p.kind}, ${p.tag}\n\nKey takeaway: ${p.takeaway}\n\nShort answer: ${p.shortAnswer}\n\n${withEmail(p.body).trim()}\n\n## Frequently asked questions\n\n${p.faqs.map((f) => `**${f.q}**\n${f.a}`).join('\n\n')}`),
     ...LANDING_PAGES.map((p) => `# ${p.title}\n\nURL: ${SITE.url}/${p.slug}/\n\n${p.intro}\n\n${withEmail(p.body).trim()}\n\n## Frequently asked questions\n\n${p.faqs.map((f) => `**${f.q}**\n${f.a}`).join('\n\n')}`),
     `# Forex glossary\n\nURL: ${SITE.url}/forex-glossary/\n\n${[...GLOSSARY].sort((a, b) => a.term.localeCompare(b.term)).map((t) => `**${t.term}**: ${t.def}`).join('\n\n')}`,
     ...LEGAL_DOCS.map((d) => `# ${d.title}\n\nURL: ${SITE.url}/${d.slug}/\n${d.updated ? `Last updated: ${d.updated}\n` : ''}\n${withEmail(d.intro)}\n\n${withEmail(d.body).trim()}`),

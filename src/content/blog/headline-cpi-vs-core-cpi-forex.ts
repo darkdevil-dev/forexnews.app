@@ -8,8 +8,9 @@ export const post: BlogPost = {
   kind: 'Comparison',
   tag: 'Inflation',
   date: '2026-11-17',
-  updated: '2026-12-10T07:30:00Z',
+  updated: '2026-12-17T08:00:00Z',
   keywords: ['headline CPI vs core CPI', 'CPI forex', 'inflation forex', 'core inflation', 'CPI m/m y/y'],
+  takeaway: "Headline CPI includes food and energy while core CPI leaves them out, and traders often give core CPI more weight because central banks use it to judge underlying inflation.",
   shortAnswer:
     'Headline CPI measures all consumer prices, including food and energy. Core CPI removes those volatile items. Forex traders usually watch core CPI, and especially its monthly change, because it hints at underlying inflation and future interest rate decisions, but a large headline surprise can still move prices.',
   faqs: [

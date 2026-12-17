@@ -9,8 +9,9 @@ export const post: BlogPost = {
   kind: 'How-to',
   tag: 'Position size',
   date: '2026-11-10',
-  updated: '2026-12-10T07:30:00Z',
+  updated: '2026-12-17T08:00:00Z',
   keywords: ['forex position size formula', 'lot size calculator', 'pip value', 'forex risk per trade', 'position sizing'],
+  takeaway: "Forex position size equals the money you risk divided by your stop loss distance times the pip value, so risking a fixed percentage per trade gives you a consistent lot size.",
   shortAnswer:
     'Lot size equals the amount you are willing to risk divided by the stop loss in pips times the pip value per lot. Decide your risk percentage first, place the stop where your trade idea is wrong, then let the formula tell you how many lots to trade.',
   faqs: [

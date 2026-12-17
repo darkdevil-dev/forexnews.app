@@ -8,8 +8,9 @@ export const post: BlogPost = {
   kind: 'Explainer',
   tag: 'Forex basics',
   date: '2026-12-10',
-  updated: '2026-12-10T07:30:00Z',
+  updated: '2026-12-17T08:00:00Z',
   keywords: ['what is forex trading', 'forex for beginners', 'how does forex work', 'forex trading basics', 'currency pairs', 'pip', 'lot size', 'leverage', 'forex news'],
+  takeaway: "Forex trading means buying one currency while selling another to profit from price changes, and beginners should learn pairs, pips, leverage and risk control before using real money.",
   shortAnswer:
     'Forex trading is buying one currency and selling another at the same time, hoping the pair moves in your favor. Prices move on interest rates, economic data and central bank decisions, and leverage makes both gains and losses larger, so learn the basics and size every trade for risk first.',
   faqs: [
