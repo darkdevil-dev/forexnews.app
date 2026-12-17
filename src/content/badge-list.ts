@@ -63,6 +63,14 @@ export const EXTRA_BADGES: FullBadge[] = [
     imgStyle: 'width: 220px; height: auto;',
   },
   { href: 'https://daniellaunches.com', label: 'Featured on DanielLaunches', img: 'https://daniellaunches.com/badge-dark.svg', rel: 'noopener', width: 220, height: 48 },
+  {
+    href: 'https://www.findalternate.com/forexnews?ref=badge',
+    label: 'Featured on FindAlternate',
+    img: 'https://www.findalternate.com/api/badge?theme=light',
+    rel: 'noopener noreferrer',
+    width: 220,
+    height: 54,
+  },
   { href: 'https://tooldirs.com', label: 'Featured on ToolDirs', img: 'https://tooldirs.com/badge/badge_dark.svg', rel: 'noopener noreferrer', width: 200, height: 54 },
   {
     href: 'https://launchpadly.co/startup/forexnewsapp?ref=badge',
@@ -93,6 +101,7 @@ const PENDING_LISTINGS: Record<string, string> = {
   'https://tools.cafe/p/forexnews-app': 'https://tools.cafe',
   'https://ufind.best/products/forexnewsapp': 'https://ufind.best',
   'https://www.codehype.ai/product/forexnews-app?utm_source=codehype_badge': 'https://www.codehype.ai',
+  'https://www.findalternate.com/forexnews?ref=badge': 'https://www.findalternate.com',
 }
 
 const withPending = (b: FullBadge): FullBadge => {
