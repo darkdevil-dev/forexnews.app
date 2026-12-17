@@ -133,18 +133,11 @@ export const EXTRA_BADGES: FullBadge[] = [
 
 /** Every badge shown in the footer, synced ones first, then the hand-added ones. */
 /**
- * Directory listing pages that return 404 until the directory publishes them. A broken link on every page hurts the
- * site audit, so the homepage keeps the listing link (directories verify the badge there) and the other pages link
- * to the directory's front page instead. Remove an entry once its listing is live.
+ * Optional fallback for directory listing pages that return 404 until the directory publishes them: map the listing URL
+ * to a safe URL (for example the directory front page) and only the homepage will link to the listing.
+ * Left empty on purpose so every badge links to its listing page everywhere.
  */
-const PENDING_LISTINGS: Record<string, string> = {
-  'https://tools.cafe/p/forexnews-app': 'https://tools.cafe',
-  'https://ufind.best/products/forexnewsapp': 'https://ufind.best',
-  'https://www.codehype.ai/product/forexnews-app?utm_source=codehype_badge': 'https://www.codehype.ai',
-  'https://www.findalternate.com/forexnews?ref=badge': 'https://www.findalternate.com',
-  'https://www.indietools.app/products/forexnewsapp': 'https://www.indietools.app',
-  'https://www.quicktoolz.com/products/forexnews': 'https://www.quicktoolz.com',
-}
+const PENDING_LISTINGS: Record<string, string> = {}
 
 const withPending = (b: FullBadge): FullBadge => {
   const safe = PENDING_LISTINGS[b.href]
