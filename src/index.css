@@ -28,6 +28,10 @@ body {
 .font-chango {
   font-family: 'Chango', sans-serif;
 }
+.font-logo-script {
+  font-family: 'Pacifico', 'Merienda', cursive;
+  font-weight: 400;
+}
 .font-logo {
   font-family: 'Sarpanch', 'Sora', sans-serif;
   font-weight: 900;

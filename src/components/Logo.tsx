@@ -1,4 +1,4 @@
-/** Header/footer wordmark: a rising-chart icon plus the name in a blocky pixel display face. */
+/** Header/footer wordmark: a rising-chart icon plus the name in a cursive script face. */
 export function Logo({ className = '' }: { className?: string }) {
   return (
     <span className={`inline-flex items-center gap-1.5 sm:gap-2.5 ${className}`}>
@@ -7,7 +7,7 @@ export function Logo({ className = '' }: { className?: string }) {
         <path d="M28 4 H38 V14" fill="none" stroke="#5b7cff" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
         <path d="M14 30 L19 25 L24 30 L19 35 Z" fill="#a78bfa" />
       </svg>
-      <span className="font-logo text-[1.45rem] font-bold leading-none tracking-[0.01em] text-[#f8f7f4] sm:text-[2rem]">ForexNews</span>
+      <span className="font-logo-script text-[1.4rem] leading-none text-[#f8f7f4] sm:text-[1.9rem]">Forex News</span>
     </span>
   )
 }
