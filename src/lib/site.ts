@@ -11,5 +11,7 @@ export const SITE = {
     linkedin: 'https://www.linkedin.com/pulse/how-trade-around-nfp-cpi-fomc-without-staring-your-screen-aman-kumar-js4of',
     medium: 'https://medium.com/@0xaman/7-forex-economic-calendars-worth-bookmarking-ce5357b39e2c',
   },
+  /** Solana token contract address shown under the hero text. */
+  tokenCa: '2fvGgkER6BUNpe37ZEZUuDS5q6VayQ9QSyUX794Gpump',
   tagline: 'Live economic calendar, market insights and alerts for Android.',
 } as const

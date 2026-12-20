@@ -3,6 +3,7 @@ import { motion } from 'framer-motion'
 import { LINKS } from '@/lib/links'
 import { HeroCard } from '@/components/HeroCard'
 import { StreakCanvas } from '@/components/StreakCanvas'
+import { ContractAddress } from '@/components/ContractAddress'
 
 const FOCUS = [
   'Economic Calendar',
@@ -111,6 +112,8 @@ export function Hero() {
             <h2 className="font-sora mb-4 max-w-2xl text-[1.35rem] font-medium leading-[1.15] tracking-[-0.02em] text-black sm:mb-8 sm:text-[1.8rem] md:text-[2.4rem] lg:mb-10 lg:text-[2.8rem] lg:leading-[1.2]">
               Seamlessly track the Calendar, News, Price Alerts, Calculators and Market Sessions across forex from one unified app :)
             </h2>
+
+            <ContractAddress />
 
             <motion.div
               initial={{ opacity: 1, y: 14 }}
