@@ -111,6 +111,7 @@ export const EXTRA_BADGES: FullBadge[] = [
   { href: 'https://shipstry.com/', label: 'Featured on Shipstry', img: 'https://shipstry.com/badges/featured.svg', rel: 'noopener noreferrer', width: 220, height: 52 },
   { href: 'https://productfame.com/', label: 'Featured on ProductFame', img: 'https://productfame.com/badges/featured-light.svg', rel: 'noopener noreferrer', width: 245, height: 54 },
   { href: 'https://www.quicktoolz.com/products/forexnews', label: 'Featured on QuickToolz', img: 'https://www.quicktoolz.com/badges/featured-light.svg', rel: 'noopener', width: 180, height: 54 },
+  { href: 'https://tinylaunch.com', label: 'TinyLaunch Badge', img: 'https://tinylaunch.com/tinylaunch_badge_launching_soon.svg', rel: 'noopener', imgStyle: 'width:202px; height:auto;' },
   { href: 'https://tooldirs.com', label: 'Featured on ToolDirs', img: 'https://tooldirs.com/badge/badge_dark.svg', rel: 'noopener noreferrer', width: 200, height: 54 },
   {
     href: 'https://launchpadly.co/startup/forexnewsapp?ref=badge',
