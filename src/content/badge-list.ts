@@ -114,6 +114,7 @@ export const EXTRA_BADGES: FullBadge[] = [
   { href: 'https://tinylaunch.com', label: 'TinyLaunch Badge', img: 'https://tinylaunch.com/tinylaunch_badge_launching_soon.svg', rel: 'noopener', imgStyle: 'width:202px; height:auto;' },
   { href: 'https://easydofollow.dev/finance/forexnews-app', label: 'Featured on EasyDoFollow', img: 'https://easydofollow.dev/badge/easydofollow-badge-light.svg', rel: 'noopener', width: 188, height: 56 },
   { href: 'https://skylaun.ch/finance/forexnews-app', label: 'Featured on Sky Launch', img: 'https://skylaun.ch/badge/skylaunch-badge-light.svg', rel: 'noopener', width: 188, height: 56 },
+  { href: 'https://startupbenchmarks.com/product/forexnews-app', label: 'Listed on Startup Benchmarks', img: 'https://startupbenchmarks.com/assets/images/badge.png', height: 54 },
   { href: 'https://tooldirs.com', label: 'Featured on ToolDirs', img: 'https://tooldirs.com/badge/badge_dark.svg', rel: 'noopener noreferrer', width: 200, height: 54 },
   {
     href: 'https://launchpadly.co/startup/forexnewsapp?ref=badge',
