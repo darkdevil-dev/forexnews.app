@@ -120,6 +120,7 @@ export const EXTRA_BADGES: FullBadge[] = [
   { href: 'https://appalist.com/ai/forexnews-app', label: 'Listed on Appa List', img: 'https://appalist.com/assets/images/badge.png', height: 54 },
   { href: 'https://mylaunchstash.com/product/forexnews-app', label: 'Listed on My Launch Stash', img: 'https://mylaunchstash.com/assets/images/badge.png', height: 54 },
   { href: 'https://launchscroll.com/product/forexnews-app', label: 'Listed on Launch Scroll', img: 'https://launchscroll.com/assets/images/badge.png', height: 54 },
+  { href: 'https://startupvessel.com/product/forexnews-app', label: 'Listed on Startup Vessel', img: 'https://startupvessel.com/assets/images/badge.png', height: 54 },
   { href: 'https://tooldirs.com', label: 'Featured on ToolDirs', img: 'https://tooldirs.com/badge/badge_dark.svg', rel: 'noopener noreferrer', width: 200, height: 54 },
   {
     href: 'https://launchpadly.co/startup/forexnewsapp?ref=badge',
